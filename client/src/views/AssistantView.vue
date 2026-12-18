@@ -102,7 +102,7 @@ function newConversation() { conversationId.value = null; messages.value = []; l
     <div v-if="lastSources.length" class="mb-3 rounded-md bg-brand-50 p-2 text-xs text-brand-800">
       <strong>Sources consulted:</strong>
       <span v-for="s in lastSources" :key="s.id">
-        · <a :href="s.url" target="_blank" class="underline">{{ s.title }}</a> (verified {{ s.last_verified_at?.slice(0, 10) }}) </span>
+        · <a :href="s.url" target="_blank" class="underline">{{ s.title }}</a> ({{ s.last_verified_at ? 'verified ' + s.last_verified_at.slice(0, 10) : 'not yet verified' }}) </span>
     </div>
 
     <form class="flex gap-2" @submit.prevent="send()">

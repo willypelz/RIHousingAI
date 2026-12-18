@@ -31,6 +31,6 @@ export async function retrieveSources(queryText: string, limit = 5, municipality
 
 export function formatSourcesForPrompt(sources: SourceDoc[]): string {
   return sources.map(s =>
-    `[SOURCE ${s.id}] ${s.authority} — "${s.title}"\nURL: ${s.url}\nLast verified: ${s.last_verified_at ?? 'unknown'}\n${s.content ?? s.summary ?? ''}${s.fees_note ? `\nFees: ${s.fees_note}` : ''}${s.processing_estimate ? `\nPublished processing estimate: ${s.processing_estimate}` : ''}`
+    `[SOURCE ${s.id}] ${s.authority} — "${s.title}"\nURL: ${s.url}\nLast verified: ${s.last_verified_at ?? 'not yet verified'}\n${s.content ?? s.summary ?? ''}${s.fees_note ? `\nFees: ${s.fees_note}` : ''}${s.processing_estimate ? `\nPublished processing estimate: ${s.processing_estimate}` : ''}`
   ).join('\n\n---\n\n');
 }

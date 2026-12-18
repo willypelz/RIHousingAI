@@ -99,7 +99,7 @@ const visibleAgencies = computed(() =>
       <p class="mt-2 text-xs text-slate-400">
         <a :href="s.url" target="_blank" class="link">{{ s.url }}</a>
         · Version: {{ s.doc_version || 'n/a' }}
-        · Last verified: {{ s.last_verified_at?.slice(0, 10) || 'unverified' }}
+        · Last verified: {{ s.last_verified_at?.slice(0, 10) || 'not yet verified' }}
       </p>
       <p v-if="s.fees_note" class="mt-1 text-xs text-amber-700">Fees: {{ s.fees_note }}</p>
       <p v-if="s.processing_estimate" class="mt-1 text-xs text-slate-500">Published processing estimate: {{ s.processing_estimate }}</p>

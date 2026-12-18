@@ -117,7 +117,7 @@ onMounted(load);
       <p v-if="a.applicability_note" class="mt-1 text-xs italic text-amber-700">{{ a.applicability_note }}</p>
       <p v-if="a.source_url" class="mt-1 text-xs text-slate-500">
         Source: <a :href="a.source_url" target="_blank" class="link">{{ a.source_title }}</a>
-        (verified {{ a.source_verified?.slice(0, 10) }})
+        ({{ a.source_verified ? 'verified ' + a.source_verified.slice(0, 10) : 'not yet verified' }})
       </p>
       <p v-if="a.processing_estimate" class="mt-1 text-xs text-slate-500">Published estimate: {{ a.processing_estimate }}</p>
 
