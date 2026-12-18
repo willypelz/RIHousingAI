@@ -2,6 +2,12 @@ import type { Request, Response, NextFunction } from 'express';
 import jwt from 'jsonwebtoken';
 import { where } from '../db/firestore.js';
 
+const PLACEHOLDER_SECRETS = new Set(['', 'dev-secret-change-me', 'change-me-in-production']);
+const isProduction = process.env.NODE_ENV === 'production' || !!process.env.VERCEL;
+if (isProduction && PLACEHOLDER_SECRETS.has(process.env.JWT_SECRET ?? '')) {
+  // Anyone who knows the fallback secret could sign their own admin token, so refuse to start.
+  throw new Error('JWT_SECRET must be set to a strong secret in production.');
+}
 export const JWT_SECRET = process.env.JWT_SECRET || 'dev-secret-change-me';
 
 export interface AuthUser { id: number; email: string; role: string; name: string; }
