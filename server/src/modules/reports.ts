@@ -12,7 +12,7 @@ const LABELS = [
   'RIHousingAI — Project Status Report', 'Generated', 'Project', 'Name', 'Address', 'Development',
   'Applicant', 'Status', 'Approval Pathway', 'Approval', 'Applicability', 'Authority', 'Source',
   'Checklist', 'complete', 'Item', 'Type', 'Review Stages', 'Stage', 'Submitted',
-  'Open Agency Feedback', 'Comment', 'units', 'link', 'verified', 'Important:',
+  'Open Agency Feedback', 'Comment', 'units', 'link', 'verified', 'not yet verified', 'Important:',
   'This report reflects information recorded in RIHousingAI. It is not an official determination. Only the responsible authorities can confirm application completeness, deadlines, and approval status. Verify all requirements and fees with the agencies cited above.',
 ] as const;
 
@@ -100,7 +100,7 @@ th{background:#f7fafc} .badge{padding:.1rem .45rem;border-radius:9999px;font-siz
 <tr><th>${esc(L['Status'])}</th><td>${badge(p.status)}</td></tr></table>
 <h2>${esc(L['Approval Pathway'])}</h2>
 <table><tr><th>${esc(L['Approval'])}</th><th>${esc(L['Applicability'])}</th><th>${esc(L['Status'])}</th><th>${esc(L['Authority'])}</th><th>${esc(L['Source'])}</th></tr>
-${approvals.map(a => `<tr><td>${esc(a.name)}${a.applicability_note ? `<div class="muted">${esc(a.applicability_note)}</div>` : ''}</td><td>${badge(a.applicability)}</td><td>${badge(a.status)}</td><td>${esc(a.agency)}${a.department ? ' — ' + esc(a.department) : ''}</td><td>${a.source_url ? `<a href="${esc(a.source_url)}">${esc(L['link'])}</a> <span class="muted">(${esc(L['verified'])} ${esc(a.last_verified_at)})</span>` : ''}</td></tr>`).join('')}
+${approvals.map(a => `<tr><td>${esc(a.name)}${a.applicability_note ? `<div class="muted">${esc(a.applicability_note)}</div>` : ''}</td><td>${badge(a.applicability)}</td><td>${badge(a.status)}</td><td>${esc(a.agency)}${a.department ? ' — ' + esc(a.department) : ''}</td><td>${a.source_url ? `<a href="${esc(a.source_url)}">${esc(L['link'])}</a> <span class="muted">(${a.last_verified_at ? `${esc(L['verified'])} ${esc(String(a.last_verified_at).slice(0, 10))}` : esc(L['not yet verified'])})</span>` : ''}</td></tr>`).join('')}
 </table>
 <h2>${esc(L['Checklist'])} (${checklist.filter(c => c.status === 'complete').length}/${checklist.length} ${esc(L['complete'])})</h2>
 <table><tr><th>${esc(L['Item'])}</th><th>${esc(L['Type'])}</th><th>${esc(L['Approval'])}</th><th>${esc(L['Status'])}</th></tr>

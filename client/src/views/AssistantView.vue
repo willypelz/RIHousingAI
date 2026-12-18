@@ -1,5 +1,6 @@
 <script setup lang="ts">
 import { ref, onMounted, nextTick } from 'vue';
+import { useRoute } from 'vue-router';
 import { api } from '../api/client';
 import { renderMarkdown } from '../lib/markdown';
 import AppIcon from '../components/AppIcon.vue';
@@ -21,9 +22,14 @@ const SUGGESTIONS = [
   'Which funding programs fit affordable housing?',
 ];
 
+const route = useRoute();
+
 onMounted(async () => {
   projects.value = (await api.get('/projects')).projects;
   if (projects.value.length) projectId.value = String(projects.value[0].id);
+  // Prefilled question handoff (e.g. from Help & FAQs)
+  const q = route.query.q;
+  if (typeof q === 'string' && q.trim()) send(q.trim());
 });
 
 async function send(text?: string) {
@@ -96,7 +102,7 @@ function newConversation() { conversationId.value = null; messages.value = []; l
     <div v-if="lastSources.length" class="mb-3 rounded-md bg-brand-50 p-2 text-xs text-brand-800">
       <strong>Sources consulted:</strong>
       <span v-for="s in lastSources" :key="s.id">
-        · <a :href="s.url" target="_blank" class="underline">{{ s.title }}</a> (verified {{ s.last_verified_at?.slice(0, 10) }}) </span>
+        · <a :href="s.url" target="_blank" class="underline">{{ s.title }}</a> ({{ s.last_verified_at ? 'verified ' + s.last_verified_at.slice(0, 10) : 'not yet verified' }}) </span>
     </div>
 
     <form class="flex gap-2" @submit.prevent="send()">

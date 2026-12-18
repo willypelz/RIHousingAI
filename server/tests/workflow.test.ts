@@ -4,6 +4,7 @@ import request from 'supertest';
 import { createApp } from '../src/app.js';
 import { all, where, deleteWhere, col } from '../src/db/firestore.js';
 import { seed } from '../src/db/seed.js';
+import { retrieveSources } from '../src/ai/retrieval.js';
 
 const app = createApp();
 const email = `test-${Date.now()}@example.com`;
@@ -131,4 +132,10 @@ describe('workflow logic (Cumberland 10-unit project)', () => {
     expect(missing.length).toBeGreaterThan(0);
     expect(missing.every((f: any) => f.evidence)).toBe(true);
   }, 120_000);
+
+  it('statewide sources stay retrievable outside Cumberland', async () => {
+    const warwick = (await all('municipalities')).find((m: any) => m.name === 'Warwick');
+    const found = await retrieveSources('land development subdivision review enabling act completeness', 5, warwick.id);
+    expect(found.some(s => s.title.includes('45-23'))).toBe(true);
+  }, 30_000);
 });

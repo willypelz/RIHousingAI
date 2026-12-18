@@ -51,7 +51,7 @@ Open agency feedback: ${comments.join(' | ') || 'none'}.`;
 
 function fallbackAnswer(sources: Awaited<ReturnType<typeof retrieveSources>>): string {
   const lines = sources.map(s =>
-    `- ${s.title} (${s.authority}) — ${s.summary ?? ''} See: ${s.url} (last verified ${s.last_verified_at ?? 'unknown'})`);
+    `- ${s.title} (${s.authority}) — ${s.summary ?? ''} See: ${s.url} (${s.last_verified_at ? `last verified ${s.last_verified_at}` : 'not yet verified'})`);
   return `AI answering is not configured (no API key), so here are the most relevant official sources for your question:\n\n${lines.join('\n')}\n\nFor a definitive answer, contact the responsible authority listed with each source.`;
 }
 

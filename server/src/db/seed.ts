@@ -1,4 +1,4 @@
-import { insert, all, col, today } from './firestore.js';
+import { insert, all, col } from './firestore.js';
 
 const RI_MUNICIPALITIES = [
   'Barrington','Bristol','Burrillville','Central Falls','Charlestown','Coventry','Cranston','Cumberland',
@@ -42,14 +42,21 @@ export async function seed() {
   const sbcId = await agency('state', 'RI State Building Code Commission', null, '(401) 889-5550', null, '560 Jefferson Blvd, Warwick, RI 02886', 'https://sbcc.ri.gov', false);
   const fmId = await agency('state', 'RI State Fire Marshal', 'Division of Fire Safety', '(401) 889-5551', null, '560 Jefferson Blvd, Warwick, RI 02886', 'https://firemarshal.ri.gov', false);
   const e911Id = await agency('state', 'RI E 9-1-1 / Local Addressing Authority', null, null, null, null, 'https://www.ri911.ri.gov', false);
+  // State statutes are statewide: they must not hang off a municipal agency, or the
+  // municipality filter in retrieval hides them from every other town.
+  const legislatureId = await agency('state', 'Rhode Island General Assembly', 'General Laws', null, null, null, 'http://webserver.rilegislature.gov', false);
+  const statewidePlanningId = await agency('state', 'RI Division of Statewide Planning', null, null, null, null, 'https://planning.ri.gov', false);
+  const zoningAtlasId = await agency('state', 'HousingWorks RI / National Zoning Atlas', null, null, null, null, null, false);
+  const rihousingId = await agency('state', 'RIHousing', null, null, null, null, 'https://www.rihousing.com/developers/', false);
 
-  // Official sources. last_verified_at reflects when this seed data was curated;
-  // the UI must instruct users to re-verify with the authority.
+  // Official sources. last_verified_at stays null (shown as "not yet verified") until a
+  // person checks the source and records the date through PATCH /api/sources/:id.
+  // Never stamp it with the seeding date: that would claim a verification nobody did.
   const source = async (agencyId: number, authority: string, title: string, url: string, summary: string, content: string, feesNote: string | null, processing: string | null) => {
     const s = await insert('official_sources', {
       agency_id: agencyId, authority, title, url, summary, content,
       fees_note: feesNote, processing_estimate: processing,
-      last_verified_at: today(), doc_version: 'seed-curated',
+      last_verified_at: null, doc_version: 'seed-curated',
       published_date: null, effective_date: null,
     });
     return s.id as number;
@@ -68,7 +75,7 @@ Contact the Planning Department at (401) 728-2400 to confirm current submission 
     'Application fees are set by the Town fee schedule; confirm the current amount with the Planning Department before submitting.',
     'RIGL 45-23 sets statutory review periods (e.g., completeness certification within 25 days for master plan). These are published statutory periods, not guaranteed project timelines.');
 
-  const sRigl = await source(planningId,
+  const sRigl = await source(legislatureId,
     'State of Rhode Island General Laws',
     'RIGL Title 45, Chapter 45-23 — Land Development and Subdivision Review Enabling Act',
     'http://webserver.rilegislature.gov/Statutes/TITLE45/45-23/INDEX.htm',
@@ -157,7 +164,7 @@ Confirm sewer availability for the specific parcel with DPW.`,
 
 
   // Zoning and funding reference sources (ground the assistant beyond approvals)
-  await source(sbcId,
+  await source(zoningAtlasId,
     'HousingWorks RI / National Zoning Atlas',
     'Rhode Island Zoning Atlas',
     'https://experience.arcgis.com/experience/e9b8450970b643ee9dd71188ce59e766/',
@@ -165,7 +172,7 @@ Confirm sewer availability for the specific parcel with DPW.`,
     `The RI Zoning Atlas maps every town's zoning districts in a standard format. For each district it records whether one-, two-, three-, and four-or-more-unit housing is allowed by right, by public hearing, or not at all, plus lot sizes. Use it to find a parcel's district, then confirm the rules in the town's ordinance \u2014 the Atlas summarizes the code and can lag recent amendments. The legal answer for a parcel comes from the town's official zoning map and ordinance, or a zoning certificate (RIGL 45-24-54, 20-day response).`,
     null, null);
 
-  await source(sbcId,
+  await source(statewidePlanningId,
     'RI Division of Statewide Planning',
     'RI Land Use Reforms 2022\u20132026 (Technical Paper 173)',
     'https://planning.ri.gov/planning-areas/land-use',
@@ -173,7 +180,7 @@ Confirm sewer availability for the specific parcel with DPW.`,
     `Key 2024\u20132026 reforms that change what a lot can hold: ADUs \u2014 one per lot allowed by right (RIGL 45-24-73, effective June 2024) on owner-occupied lots for family with disabilities, lots of 20,000+ sq ft, or within an existing footprint; towns must allow at least 900\u20131,200 sq ft. Townhouses are a permitted use in districts allowing 2+ units (effective Jan 2026). Zoning must allow housing in some commercial districts and beyond single-family where public water/sewer exist inside the Urban Services Boundary (Jan 2026). Adaptive reuse of commercial buildings to 50%+ residential is a permitted use with minimum-density protections. Parking near frequent transit capped at 1 space/unit (June 2026). Substandard lots of record may not need relief solely for lot size (RIGL 45-24-38, amended repeatedly \u2014 quote current text). Inclusionary zoning: 15% affordable with matching density bonus (Jan 2025). Unified development review lets the planning board grant variances within development review. Zoning certificates must issue within 20 days (RIGL 45-24-54). Always confirm the current statute text.`,
     null, null);
 
-  await source(sbcId,
+  await source(rihousingId,
     'RIHousing',
     'RIHousing Developer Funding Programs',
     'https://www.rihousing.com/developers/',
@@ -235,11 +242,11 @@ Confirm sewer availability for the specific parcel with DPW.`,
   // Grounded only in statewide frameworks (RIGL 45-23, State Building Code, Fire Safety Code).
   await at('planning_generic', 'Municipal Land Development Review', 'planning',
     'Land development / subdivision review by the municipal planning board under RIGL 45-23. Local submission requirements are not yet verified on this platform — confirm with the municipal planning department.',
-    sbcId, { min_units: 2 }, sRigl, null, 'planning', true);
+    null, { min_units: 2 }, sRigl, null, 'planning', true);
 
   await at('building_permit_generic', 'Building Permit', 'building',
     'Building permit from the municipal building official under the RI State Building Code. Confirm local application requirements with the building office.',
-    sbcId, { min_units: 1 }, sSbc, null, 'building', true);
+    null, { min_units: 1 }, sSbc, null, 'building', true);
 
   await at('fire_generic', 'Fire & Life-Safety Plan Review', 'fire',
     'Fire Safety Code plan review by the fire marshal having jurisdiction. Confirm the reviewing authority for this municipality and building type.',
@@ -247,15 +254,15 @@ Confirm sewer availability for the specific parcel with DPW.`,
 
   await at('sewer_generic', 'Sewer Connection / Wastewater Approval', 'utility',
     'Sewer connection approval from the municipal sewer authority for parcels on public sewer. If the parcel is not served by sewer, a RIDEM OWTS permit applies instead.',
-    sbcId, { requires: { sewer_service: 'public_sewer' }, conditional_on_unknown: 'sewer_service', condition_note: 'Applies only if the parcel is served by public sewer; confirm availability with the municipal sewer authority.' }, sRigl, null, 'sewer', true);
+    null, { requires: { sewer_service: 'public_sewer' }, conditional_on_unknown: 'sewer_service', condition_note: 'Applies only if the parcel is served by public sewer; confirm availability with the municipal sewer authority.' }, sRigl, null, 'sewer', true);
 
   await at('water_generic', 'Water Service Connection Approval', 'utility',
     'Water availability confirmation and connection approval from the water supplier serving the parcel.',
-    sbcId, { requires: { water_service: 'public_water' }, conditional_on_unknown: 'water_service', condition_note: 'Confirm the water supplier and service availability for the parcel.' }, sRigl, null, 'water', true);
+    null, { requires: { water_service: 'public_water' }, conditional_on_unknown: 'water_service', condition_note: 'Confirm the water supplier and service availability for the parcel.' }, sRigl, null, 'water', true);
 
   await at('inspections_generic', 'Construction Inspections & Certificate of Occupancy', 'inspection',
     'Required construction milestone inspections and final Certificate of Occupancy from the municipal building official under the RI State Building Code.',
-    sbcId, { min_units: 1 }, sSbc, null, 'inspections', true);
+    null, { min_units: 1 }, sSbc, null, 'inspections', true);
 
   console.log('seed complete');
 }
