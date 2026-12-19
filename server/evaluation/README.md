@@ -22,7 +22,28 @@ This takes about 15 seconds and rewrites the files in `results/`. Each experimen
 | `e2-retrieval.eval.ts` | 5, 6.3 | Runs the platform's own `retrieveSources()` on the 30 labelled questions in `questions.json`, with no municipality, a Cumberland project and a Warwick project, and compares it with a BM25 baseline (k1 = 1.2, b = 0.75). Reports hit@1, hit@5, mean reciprocal rank, Wilson 95% intervals and an exact McNemar test. | `results/e2-retrieval.json` |
 | `e3-completeness-probes.eval.ts` | 5, 6.4 | Passes constructed document texts to the rule-based signature and unit-count checks, both as deployed and as revised, for a project registered with 10 units. | `results/e3-probes.json` |
 
+| `expert-study/e6-expert-study.eval.ts` | 5, 6 (RQ1) | Builds the engine's pathway for the 26 cases in `expert-study/cases.json` (14 real Cumberland projects from public agendas, 12 constructed cases elsewhere), writes the experts' packet and, once completed expert sheets are added, scores the engine against the experts' consensus. See `expert-study/EXPERT-GUIDE.md`. | `results/e6/engine-outputs.json` (do not show to experts), `results/e6/packet/`, `results/e6/summary.json` |
+
 The automated test suite (`npm test`, paper experiment E4) is separate: 30 tests in `tests/`.
+
+## Studies that need people or a model key
+
+These are not part of `npm run evaluate`.
+
+**E5, language-model answers (RQ2).** `llm/e5-llm-ablation.llm.ts` asks 105 questions taken from official Rhode Island FAQ pages (`llm/questions-external.json`, not written by the author) to three set-ups: the model alone, the model with the platform's retrieved sources, and the full platform (sources plus the deterministic project context). Each question is asked three times per set-up.
+
+```bash
+cd server
+export ANTHROPIC_API_KEY=...          # your key; never commit it
+export ANTHROPIC_MODEL=claude-sonnet-5-5   # optional; the model is recorded in the results
+npm run evaluate:llm                  # 945 requests; resumes from results/llm/responses.jsonl if interrupted
+```
+
+`LLM_EVAL_DRY=1 npm run evaluate:llm` runs everything with a fake model, free, to check the set-up. Outputs: `results/llm/auto-metrics.json` (deterministic checks: links not to a given source, dollar amounts and time periods not in the given text, referral to the authority, what a post-generation validator would flag) and `results/llm/labelling/`, a blinded packet of 180 answers (60 questions x 3 set-ups) for two independent raters. Give raters `packet.csv`, `rater-template.csv` and `llm/LABELLING-GUIDE.md`, never `packet-key.json`. Put their sheets back as `results/llm/labelling/rater-<initials>.csv` and run `npm run analyse:llm` for `results/llm/human-labels-summary.json` (per set-up rates with Wilson intervals, exact McNemar tests on paired questions, Cohen's kappa).
+
+**E6, expert study (RQ1).** Give two or three planners or land-use attorneys the files in `results/e6/packet/` and `expert-study/EXPERT-GUIDE.md`. Save their sheets in the same folder as `expert-<initials>.csv` and `other-<initials>.csv`, then run `npm run evaluate`.
+
+**E7, usability study (RQ3).** Protocol, consent form and questionnaire in `usability/PROTOCOL.md`. Needs ethics approval before recruitment.
 
 ## Results before and after the fixes
 
@@ -40,4 +61,4 @@ To reproduce the as-deployed numbers yourself, check out commit c689ee4, copy th
 ## Limits
 
 - The 30 questions and their relevance labels were written by the author after reading the sources, so absolute retrieval scores are optimistic; the comparison between methods on the same set is the informative part.
-- None of these experiments call a language model. The quality of model answers, completeness findings, drafts, translations and summaries is not measured here.
+- E1 to E4 call no language model. Model answers are measured in E5; completeness findings, drafts, translations and summaries are not measured.

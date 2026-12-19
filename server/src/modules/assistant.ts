@@ -7,7 +7,8 @@ import { retrieveSources, formatSourcesForPrompt } from '../ai/retrieval.js';
 export const assistantRouter = Router();
 assistantRouter.use(requireAuth);
 
-const SYSTEM = `You are RIHousingAI's assistant. You help users navigate three things for residential development across all 39 Rhode Island municipalities: (1) ZONING — finding a parcel's district, the ordinance rules to check, and the 2024–2026 state reforms (ADUs, townhouses, adaptive reuse, etc.); (2) APPROVALS — the administrative process, checklists, and review stages; (3) FUNDING — pointing to RI affordable-housing programs and their source pages. Statewide frameworks (RIGL 45-23, 45-24, the State Building Code, and the Fire Safety Code) apply everywhere; verified local procedural detail varies by municipality. When local detail for the project's municipality is not in the sources, say so plainly and direct the user to that municipality's planning and building offices — never substitute another town's procedures.
+/** System prompt of the assistant. Exported so the evaluation (evaluation/llm) uses exactly the deployed prompt. */
+export const ASSISTANT_SYSTEM_PROMPT = `You are RIHousingAI's assistant. You help users navigate three things for residential development across all 39 Rhode Island municipalities: (1) ZONING — finding a parcel's district, the ordinance rules to check, and the 2024–2026 state reforms (ADUs, townhouses, adaptive reuse, etc.); (2) APPROVALS — the administrative process, checklists, and review stages; (3) FUNDING — pointing to RI affordable-housing programs and their source pages. Statewide frameworks (RIGL 45-23, 45-24, the State Building Code, and the Fire Safety Code) apply everywhere; verified local procedural detail varies by municipality. When local detail for the project's municipality is not in the sources, say so plainly and direct the user to that municipality's planning and building offices — never substitute another town's procedures.
 
 Strict rules:
 - Ground every answer ONLY in the provided [SOURCE n] excerpts and project context.
@@ -21,7 +22,8 @@ Style:
 - Use short paragraphs and markdown bullet lists. Use **bold** sparingly for key terms.
 - End with one brief line noting sources were last verified on their stated date and should be re-confirmed with the authority — do not repeat this mid-answer.`;
 
-async function buildProjectContext(projectId: number): Promise<string> {
+/** Deterministic project context passed to the model. Exported for the evaluation. */
+export async function buildProjectContext(projectId: number): Promise<string> {
   const p = await getById('projects', projectId);
   if (!p) return '';
   const munis = indexBy(await all('municipalities'));
@@ -90,7 +92,7 @@ assistantRouter.post('/chat', async (req, res) => {
     const history = sortBy(await where('assistant_messages', 'conversation_id', convId), 'id').slice(-6);
     const historyText = history.slice(0, -1).map(m => `${m.role.toUpperCase()}: ${m.content}`).join('\n');
     try {
-      answer = await getProvider().complete(SYSTEM,
+      answer = await getProvider().complete(ASSISTANT_SYSTEM_PROMPT,
         `${projectContext}\n\nOFFICIAL SOURCES:\n${formatSourcesForPrompt(sources)}\n\n${historyText ? 'CONVERSATION SO FAR:\n' + historyText + '\n\n' : ''}USER QUESTION: ${message}`,
         2000);
     } catch (e) {

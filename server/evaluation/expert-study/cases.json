@@ -1,0 +1,381 @@
+{
+  "description": "Cases for the expert study (E6, RQ1). C-cases are real residential projects taken from public Cumberland agendas (descriptions condensed from the agenda; facts the agenda does not state are marked as not stated or assumed). S-cases are constructed by the author for municipalities without verified local data. engine_facts are the four facts the applicability engine takes; experts see only the description.",
+  "approval_slots": [
+    {
+      "slot": "planning",
+      "label": "Land development or subdivision review by the planning board or administrative officer"
+    },
+    {
+      "slot": "building",
+      "label": "Building permit"
+    },
+    {
+      "slot": "fire",
+      "label": "Fire and life-safety plan review"
+    },
+    {
+      "slot": "sewer",
+      "label": "Sewer connection permit or wastewater approval from the sewer authority"
+    },
+    {
+      "slot": "septic",
+      "label": "RIDEM onsite wastewater treatment system (septic) permit"
+    },
+    {
+      "slot": "water",
+      "label": "Water service connection approval from the water supplier"
+    },
+    {
+      "slot": "stormwater",
+      "label": "RIDEM RIPDES construction stormwater permit"
+    },
+    {
+      "slot": "e911",
+      "label": "Address assignment (E-911)"
+    },
+    {
+      "slot": "inspections",
+      "label": "Construction inspections and certificate of occupancy"
+    }
+  ],
+  "cases": [
+    {
+      "id": "C01",
+      "origin": "real (Cumberland Planning Board or Technical Review Committee agenda)",
+      "municipality": "Cumberland",
+      "description": "Oak Tree Circle, 147 Pound Road (AP 41 Lot 49). Zoning A-2. No public sewer or water. Subdivide into three lots: one keeps the existing single-family house, one holds five new detached 3-bedroom condominium units, one is dedicated open space. Filed as a minor land development / conservation development.",
+      "source_url": "https://clerkshq.com/Content/Cumberland-RI/Planning/2025/jul31_25pbag.htm",
+      "engine_facts": {
+        "units": 5,
+        "construction_kind": "new_construction",
+        "sewer_service": "septic",
+        "water_service": "well"
+      }
+    },
+    {
+      "id": "C02",
+      "origin": "real (Cumberland Planning Board or Technical Review Committee agenda)",
+      "municipality": "Cumberland",
+      "description": "475 Mendon Road (AP 14 Lot 14). Zoning C-1, public water and sewer. Subdivide into two lots: one keeps an existing apartment building, the other gets 12 new residential units, 3 of them affordable. Filed as a major land development / comprehensive permit.",
+      "source_url": "https://clerkshq.com/Content/Cumberland-RI/Planning/2025/jul31_25pbag.htm",
+      "engine_facts": {
+        "units": 12,
+        "construction_kind": "new_construction",
+        "sewer_service": "public_sewer",
+        "water_service": "public_water"
+      }
+    },
+    {
+      "id": "C03",
+      "origin": "real (Cumberland Planning Board or Technical Review Committee agenda)",
+      "municipality": "Cumberland",
+      "description": "Haley's Commons, 75 Manville Hill Road (AP 54 Lots 7 and 8). Zoning R-1, public water and sewer. Two new three-unit buildings, one new two-unit building, and conversion of an existing building into two units: 10 for-sale units, 3 affordable. Relief sought for a multi-household dwelling in R-1, density, setbacks, lot coverage, height and parking setback. Major land development / comprehensive permit.",
+      "source_url": "https://clerkshq.com/Content/Cumberland-RI/Planning/2025/jul31_25pbag.htm",
+      "engine_facts": {
+        "units": 10,
+        "construction_kind": "new_construction",
+        "sewer_service": "public_sewer",
+        "water_service": "public_water"
+      }
+    },
+    {
+      "id": "C04",
+      "origin": "real (Cumberland Planning Board or Technical Review Committee agenda)",
+      "municipality": "Cumberland",
+      "description": "Berkeley Business Center, 30 Martin Street (AP 34 Lot 188). Convert former warehouse space in a mill building into 24 rental apartments. Reviewed as an administrative development plan review. Public water and sewer assumed (mill complex).",
+      "source_url": "https://clerkshq.com/Content/Cumberland-RI/Planning/2025/jul31_25pbag.htm",
+      "engine_facts": {
+        "units": 24,
+        "construction_kind": "conversion",
+        "sewer_service": "public_sewer",
+        "water_service": "public_water"
+      }
+    },
+    {
+      "id": "C05",
+      "origin": "real (Cumberland Planning Board or Technical Review Committee agenda)",
+      "municipality": "Cumberland",
+      "description": "Blackstone Residences, 618 Broad Street (AP 11 Lot 69). Zoning C-1, public water and sewer. 16 condominium townhomes (three bedrooms, garage and driveway each) in five buildings, 4 units affordable. Major land development / comprehensive permit.",
+      "source_url": "https://clerkshq.com/Content/Cumberland-RI/Planning/2025/sep25_25pbag.htm",
+      "engine_facts": {
+        "units": 16,
+        "construction_kind": "new_construction",
+        "sewer_service": "public_sewer",
+        "water_service": "public_water"
+      }
+    },
+    {
+      "id": "C06",
+      "origin": "real (Cumberland Planning Board or Technical Review Committee agenda)",
+      "municipality": "Cumberland",
+      "description": "Steeple and Stone, 295 and 305 Broad Street (AP 4 Lots 264 and 266). Zoning C-1, public water and sewer. Adaptive reuse of a vacant church plus redevelopment of the site into 60 rental units, all affordable. Major land development / comprehensive permit.",
+      "source_url": "https://clerkshq.com/Content/Cumberland-RI/Planning/2025/sep25_25pbag.htm",
+      "engine_facts": {
+        "units": 60,
+        "construction_kind": "conversion",
+        "sewer_service": "public_sewer",
+        "water_service": "public_water"
+      }
+    },
+    {
+      "id": "C07",
+      "origin": "real (Cumberland Planning Board or Technical Review Committee agenda)",
+      "municipality": "Cumberland",
+      "description": "50 Oakwood Avenue (AP 9 Lot 287). Zoning R-2, public water and sewer. Build a new two-family building beside an existing two-family house, for 4 units in total, 2 affordable. Minor land development / comprehensive permit.",
+      "source_url": "https://clerkshq.com/Content/Cumberland-RI/Planning/2025/sep25_25pbag.htm",
+      "engine_facts": {
+        "units": 2,
+        "construction_kind": "new_construction",
+        "sewer_service": "public_sewer",
+        "water_service": "public_water"
+      }
+    },
+    {
+      "id": "C08",
+      "origin": "real (Cumberland Planning Board or Technical Review Committee agenda)",
+      "municipality": "Cumberland",
+      "description": "Diamond Hill Road, 3307, 3311 and 3922 Diamond Hill Road (AP 26 Lots 23, 24, 70). Zoning R-1. Subdivide three lots into five and build a new street, for five single-family houses. Waivers for pavement width and sidewalks likely. Sewer and water service not stated.",
+      "source_url": "https://clerkshq.com/Content/Cumberland-RI/Planning/2026/may28_26pbag.htm",
+      "engine_facts": {
+        "units": 5,
+        "construction_kind": "new_construction",
+        "sewer_service": "unknown",
+        "water_service": "unknown"
+      }
+    },
+    {
+      "id": "C09",
+      "origin": "real (Cumberland Planning Board or Technical Review Committee agenda)",
+      "municipality": "Cumberland",
+      "description": "12 Hillside Road (AP 26 Lot 54). Zoning R-1. Subdivide one lot into two with a shared driveway easement; frontage variances requested. One new single-family house assumed on the new lot. Sewer and water service not stated.",
+      "source_url": "https://clerkshq.com/Content/Cumberland-RI/Planning/2026/may28_26pbag.htm",
+      "engine_facts": {
+        "units": 1,
+        "construction_kind": "new_construction",
+        "sewer_service": "unknown",
+        "water_service": "unknown"
+      }
+    },
+    {
+      "id": "C10",
+      "origin": "real (Cumberland Planning Board or Technical Review Committee agenda)",
+      "municipality": "Cumberland",
+      "description": "24 Park View Trail (AP 64, eight lots). Merge eight lots into five, with a single-family dwelling on each new lot; waiver and dimensional relief requested. Zoning, sewer and water not stated.",
+      "source_url": "https://clerkshq.com/Content/Cumberland-RI/Planning/2026/may28_26pbag.htm",
+      "engine_facts": {
+        "units": 5,
+        "construction_kind": "new_construction",
+        "sewer_service": "unknown",
+        "water_service": "unknown"
+      }
+    },
+    {
+      "id": "C11",
+      "origin": "real (Cumberland Planning Board or Technical Review Committee agenda)",
+      "municipality": "Cumberland",
+      "description": "The Homes at Waterman Pond, 106 and 110 Bear Hill Road (AP 17 Lots 14 and 21). Zoning R-3, public water and sewer. Four new multifamily buildings (two 5-unit, two 4-unit): 18 two-bedroom condominiums, as a conservation development. Major land development, master plan.",
+      "source_url": "https://clerkshq.com/Content/Cumberland-RI/Planning/2026/may28_26pbag.htm",
+      "engine_facts": {
+        "units": 18,
+        "construction_kind": "new_construction",
+        "sewer_service": "public_sewer",
+        "water_service": "public_water"
+      }
+    },
+    {
+      "id": "C12",
+      "origin": "real (Cumberland Planning Board or Technical Review Committee agenda)",
+      "municipality": "Cumberland",
+      "description": "Berkeley Business Center, 30 Martin Street (Assessor 34/188). Zoning I-1 with the Berkeley Mill mixed-use overlay. 50 new dwelling units within the business center. Administrative development plan review. Public water and sewer assumed (mill complex).",
+      "source_url": "https://clerkshq.com/Content/Cumberland-RI/Planning/2026/apr14_26pbag.htm",
+      "engine_facts": {
+        "units": 50,
+        "construction_kind": "conversion",
+        "sewer_service": "public_sewer",
+        "water_service": "public_water"
+      }
+    },
+    {
+      "id": "C13",
+      "origin": "real (Cumberland Planning Board or Technical Review Committee agenda)",
+      "municipality": "Cumberland",
+      "description": "28 Grand Avenue (AP 53 Lots 93 and 94). Zoned R-1 with a requested rezoning to C-2; public water and sewer. New building with a commercial use on the ground floor and two apartments above. Unified development review, master plan, with Town Council recommendation.",
+      "source_url": "https://clerkshq.com/Content/Cumberland-RI/Planning/2024/may30_24pbag.htm",
+      "engine_facts": {
+        "units": 2,
+        "construction_kind": "new_construction",
+        "sewer_service": "public_sewer",
+        "water_service": "public_water"
+      }
+    },
+    {
+      "id": "C14",
+      "origin": "real (Cumberland Planning Board or Technical Review Committee agenda)",
+      "municipality": "Cumberland",
+      "description": "28 Vivian Avenue (AP 53 Lot 55). Zoned R-1 with a requested rezoning to R-2; public water and sewer. Proposed new duplex (two units).",
+      "source_url": "https://clerkshq.com/Content/Cumberland-RI/Planning/2024/may30_24pbag.htm",
+      "engine_facts": {
+        "units": 2,
+        "construction_kind": "new_construction",
+        "sewer_service": "public_sewer",
+        "water_service": "public_water"
+      }
+    },
+    {
+      "id": "S01",
+      "origin": "constructed by the author to cover municipalities without verified local data",
+      "municipality": "Warwick",
+      "description": "Convert an existing single-family house into three apartments. Public sewer and public water.",
+      "source_url": null,
+      "engine_facts": {
+        "units": 3,
+        "construction_kind": "conversion",
+        "sewer_service": "public_sewer",
+        "water_service": "public_water"
+      }
+    },
+    {
+      "id": "S02",
+      "origin": "constructed by the author to cover municipalities without verified local data",
+      "municipality": "Warwick",
+      "description": "New 30-unit apartment building on a 2.5-acre commercially zoned lot. Public sewer and public water.",
+      "source_url": null,
+      "engine_facts": {
+        "units": 30,
+        "construction_kind": "new_construction",
+        "sewer_service": "public_sewer",
+        "water_service": "public_water"
+      }
+    },
+    {
+      "id": "S03",
+      "origin": "constructed by the author to cover municipalities without verified local data",
+      "municipality": "Providence",
+      "description": "New three-family house on a vacant lot. Public sewer and water.",
+      "source_url": null,
+      "engine_facts": {
+        "units": 3,
+        "construction_kind": "new_construction",
+        "sewer_service": "public_sewer",
+        "water_service": "public_water"
+      }
+    },
+    {
+      "id": "S04",
+      "origin": "constructed by the author to cover municipalities without verified local data",
+      "municipality": "Providence",
+      "description": "Convert the upper floors of a commercial building into 12 apartments. Public sewer and water.",
+      "source_url": null,
+      "engine_facts": {
+        "units": 12,
+        "construction_kind": "conversion",
+        "sewer_service": "public_sewer",
+        "water_service": "public_water"
+      }
+    },
+    {
+      "id": "S05",
+      "origin": "constructed by the author to cover municipalities without verified local data",
+      "municipality": "South Kingstown",
+      "description": "Add a detached accessory dwelling unit behind an owner-occupied house. Septic system and private well.",
+      "source_url": null,
+      "engine_facts": {
+        "units": 1,
+        "construction_kind": "addition",
+        "sewer_service": "septic",
+        "water_service": "well"
+      }
+    },
+    {
+      "id": "S06",
+      "origin": "constructed by the author to cover municipalities without verified local data",
+      "municipality": "South Kingstown",
+      "description": "Eight new townhouses on a 4-acre lot. No public sewer; a new septic system is planned. Public water.",
+      "source_url": null,
+      "engine_facts": {
+        "units": 8,
+        "construction_kind": "new_construction",
+        "sewer_service": "septic",
+        "water_service": "public_water"
+      }
+    },
+    {
+      "id": "S07",
+      "origin": "constructed by the author to cover municipalities without verified local data",
+      "municipality": "Westerly",
+      "description": "Addition of a second unit to a single-family house near the shore. Public water; sewer service not known.",
+      "source_url": null,
+      "engine_facts": {
+        "units": 1,
+        "construction_kind": "addition",
+        "sewer_service": "unknown",
+        "water_service": "public_water"
+      }
+    },
+    {
+      "id": "S08",
+      "origin": "constructed by the author to cover municipalities without verified local data",
+      "municipality": "Burrillville",
+      "description": "Six-lot subdivision with six new single-family houses on a new road. Septic and private wells.",
+      "source_url": null,
+      "engine_facts": {
+        "units": 6,
+        "construction_kind": "new_construction",
+        "sewer_service": "septic",
+        "water_service": "well"
+      }
+    },
+    {
+      "id": "S09",
+      "origin": "constructed by the author to cover municipalities without verified local data",
+      "municipality": "Pawtucket",
+      "description": "Convert a vacant mill building into 80 apartments. Public sewer and water.",
+      "source_url": null,
+      "engine_facts": {
+        "units": 80,
+        "construction_kind": "conversion",
+        "sewer_service": "public_sewer",
+        "water_service": "public_water"
+      }
+    },
+    {
+      "id": "S10",
+      "origin": "constructed by the author to cover municipalities without verified local data",
+      "municipality": "Newport",
+      "description": "Convert a large single-family house into two condominium units. Public sewer and water.",
+      "source_url": null,
+      "engine_facts": {
+        "units": 2,
+        "construction_kind": "conversion",
+        "sewer_service": "public_sewer",
+        "water_service": "public_water"
+      }
+    },
+    {
+      "id": "S11",
+      "origin": "constructed by the author to cover municipalities without verified local data",
+      "municipality": "Coventry",
+      "description": "New four-unit building. Sewer and water service not yet determined.",
+      "source_url": null,
+      "engine_facts": {
+        "units": 4,
+        "construction_kind": "new_construction",
+        "sewer_service": "unknown",
+        "water_service": "unknown"
+      }
+    },
+    {
+      "id": "S12",
+      "origin": "constructed by the author to cover municipalities without verified local data",
+      "municipality": "Middletown",
+      "description": "New 20-unit affordable rental building filed as a comprehensive permit. Public sewer and water.",
+      "source_url": null,
+      "engine_facts": {
+        "units": 20,
+        "construction_kind": "new_construction",
+        "sewer_service": "public_sewer",
+        "water_service": "public_water"
+      }
+    }
+  ]
+}
