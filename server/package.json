@@ -7,7 +7,8 @@
     "dev": "tsx watch src/index.ts",
     "start": "tsx src/index.ts",
     "seed": "tsx -e \"import('./src/db/seed.ts').then(m=>m.seed()).then(()=>process.exit(0))\"",
-    "test": "vitest run"
+    "test": "vitest run",
+    "evaluate": "vitest run -c vitest.evaluation.config.ts"
   },
   "dependencies": {
     "@google-cloud/firestore": "^9.3.1",
