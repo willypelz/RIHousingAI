@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this software or its evaluation data, please cite it as below."
+title: "RIHousingAI: an AI-assisted, source-grounded navigator for housing zoning, approvals and funding in Rhode Island"
+type: software
+authors:
+  - family-names: Asefon
+    given-names: Michael Pelumi
+    orcid: "https://orcid.org/0009-0006-1671-8182"
+    affiliation: "National Open University of Nigeria"
+repository-code: "https://github.com/willypelz/RIHousingAI-"
+license: MIT
+keywords:
+  - artificial intelligence
+  - large language models
+  - retrieval-augmented generation
+  - housing permitting
+  - digital government

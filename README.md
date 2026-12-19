@@ -85,3 +85,7 @@ Covers the applicability engine, pathway generation, source-backed checklists, s
 - Seeded sources are curated from official websites and start as "not yet verified"; a `last_verified_at` date is recorded only when staff check a source on the Sources page, and every change is logged. The UI always instructs users to re-verify with the authority.
 - Published processing estimates are stored and displayed distinctly from actual project timelines.
 - Decisions are only ever *recorded* as issued by authorities; the platform makes no approval determinations.
+
+## Licence
+
+The software is released under the [MIT License](LICENSE). The evaluation data and results in `server/evaluation` (the questions and everything under `results/`) are released under [CC BY 4.0](server/evaluation/LICENSE). To cite this work, see [CITATION.cff](CITATION.cff).

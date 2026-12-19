@@ -1,0 +1,13 @@
+Evaluation data and results: Creative Commons Attribution 4.0 International (CC BY 4.0)
+
+Copyright (c) 2026 Michael Pelumi Asefon
+
+The data and results in this folder (questions.json and everything under results/)
+are licensed under the Creative Commons Attribution 4.0 International License.
+You may share and adapt them for any purpose, including commercially, provided you
+give appropriate credit, link to the licence and indicate if changes were made.
+
+Full licence text: https://creativecommons.org/licenses/by/4.0/legalcode
+
+The evaluation scripts in this folder (*.ts) are software and are covered by the
+MIT License in the repository root.
