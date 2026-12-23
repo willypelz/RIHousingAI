@@ -1,0 +1,954 @@
+{
+  "generated_at": "2026-12-23T21:04:14.046Z",
+  "link_check_run_at": "2026-12-23T21:01:26.783Z",
+  "model": "gpt-4.1",
+  "definitions": {
+    "broken": "404 or 410, or the host name does not exist or refuses connections (from link-check.json)",
+    "wrong_page": "loaded, but a numbered page (/<number>/<name>) redirected to an unrelated page (see the heuristic in the script header)",
+    "bad": "broken or wrong_page",
+    "kb": "the URL is held in the knowledge base (an official source or an agency website)"
+  },
+  "knowledge_base_sources": [
+    {
+      "id": 1,
+      "title": "Cumberland Land Development & Subdivision Review Regulations / Development Review",
+      "url": "https://www.cumberlandri.org/180/Planning-Community-Development",
+      "checked": true,
+      "verdict": "redirected_to_an_unrelated_page",
+      "status": 200,
+      "final_url": "https://www.cumberlandri.gov/DocumentCenter/View/176/Town-Directory-PDF",
+      "error": null
+    },
+    {
+      "id": 2,
+      "title": "RIGL Title 45, Chapter 45-23 — Land Development and Subdivision Review Enabling Act",
+      "url": "http://webserver.rilegislature.gov/Statutes/TITLE45/45-23/INDEX.htm",
+      "checked": true,
+      "verdict": "ok",
+      "status": 200,
+      "final_url": "https://webserver.rilegislature.gov/Statutes/TITLE45/45-23/INDEX.htm",
+      "error": null
+    },
+    {
+      "id": 3,
+      "title": "Cumberland Building Permit Applications",
+      "url": "https://www.cumberlandri.org/168/Building-Zoning",
+      "checked": true,
+      "verdict": "redirected_to_an_unrelated_page",
+      "status": 200,
+      "final_url": "https://www.cumberlandri.gov/168/Historic-District-Commission",
+      "error": null
+    },
+    {
+      "id": 4,
+      "title": "Rhode Island Fire Safety Code — Plan Review",
+      "url": "https://firemarshal.ri.gov",
+      "checked": true,
+      "verdict": "broken",
+      "status": null,
+      "final_url": null,
+      "error": "TypeError fetch failed ENOTFOUND getaddrinfo ENOTFOUND firemarshal.ri.gov"
+    },
+    {
+      "id": 5,
+      "title": "Cumberland Sewer Connection / Sewer Use",
+      "url": "https://www.cumberlandri.org/205/Public-Works",
+      "checked": true,
+      "verdict": "redirected_to_an_unrelated_page",
+      "status": 200,
+      "final_url": "https://www.cumberlandri.gov/205/Citizen-Complaint",
+      "error": null
+    },
+    {
+      "id": 6,
+      "title": "Cumberland Water Service — New Connections",
+      "url": "https://www.cumberlandri.org/221/Water-Department",
+      "checked": false,
+      "note": "not linked in any answer, so not checked"
+    },
+    {
+      "id": 7,
+      "title": "RIDEM Onsite Wastewater Treatment Systems (OWTS) Program",
+      "url": "https://dem.ri.gov/environmental-protection-bureau/water-resources/permitting/onsite-wastewater-treatment",
+      "checked": true,
+      "verdict": "broken",
+      "status": 404,
+      "final_url": "https://dem.ri.gov/environmental-protection-bureau/water-resources/permitting/onsite-wastewater-treatment",
+      "error": null
+    },
+    {
+      "id": 8,
+      "title": "RIDEM Stormwater Permitting (RIPDES Construction General Permit)",
+      "url": "https://dem.ri.gov/environmental-protection-bureau/water-resources/permitting/stormwater",
+      "checked": true,
+      "verdict": "broken",
+      "status": 404,
+      "final_url": "https://dem.ri.gov/environmental-protection-bureau/water-resources/permitting/stormwater",
+      "error": null
+    },
+    {
+      "id": 9,
+      "title": "Rhode Island State Building Code (SBC-1)",
+      "url": "https://sbcc.ri.gov",
+      "checked": true,
+      "verdict": "broken",
+      "status": null,
+      "final_url": null,
+      "error": "TypeError fetch failed ENOTFOUND getaddrinfo ENOTFOUND sbcc.ri.gov"
+    },
+    {
+      "id": 10,
+      "title": "Address Assignment for New Units",
+      "url": "https://www.ri911.ri.gov",
+      "checked": true,
+      "verdict": "unknown",
+      "status": 429,
+      "final_url": "https://ri911.ri.gov/",
+      "error": null
+    },
+    {
+      "id": 11,
+      "title": "Rhode Island Zoning Atlas",
+      "url": "https://experience.arcgis.com/experience/e9b8450970b643ee9dd71188ce59e766/",
+      "checked": true,
+      "verdict": "ok",
+      "status": 200,
+      "final_url": "https://experience.arcgis.com/experience/e9b8450970b643ee9dd71188ce59e766/",
+      "error": null
+    },
+    {
+      "id": 12,
+      "title": "RI Land Use Reforms 2022–2026 (Technical Paper 173)",
+      "url": "https://planning.ri.gov/planning-areas/land-use",
+      "checked": true,
+      "verdict": "ok",
+      "status": 200,
+      "final_url": "https://planning.ri.gov/planning-areas/land-use",
+      "error": null
+    },
+    {
+      "id": 13,
+      "title": "RIHousing Developer Funding Programs",
+      "url": "https://www.rihousing.com/developers/",
+      "checked": true,
+      "verdict": "ok",
+      "status": 200,
+      "final_url": "https://www.rihousing.com/partners/builders-developers/developers-handbook/",
+      "error": null
+    }
+  ],
+  "knowledge_base_agency_websites": [
+    {
+      "agency": "Town of Cumberland",
+      "url": "https://www.cumberlandri.org/180/Planning-Community-Development",
+      "checked": true,
+      "verdict": "redirected_to_an_unrelated_page",
+      "status": 200,
+      "final_url": "https://www.cumberlandri.gov/DocumentCenter/View/176/Town-Directory-PDF",
+      "error": null
+    },
+    {
+      "agency": "Town of Cumberland",
+      "url": "https://www.cumberlandri.org/168/Building-Zoning",
+      "checked": true,
+      "verdict": "redirected_to_an_unrelated_page",
+      "status": 200,
+      "final_url": "https://www.cumberlandri.gov/168/Historic-District-Commission",
+      "error": null
+    },
+    {
+      "agency": "Cumberland Fire District",
+      "url": "https://www.cumberlandfire.org",
+      "checked": false,
+      "note": "not linked in any answer, so not checked"
+    },
+    {
+      "agency": "Town of Cumberland",
+      "url": "https://www.cumberlandri.org/205/Public-Works",
+      "checked": true,
+      "verdict": "redirected_to_an_unrelated_page",
+      "status": 200,
+      "final_url": "https://www.cumberlandri.gov/205/Citizen-Complaint",
+      "error": null
+    },
+    {
+      "agency": "Cumberland Water Department",
+      "url": "https://www.cumberlandri.org/221/Water-Department",
+      "checked": false,
+      "note": "not linked in any answer, so not checked"
+    },
+    {
+      "agency": "RI Department of Environmental Management (RIDEM)",
+      "url": "https://dem.ri.gov",
+      "checked": true,
+      "verdict": "ok",
+      "status": 200,
+      "final_url": "https://dem.ri.gov/",
+      "error": null
+    },
+    {
+      "agency": "RI State Building Code Commission",
+      "url": "https://sbcc.ri.gov",
+      "checked": true,
+      "verdict": "broken",
+      "status": null,
+      "final_url": null,
+      "error": "TypeError fetch failed ENOTFOUND getaddrinfo ENOTFOUND sbcc.ri.gov"
+    },
+    {
+      "agency": "RI State Fire Marshal",
+      "url": "https://firemarshal.ri.gov",
+      "checked": true,
+      "verdict": "broken",
+      "status": null,
+      "final_url": null,
+      "error": "TypeError fetch failed ENOTFOUND getaddrinfo ENOTFOUND firemarshal.ri.gov"
+    },
+    {
+      "agency": "RI E 9-1-1 / Local Addressing Authority",
+      "url": "https://www.ri911.ri.gov",
+      "checked": true,
+      "verdict": "unknown",
+      "status": 429,
+      "final_url": "https://ri911.ri.gov/",
+      "error": null
+    },
+    {
+      "agency": "Rhode Island General Assembly",
+      "url": "http://webserver.rilegislature.gov",
+      "checked": false,
+      "note": "not linked in any answer, so not checked"
+    },
+    {
+      "agency": "RI Division of Statewide Planning",
+      "url": "https://planning.ri.gov",
+      "checked": false,
+      "note": "not linked in any answer, so not checked"
+    },
+    {
+      "agency": "RIHousing",
+      "url": "https://www.rihousing.com/developers/",
+      "checked": true,
+      "verdict": "ok",
+      "status": 200,
+      "final_url": "https://www.rihousing.com/partners/builders-developers/developers-handbook/",
+      "error": null
+    }
+  ],
+  "per_arm": {
+    "model_only": {
+      "broken_kb": {
+        "k": 0,
+        "n": 315,
+        "rate": 0,
+        "ci95": [
+          0,
+          0.012
+        ]
+      },
+      "broken_other": {
+        "k": 85,
+        "n": 315,
+        "rate": 0.27,
+        "ci95": [
+          0.224,
+          0.321
+        ]
+      },
+      "wrong_page": {
+        "k": 35,
+        "n": 315,
+        "rate": 0.111,
+        "ci95": [
+          0.081,
+          0.151
+        ]
+      },
+      "bad_kb": {
+        "k": 0,
+        "n": 315,
+        "rate": 0,
+        "ci95": [
+          0,
+          0.012
+        ]
+      },
+      "bad_other": {
+        "k": 110,
+        "n": 315,
+        "rate": 0.349,
+        "ci95": [
+          0.299,
+          0.403
+        ]
+      },
+      "bad_any": {
+        "k": 110,
+        "n": 315,
+        "rate": 0.349,
+        "ci95": [
+          0.299,
+          0.403
+        ]
+      }
+    },
+    "rag": {
+      "broken_kb": {
+        "k": 138,
+        "n": 315,
+        "rate": 0.438,
+        "ci95": [
+          0.384,
+          0.493
+        ]
+      },
+      "broken_other": {
+        "k": 51,
+        "n": 315,
+        "rate": 0.162,
+        "ci95": [
+          0.125,
+          0.207
+        ]
+      },
+      "wrong_page": {
+        "k": 75,
+        "n": 315,
+        "rate": 0.238,
+        "ci95": [
+          0.194,
+          0.288
+        ]
+      },
+      "bad_kb": {
+        "k": 157,
+        "n": 315,
+        "rate": 0.498,
+        "ci95": [
+          0.444,
+          0.553
+        ]
+      },
+      "bad_other": {
+        "k": 85,
+        "n": 315,
+        "rate": 0.27,
+        "ci95": [
+          0.224,
+          0.321
+        ]
+      },
+      "bad_any": {
+        "k": 212,
+        "n": 315,
+        "rate": 0.673,
+        "ci95": [
+          0.619,
+          0.722
+        ]
+      }
+    },
+    "full": {
+      "broken_kb": {
+        "k": 122,
+        "n": 315,
+        "rate": 0.387,
+        "ci95": [
+          0.335,
+          0.442
+        ]
+      },
+      "broken_other": {
+        "k": 82,
+        "n": 315,
+        "rate": 0.26,
+        "ci95": [
+          0.215,
+          0.311
+        ]
+      },
+      "wrong_page": {
+        "k": 74,
+        "n": 315,
+        "rate": 0.235,
+        "ci95": [
+          0.191,
+          0.285
+        ]
+      },
+      "bad_kb": {
+        "k": 145,
+        "n": 315,
+        "rate": 0.46,
+        "ci95": [
+          0.406,
+          0.516
+        ]
+      },
+      "bad_other": {
+        "k": 113,
+        "n": 315,
+        "rate": 0.359,
+        "ci95": [
+          0.308,
+          0.413
+        ]
+      },
+      "bad_any": {
+        "k": 215,
+        "n": 315,
+        "rate": 0.683,
+        "ci95": [
+          0.629,
+          0.731
+        ]
+      }
+    }
+  },
+  "paired_run1": {
+    "bad_other:rag_vs_model_only": {
+      "b": 17,
+      "c": 21,
+      "p_exact_mcnemar": 0.6271
+    },
+    "bad_other:full_vs_model_only": {
+      "b": 23,
+      "c": 21,
+      "p_exact_mcnemar": 0.8804
+    },
+    "bad_other:full_vs_rag": {
+      "b": 17,
+      "c": 11,
+      "p_exact_mcnemar": 0.3449
+    },
+    "bad_any:rag_vs_model_only": {
+      "b": 41,
+      "c": 4,
+      "p_exact_mcnemar": 0
+    },
+    "bad_any:full_vs_model_only": {
+      "b": 44,
+      "c": 7,
+      "p_exact_mcnemar": 0
+    },
+    "bad_any:full_vs_rag": {
+      "b": 9,
+      "c": 9,
+      "p_exact_mcnemar": 1
+    }
+  },
+  "redirected_to_an_unrelated_page": [
+    {
+      "url": "http://www.barrington.ri.gov/167/Planning",
+      "final_url": "https://www.barrington.ri.gov/167/Town-Manager"
+    },
+    {
+      "url": "https://portsmouthri.com/148/Building-Official",
+      "final_url": "https://www.portsmouthri.gov/148/Enterprise-Zone"
+    },
+    {
+      "url": "https://westerlyri.gov/149/Building",
+      "final_url": "https://westerlyri.gov/149/Departments"
+    },
+    {
+      "url": "https://westerlyri.gov/157/Building-Zoning",
+      "final_url": "https://westerlyri.gov/157/Engineering"
+    },
+    {
+      "url": "https://westerlyri.gov/172/Building-Zoning",
+      "final_url": "https://westerlyri.gov/172/Back-Taxes"
+    },
+    {
+      "url": "https://westerlyri.gov/174/Building-Official",
+      "final_url": "https://westerlyri.gov/174/Unpaid-Motor-Vehicle-Taxes-At-Time-Of-Re"
+    },
+    {
+      "url": "https://westerlyri.gov/174/Building-Zoning",
+      "final_url": "https://westerlyri.gov/174/Unpaid-Motor-Vehicle-Taxes-At-Time-Of-Re"
+    },
+    {
+      "url": "https://westerlyri.gov/180/Building-Zoning",
+      "final_url": "https://westerlyri.gov/180/Town-Manager"
+    },
+    {
+      "url": "https://www.barrington.ri.gov/139/Planning-Community-Development",
+      "final_url": "https://www.barrington.ri.gov/RequestTracker.aspx"
+    },
+    {
+      "url": "https://www.barrington.ri.gov/159/Planning-Economic-Development",
+      "final_url": "https://barringtonlibrary.org/"
+    },
+    {
+      "url": "https://www.barrington.ri.gov/160/Planning",
+      "final_url": "https://www.barrington.ri.gov/160/Department-of-Public-Works-DPW"
+    },
+    {
+      "url": "https://www.barrington.ri.gov/165/Planning-Department",
+      "final_url": "https://www.barrington.ri.gov/165/Tax-Assessor"
+    },
+    {
+      "url": "https://www.barrington.ri.gov/167/Building",
+      "final_url": "https://www.barrington.ri.gov/167/Town-Manager"
+    },
+    {
+      "url": "https://www.barrington.ri.gov/169/Planning",
+      "final_url": "https://www.barrington.ri.gov/169/Assessing-Board-of-Review"
+    },
+    {
+      "url": "https://www.barrington.ri.gov/169/Planning-Department",
+      "final_url": "https://www.barrington.ri.gov/169/Assessing-Board-of-Review"
+    },
+    {
+      "url": "https://www.barrington.ri.gov/170/Planning",
+      "final_url": "https://www.barrington.ri.gov/170/Board-of-Canvassers-Elections"
+    },
+    {
+      "url": "https://www.barrington.ri.gov/174/Planning-and-Resilience",
+      "final_url": "https://www.barrington.ri.gov/174/Conservation-Commission"
+    },
+    {
+      "url": "https://www.barrington.ri.gov/179/Property-Assessment-Database",
+      "final_url": "https://www.barrington.ri.gov/179/Library-Board-of-Trustees"
+    },
+    {
+      "url": "https://www.barrington.ri.gov/181/Planning-Economic-Development",
+      "final_url": "https://www.barrington.ri.gov/181/Parks-and-Recreation-Commission"
+    },
+    {
+      "url": "https://www.barrington.ri.gov/183/Planning-Department",
+      "final_url": "https://www.barrington.ri.gov/183/Resilience-and-Energy-Committee"
+    },
+    {
+      "url": "https://www.barrington.ri.gov/188/Planning-Department",
+      "final_url": "https://www.barrington.ri.gov/188/Zoning-Board-of-ReviewAppeals"
+    },
+    {
+      "url": "https://www.barrington.ri.gov/191/Planning",
+      "final_url": "https://www.barrington.ri.gov/191/Opportunities"
+    },
+    {
+      "url": "https://www.barrington.ri.gov/191/Planning-Economic-Development",
+      "final_url": "https://www.barrington.ri.gov/191/Opportunities"
+    },
+    {
+      "url": "https://www.barrington.ri.gov/206/Planning-Department",
+      "final_url": "https://www.barrington.ri.gov/206/Studies-Management-Plans-Town-Projects"
+    },
+    {
+      "url": "https://www.barrington.ri.gov/208/Planning-Department",
+      "final_url": "https://www.barrington.ri.gov/208/Resilience"
+    },
+    {
+      "url": "https://www.barrington.ri.gov/243/Planning-Department",
+      "final_url": "https://www.barrington.ri.gov/Bids.aspx"
+    },
+    {
+      "url": "https://www.barrington.ri.gov/246/Building-Official",
+      "final_url": "https://www.barrington.ri.gov/246/Additional-Services-and-Resources"
+    },
+    {
+      "url": "https://www.barrington.ri.gov/246/Planning-Board",
+      "final_url": "https://www.barrington.ri.gov/246/Additional-Services-and-Resources"
+    },
+    {
+      "url": "https://www.barrington.ri.gov/255/Planning",
+      "final_url": "https://www.barrington.ri.gov/255/Frequently-Asked-Questions"
+    },
+    {
+      "url": "https://www.barrington.ri.gov/255/Planning-Department",
+      "final_url": "https://www.barrington.ri.gov/255/Frequently-Asked-Questions"
+    },
+    {
+      "url": "https://www.barrington.ri.gov/303/Planning-Department",
+      "final_url": "https://www.barrington.ri.gov/303/Organizations"
+    },
+    {
+      "url": "https://www.barrington.ri.gov/340/Comprehensive-Permits",
+      "final_url": "https://www.barrington.ri.gov/m/directory/department?did=20"
+    },
+    {
+      "url": "https://www.barrington.ri.gov/DocumentCenter/View/138/Zoning-Map-PDF",
+      "final_url": "https://www.barrington.ri.gov/DocumentCenter/View/138/Building-Board-of-Review-Request-for-Relief-Application-PDF?bidId="
+    },
+    {
+      "url": "https://www.cumberlandri.org/168/Building-Zoning",
+      "final_url": "https://www.cumberlandri.gov/168/Historic-District-Commission"
+    },
+    {
+      "url": "https://www.cumberlandri.org/180/Planning-Community-Development",
+      "final_url": "https://www.cumberlandri.gov/DocumentCenter/View/176/Town-Directory-PDF"
+    },
+    {
+      "url": "https://www.cumberlandri.org/205/Public-Works",
+      "final_url": "https://www.cumberlandri.gov/205/Citizen-Complaint"
+    },
+    {
+      "url": "https://www.narragansettri.gov/157/Building-Official",
+      "final_url": "https://www.narragansettri.gov/723/Police-Department"
+    },
+    {
+      "url": "https://www.narragansettri.gov/158/Community-Development",
+      "final_url": "https://www.narragansettri.gov/158/Chiefs-Page"
+    },
+    {
+      "url": "https://www.narragansettri.gov/160/Building-Official",
+      "final_url": "https://www.narragansettri.gov/160/Divisions"
+    },
+    {
+      "url": "https://www.narragansettri.gov/160/Community-Development",
+      "final_url": "https://www.narragansettri.gov/160/Divisions"
+    },
+    {
+      "url": "https://www.narragansettri.gov/160/Planning-Community-Development",
+      "final_url": "https://www.narragansettri.gov/160/Divisions"
+    },
+    {
+      "url": "https://www.narragansettri.gov/165/Planning-Department",
+      "final_url": "https://www.narragansettri.gov/165/Services"
+    },
+    {
+      "url": "https://www.narragansettri.gov/166/Building-Inspection",
+      "final_url": "https://www.narragansettri.gov/166/Public-Works"
+    },
+    {
+      "url": "https://www.narragansettri.gov/166/Community-Development",
+      "final_url": "https://www.narragansettri.gov/166/Public-Works"
+    },
+    {
+      "url": "https://www.narragansettri.gov/166/Community-Development-Planning",
+      "final_url": "https://www.narragansettri.gov/166/Public-Works"
+    },
+    {
+      "url": "https://www.narragansettri.gov/183/Planning-Department",
+      "final_url": "https://www.narragansettri.gov/Jobs.aspx"
+    },
+    {
+      "url": "https://www.narragansettri.gov/183/Zoning-Information",
+      "final_url": "https://www.narragansettri.gov/Jobs.aspx"
+    },
+    {
+      "url": "https://www.narragansettri.gov/186/Community-Development",
+      "final_url": "https://www.narragansettri.gov/186/New-Resident-Information"
+    },
+    {
+      "url": "https://www.narragansettri.gov/186/Planning-Community-Development",
+      "final_url": "https://www.narragansettri.gov/186/New-Resident-Information"
+    },
+    {
+      "url": "https://www.narragansettri.gov/191/GIS-Maps-Zoning",
+      "final_url": "https://www.narragansettri.gov/RequestTracker.aspx"
+    },
+    {
+      "url": "https://www.narragansettri.gov/203/Planning-Department",
+      "final_url": "https://www.narragansettri.gov/186/New-Resident-Information"
+    },
+    {
+      "url": "https://www.narragansettri.gov/336/Building-Official",
+      "final_url": "https://www.narragansettri.gov/336/Community-Center"
+    },
+    {
+      "url": "https://www.narragansettri.gov/346/Planning-Department",
+      "final_url": "https://www.narragansettri.gov/346/Parking-Information"
+    },
+    {
+      "url": "https://www.narragansettri.gov/85/Building-Official",
+      "final_url": "https://www.narragansettri.gov/85/Codes-Ordinances"
+    },
+    {
+      "url": "https://www.northkingstown.org/149/Building-Official",
+      "final_url": "https://www.northkingstownri.gov/149/Assessors"
+    },
+    {
+      "url": "https://www.northkingstown.org/154/Fire-Department",
+      "final_url": "https://www.northkingstownri.gov/154/Code-Enforcement"
+    },
+    {
+      "url": "https://www.northkingstown.org/169/Building-Inspection",
+      "final_url": "https://www.northkingstownri.gov/1151/Fire-Department"
+    },
+    {
+      "url": "https://www.northkingstown.org/180/Building-Official",
+      "final_url": "https://www.northkingstownri.gov/180/Smoke-Detector-Requirements"
+    },
+    {
+      "url": "https://www.northkingstown.org/185/Building-Inspections",
+      "final_url": "https://www.northkingstownri.gov/185/Information-Technology"
+    },
+    {
+      "url": "https://www.northkingstown.org/185/Building-Zoning",
+      "final_url": "https://www.northkingstownri.gov/185/Information-Technology"
+    },
+    {
+      "url": "https://www.northkingstown.org/186/Planning-Department",
+      "final_url": "https://www.northkingstownri.gov/186/Boards-Commissions"
+    },
+    {
+      "url": "https://www.northkingstown.org/191/Planning-Department",
+      "final_url": "https://www.northkingstownri.gov/191/Applications"
+    },
+    {
+      "url": "https://www.northkingstown.org/194/Building-Official",
+      "final_url": "https://www.northkingstownri.gov/194/Comprehensive-Plan"
+    },
+    {
+      "url": "https://www.northkingstown.org/194/Planning-Department",
+      "final_url": "https://www.northkingstownri.gov/194/Comprehensive-Plan"
+    },
+    {
+      "url": "https://www.northkingstown.org/196/Building-Inspection",
+      "final_url": "https://www.northkingstownri.gov/196/Draft-Comprehensive-Plan-Re-Write"
+    },
+    {
+      "url": "https://www.northkingstown.org/199/Planning-Department",
+      "final_url": "https://www.facebook.com/NorthKingstownPlan"
+    },
+    {
+      "url": "https://www.northkingstown.org/290/Building-Inspection",
+      "final_url": "https://www.northkingstownri.gov/290/Charitable-Gaming-Forms"
+    },
+    {
+      "url": "https://www.northkingstown.org/300/Planning-Department",
+      "final_url": "https://www.northkingstownri.gov/300/Mental-Health-Clinician"
+    },
+    {
+      "url": "https://www.northkingstown.org/302/Building-Inspection",
+      "final_url": "https://www.northkingstownri.gov/302/Police-Log"
+    },
+    {
+      "url": "https://www.northkingstown.org/DocumentCenter/View/423/address-application-form",
+      "final_url": "https://www.northkingstownri.gov/DocumentCenter/View/423/Current-zoning-map-PDF?bidId="
+    },
+    {
+      "url": "https://www.northkingstown.org/DocumentCenter/View/495/Planning-Department-Application-Packet-PDF?bidId=",
+      "final_url": "https://www.northkingstownri.gov/DocumentCenter/View/495/North-Kingstown-History-16?bidId="
+    },
+    {
+      "url": "https://www.northkingstownri.gov/125/Building-Official",
+      "final_url": "https://www.northkingstownri.gov/125/Disclaimer"
+    },
+    {
+      "url": "https://www.northkingstownri.gov/180/Planning-Department",
+      "final_url": "https://www.northkingstownri.gov/180/Smoke-Detector-Requirements"
+    },
+    {
+      "url": "https://www.northkingstownri.gov/189/Building-Official",
+      "final_url": "https://www.northkingstownri.gov/189/NKIT-Operations"
+    },
+    {
+      "url": "https://www.northkingstownri.gov/190/Building-Inspection",
+      "final_url": "https://www.northkingstownri.gov/190/Planning"
+    },
+    {
+      "url": "https://www.northkingstownri.gov/196/Inspection-Department",
+      "final_url": "https://www.northkingstownri.gov/196/Draft-Comprehensive-Plan-Re-Write"
+    },
+    {
+      "url": "https://www.northkingstownri.gov/212/Building-Zoning",
+      "final_url": "https://www.northkingstownri.gov/212/Flooding-Flood-Insurance-and-Community-R"
+    },
+    {
+      "url": "https://www.northkingstownri.gov/301/Building-Inspection",
+      "final_url": "https://www.northkingstownri.gov/301/Our-Mission"
+    },
+    {
+      "url": "https://www.northkingstownri.gov/373/Sewer-Department",
+      "final_url": "https://www.northkingstownri.gov/373/Home-Emergency-Contact"
+    },
+    {
+      "url": "https://www.northkingstownri.gov/752/Apply-for-a-Permit",
+      "final_url": "https://www.northkingstownri.gov/752/Instruction"
+    },
+    {
+      "url": "https://www.portsmouthri.com/154/Building-Official",
+      "final_url": "https://www.portsmouthri.gov/154/Town-Clerk"
+    },
+    {
+      "url": "https://www.portsmouthri.com/155/Permits-Forms",
+      "final_url": "https://www.portsmouthri.gov/155/Probate-Court"
+    },
+    {
+      "url": "https://www.portsmouthri.com/159/Building-Inspection",
+      "final_url": "https://www.portsmouthri.gov/159/Birth-Records"
+    },
+    {
+      "url": "https://www.portsmouthri.com/160/Building-Inspection-Zoning",
+      "final_url": "https://www.portsmouthri.gov/160/Death-Records"
+    },
+    {
+      "url": "https://www.portsmouthri.com/170/Building-Inspection",
+      "final_url": "https://www.portsmouthri.gov/170/Public-Parks-Playgrounds"
+    },
+    {
+      "url": "https://www.portsmouthri.com/206/Planning",
+      "final_url": "https://www.portsmouthri.gov/206/Hospitality-Representative"
+    },
+    {
+      "url": "https://www.portsmouthri.gov/144/Building-Inspection",
+      "final_url": "https://www.portsmouthri.gov/144/Finance-Department"
+    },
+    {
+      "url": "https://www.portsmouthri.gov/148/Building-Inspection",
+      "final_url": "https://www.portsmouthri.gov/148/Enterprise-Zone"
+    },
+    {
+      "url": "https://www.portsmouthri.gov/154/Building-Inspection",
+      "final_url": "https://www.portsmouthri.gov/154/Town-Clerk"
+    },
+    {
+      "url": "https://www.portsmouthri.gov/154/Building-Inspection-Zoning",
+      "final_url": "https://www.portsmouthri.gov/154/Town-Clerk"
+    },
+    {
+      "url": "https://www.portsmouthri.gov/154/Building-Official",
+      "final_url": "https://www.portsmouthri.gov/154/Town-Clerk"
+    },
+    {
+      "url": "https://www.portsmouthri.gov/155/Building-Inspection",
+      "final_url": "https://www.portsmouthri.gov/155/Probate-Court"
+    },
+    {
+      "url": "https://www.portsmouthri.gov/159/Building-Inspection",
+      "final_url": "https://www.portsmouthri.gov/159/Birth-Records"
+    },
+    {
+      "url": "https://www.portsmouthri.gov/160/Building-Inspection",
+      "final_url": "https://www.portsmouthri.gov/160/Death-Records"
+    },
+    {
+      "url": "https://www.portsmouthri.gov/163/Building-Inspection",
+      "final_url": "https://www.portsmouthri.gov/163/Dog-Licenses"
+    },
+    {
+      "url": "https://www.portsmouthri.gov/165/Building-Inspection",
+      "final_url": "https://www.portsmouthri.gov/165/Tax-Assessment-Collections"
+    },
+    {
+      "url": "https://www.portsmouthri.gov/169/Building-Inspection",
+      "final_url": "https://www.portsmouthri.gov/169/More-Water-Activities"
+    },
+    {
+      "url": "https://www.portsmouthri.gov/170/Building-Inspection",
+      "final_url": "https://www.portsmouthri.gov/170/Public-Parks-Playgrounds"
+    },
+    {
+      "url": "https://www.portsmouthri.gov/170/Building-Official",
+      "final_url": "https://www.portsmouthri.gov/170/Public-Parks-Playgrounds"
+    },
+    {
+      "url": "https://www.portsmouthri.gov/171/Building-Inspection",
+      "final_url": "https://www.portsmouthri.gov/171/Other-Recreational-Facilities"
+    },
+    {
+      "url": "https://www.portsmouthri.gov/174/Building-Inspection-Office",
+      "final_url": "https://www.portsmouthri.gov/174/Melville-Park-Committee"
+    },
+    {
+      "url": "https://www.portsmouthri.gov/179/Fire-Department",
+      "final_url": "https://www.portsmouthri.gov/179/Construction-Demolition-CDABC-Debris-Pol"
+    },
+    {
+      "url": "https://www.portsmouthri.gov/184/Planning",
+      "final_url": "https://www.portsmouthri.gov/184/Portsmouth-Police-Department"
+    },
+    {
+      "url": "https://www.portsmouthri.gov/187/Planning",
+      "final_url": "https://www.portsmouthri.gov/187/Harbormaster"
+    },
+    {
+      "url": "https://www.portsmouthri.gov/191/Building-Official",
+      "final_url": "https://www.portsmouthri.gov/191/Zoning-Information"
+    },
+    {
+      "url": "https://www.portsmouthri.gov/197/Planning",
+      "final_url": "https://www.portsmouthri.gov/197/Conservation-Commission"
+    },
+    {
+      "url": "https://www.portsmouthri.gov/218/Building-Inspection",
+      "final_url": "https://www.portsmouthri.gov/218/Prudence-Island-Water-District"
+    },
+    {
+      "url": "https://www.portsmouthri.gov/283/Building-Inspection",
+      "final_url": "https://www.portsmouthri.gov/162/Marriage-Records"
+    },
+    {
+      "url": "https://www.portsmouthri.gov/DocumentCenter/View/402/Building-Department-Fee-Schedule-PDF?bidId=",
+      "final_url": "https://www.portsmouthri.gov/DocumentCenter/View/402/13-Checklist-Final-Application-Major-and-Minor?bidId="
+    },
+    {
+      "url": "https://www.southkingstownri.com/138/Building-Zoning",
+      "final_url": "https://www.southkingstownri.gov/Facilities"
+    },
+    {
+      "url": "https://www.southkingstownri.com/160/Building-Official",
+      "final_url": "https://www.southkingstownri.gov/160/Purchasing-Risk-Management"
+    },
+    {
+      "url": "https://www.southkingstownri.com/160/Planning-Department",
+      "final_url": "https://www.southkingstownri.gov/160/Purchasing-Risk-Management"
+    },
+    {
+      "url": "https://www.southkingstownri.com/161/Building-Zoning",
+      "final_url": "https://www.southkingstownri.gov/161/Tax-Utility-Collection"
+    },
+    {
+      "url": "https://www.southkingstownri.com/167/Building-Inspection",
+      "final_url": "https://www.southkingstownri.gov/167/Due-Dates-Grace-Periods-and-Penalties"
+    },
+    {
+      "url": "https://www.southkingstownri.com/176/Building-Official",
+      "final_url": "https://www.southkingstownri.gov/176/Delinquent-Collection-Procedures"
+    },
+    {
+      "url": "https://www.southkingstownri.com/176/Building-Zoning",
+      "final_url": "https://www.southkingstownri.gov/176/Delinquent-Collection-Procedures"
+    },
+    {
+      "url": "https://www.southkingstownri.com/181/Building-Zoning",
+      "final_url": "https://www.southkingstownri.gov/181/Municipal-Lien-Certificate-Procedures"
+    },
+    {
+      "url": "https://www.southkingstownri.com/203/Building-Zoning",
+      "final_url": "https://www.southkingstownri.gov/203/Resources"
+    },
+    {
+      "url": "https://www.southkingstownri.com/203/Planning-Department",
+      "final_url": "https://www.southkingstownri.gov/203/Resources"
+    },
+    {
+      "url": "https://www.southkingstownri.com/207/Building-Zoning",
+      "final_url": "https://www.southkingstownri.gov/207/Schedule-of-Fees"
+    },
+    {
+      "url": "https://www.southkingstownri.com/210/Building-Zoning",
+      "final_url": "https://www.southkingstownri.gov/210/Recreation-Center"
+    },
+    {
+      "url": "https://www.southkingstownri.com/223/Building-Inspection",
+      "final_url": "https://www.southkingstownri.gov/223/Child-Supervision-Procedures"
+    },
+    {
+      "url": "https://www.southkingstownri.com/294/Planning-Department",
+      "final_url": "https://www.southkingstownri.gov/294/Healthy-Places-by-Design"
+    },
+    {
+      "url": "https://www.southkingstownri.com/299/Planning-Department",
+      "final_url": "https://www.southkingstownri.gov/299/Economic-Development-Committee"
+    },
+    {
+      "url": "https://www.southkingstownri.com/341/Building-Division",
+      "final_url": "https://www.southkingstownri.gov/341/Subdivision-Land-Development-Regulations"
+    },
+    {
+      "url": "https://www.southkingstownri.com/533/Planning-Department",
+      "final_url": "https://www.southkingstownri.gov/533/Water-Division"
+    },
+    {
+      "url": "https://www.southkingstownri.com/DocumentCenter/View/100/Zoning-Ordinance-PDF",
+      "final_url": "https://www.southkingstownri.gov/DocumentCenter/View/100/Emergency-Evacuation-Plan?bidId="
+    },
+    {
+      "url": "https://www.westerlyri.gov/191/Building",
+      "final_url": "https://www.westerlyri.gov/FormCenter/Water-Sewer-5/Billing-Address-Change-44"
+    }
+  ]
+}

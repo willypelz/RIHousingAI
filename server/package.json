@@ -13,7 +13,8 @@
     "evaluate:llm": "vitest run -c vitest.llm.config.ts e5-llm-ablation",
     "analyse:llm": "vitest run -c vitest.llm.config.ts e5-analyse-labels",
     "analyse:links": "vitest run -c vitest.llm.config.ts e5-link-analysis",
-    "check:links": "vitest run -c vitest.llm.config.ts e5-link-check"
+    "check:links": "vitest run -c vitest.llm.config.ts e5-link-check",
+    "analyse:link-sources": "vitest run -c vitest.llm.config.ts e5-link-sources"
   },
   "dependencies": {
     "@google-cloud/firestore": "^9.3.1",
