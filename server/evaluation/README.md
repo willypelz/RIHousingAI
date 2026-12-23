@@ -40,11 +40,17 @@ export ANTHROPIC_MODEL=claude-sonnet-5-5   # optional; the model is recorded in 
 npm run evaluate:llm                  # 945 requests; resumes from results/llm/responses.jsonl if interrupted
 ```
 
+To use OpenAI instead, set `AI_PROVIDER=openai`, `OPENAI_API_KEY` and `OPENAI_MODEL` (the paper's run used `gpt-4.1`, reported by the API as `gpt-4.1-2025-04-14`). The keys can also go in `server/.env`, which is git-ignored. Re-running with the same model and the cached `responses.jsonl` makes no requests and reproduces `auto-metrics.json` exactly.
+
+`npm run analyse:links` then writes `results/llm/link-analysis.json`: paired comparisons between set-ups on the first run of each question (exact McNemar), the same rates without the 25 paraphrased questions and with and without the septic-program questions, and how many answers link to pages outside the knowledge base or to a municipal domain other than the one the municipality's own FAQ uses (paper Section 6.8). It makes no model calls.
+
+`npm run check:links` requests every distinct link in the answers once and writes `results/llm/link-check.json`: per set-up, how many answers contain a link that is broken (404 or 410, or a host name that does not exist or refuses connections), with paired comparisons on the first run. Sites that refuse automated requests, time out or return server errors are reported as unknown, never as broken. It needs internet access, makes no model calls, and records when it ran, since websites change.
+
 `LLM_EVAL_DRY=1 npm run evaluate:llm` runs everything with a fake model, free, to check the set-up. Outputs: `results/llm/auto-metrics.json` (deterministic checks: links not to a given source, dollar amounts and time periods not in the given text, referral to the authority, what a post-generation validator would flag) and `results/llm/labelling/`, a blinded packet of 180 answers (60 questions x 3 set-ups) for two independent raters. Give raters `packet.csv`, `rater-template.csv` and `llm/LABELLING-GUIDE.md`, never `packet-key.json`. Put their sheets back as `results/llm/labelling/rater-<initials>.csv` and run `npm run analyse:llm` for `results/llm/human-labels-summary.json` (per set-up rates with Wilson intervals, exact McNemar tests on paired questions, Cohen's kappa).
 
-**E6, expert study (RQ1).** Give two or three planners or land-use attorneys the files in `results/e6/packet/` and `expert-study/EXPERT-GUIDE.md`. Save their sheets in the same folder as `expert-<initials>.csv` and `other-<initials>.csv`, then run `npm run evaluate`.
+**E6, expert study (RQ1).** Give two or three planners or land-use attorneys the files in `results/e6/packet/` and `expert-study/EXPERT-GUIDE.md`. Save their sheets in the same folder as `expert-<initials>.csv` and `other-<initials>.csv`, then run `npm run evaluate`. The two primary outcomes are the missed-requirement rate and the hedging rate (the engine says conditional where the experts gave a definite label); they are always reported together. Items the experts mark U are excluded from every outcome and counted in `undeterminable_items_excluded`.
 
-**E7, usability study (RQ3).** Protocol, consent form and questionnaire in `usability/PROTOCOL.md`. Needs ethics approval before recruitment.
+**E7, usability study (RQ3).** Protocol, consent form and questionnaire in `usability/PROTOCOL.md`. Needs ethics approval before recruitment (an independent IRB if you have no institution).
 
 ## Results before and after the fixes
 
@@ -62,4 +68,4 @@ To reproduce the as-deployed numbers yourself, check out commit c689ee4, copy th
 ## Limits
 
 - The 30 questions and their relevance labels were written by the author after reading the sources, so absolute retrieval scores are optimistic; the comparison between methods on the same set is the informative part.
-- E1 to E4 call no language model. Model answers are measured in E5; completeness findings, drafts, translations and summaries are not measured.
+- E1 to E4 call no language model. Model answers are measured in E5, with one model (GPT-4.1) that is not the one the deployed instance calls; completeness findings, drafts, translations and summaries are not measured.

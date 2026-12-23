@@ -4,9 +4,10 @@
 the approvals a project needs, faster and with fewer errors, and do they trust it appropriately?
 
 **Before you start: ethics approval.** This study involves human participants. Obtain approval (or a
-written exemption) from your institution's research ethics committee before recruiting anyone, and
-keep the approval reference for the submission form. The expert study (E6) should be submitted to
-the same committee; it is usually treated as minimal risk.
+written exemption) from a research ethics committee before recruiting anyone, and keep the approval
+reference for the submission form. A researcher without an institution can use an independent
+institutional review board (IRB), or a collaborator's university committee. Ask the same board whether
+the expert study (E6) and the answer rating (E5) need review; both are usually treated as minimal risk.
 
 ## Design
 
@@ -58,7 +59,7 @@ Analyse interview notes with a simple thematic coding by two people if possible.
 ## Consent form (template)
 
 > **Study:** Helping housing applicants identify required approvals in Rhode Island.
-> **Researcher:** [name, institution, contact email]. **Ethics approval:** [reference].
+> **Researcher:** [name, affiliation, contact email]. **Ethics approval:** [reference].
 >
 > You are invited to try two ways of finding out which approvals a housing project needs, and to
 > tell us what you think. The session takes about 60 minutes. We will record your answers, the time

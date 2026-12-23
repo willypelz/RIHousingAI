@@ -95,6 +95,8 @@ it('E6 expert study', async () => {
   }
 
   const score = (subset: string[]) => {
+    // Items the experts could not determine (U) are excluded from every outcome; their number is reported.
+    const undeterminable = subset.filter(k => consensus.get(k) === 'U').length;
     const items = subset.filter(k => consensus.has(k) && consensus.get(k) !== 'U');
     const pair = (k: string) => [consensus.get(k)!, ENGINE_TO_LABEL[engine[k.split('|')[0]][k.split('|')[1]].applicability]] as const;
     const count = (f: (e: string, g: string) => boolean) => items.filter(k => { const [e, g] = pair(k); return f(e, g); }).length;
@@ -105,10 +107,14 @@ it('E6 expert study', async () => {
     for (const e of ['R', 'C', 'N']) confusion[`experts_${e}`] = Object.fromEntries(['R', 'C', 'N'].map(g => [`engine_${g}`, count((x, y) => x === e && y === g)]));
     return {
       items_with_consensus: n,
+      undeterminable_items_excluded: undeterminable,
+      // Primary outcomes, always reported together (paper Section 5, E6): an engine that answered
+      // 'conditional' everywhere would score perfectly on the first and badly on the second.
+      primary_outcomes: ['missed_requirement_of_required', 'hedged_conditional_where_experts_were_definite'],
       exact_agreement: rate(count((e, g) => e === g)),
       missed_requirement_of_required: rate(count((e, g) => e === 'R' && g === 'N'), requiredN),
       wrongly_marked_applicable_of_not_required: rate(count((e, g) => e === 'N' && g === 'R'), notRequiredN),
-      hedged_conditional_where_experts_were_definite: rate(count((e, g) => e !== 'C' && g === 'C')),
+      hedged_conditional_where_experts_were_definite: rate(count((e, g) => e !== 'C' && g === 'C'), requiredN + notRequiredN),
       engine_vs_consensus_kappa: cohenKappa(items.map(k => pair(k)[0]), items.map(k => pair(k)[1])),
       confusion,
     };

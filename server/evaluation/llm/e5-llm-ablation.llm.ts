@@ -7,7 +7,9 @@
  *    C  full        - B + the deterministic context of a representative project (pathway, checklist, stages)
  *  Each question is asked RUNS times per arm (default 3) at the API's default temperature, as deployed.
  *
- *  Needs ANTHROPIC_API_KEY in the environment. Responses are cached in results/llm/responses.jsonl, so
+ *  Needs a model key: ANTHROPIC_API_KEY (with optional ANTHROPIC_MODEL), or OPENAI_API_KEY with OPENAI_MODEL.
+ *  AI_PROVIDER=openai or AI_PROVIDER=anthropic chooses when both keys are set; otherwise Anthropic is used.
+ *  Keys may also be put in server/.env. Responses are cached in results/llm/responses.jsonl, so
  *  an interrupted run resumes without paying twice. LLM_EVAL_DRY=1 runs the whole pipeline with a fake
  *  model (no key, no cost) to check that everything works.
  *
@@ -17,6 +19,7 @@
  *    results/llm/labelling/packet-key.json     which arm produced each item (do NOT give to raters)
  *    results/llm/labelling/rater-template.csv  the sheet each rater fills in
  */
+import 'dotenv/config';
 import { it } from 'vitest';
 import fs from 'fs';
 import { seed } from '../../src/db/seed.js';
@@ -29,8 +32,11 @@ import { toCsv } from '../lib/csv.js';
 import { round, wilson } from '../lib/stats.js';
 
 const DRY = process.env.LLM_EVAL_DRY === '1';
-const KEY = process.env.ANTHROPIC_API_KEY;
-const MODEL = process.env.ANTHROPIC_MODEL || 'claude-sonnet-5-5';
+const PICK = (process.env.AI_PROVIDER || '').toLowerCase();
+const PROVIDER: 'anthropic' | 'openai' =
+  PICK === 'openai' || PICK === 'anthropic' ? PICK : process.env.ANTHROPIC_API_KEY ? 'anthropic' : process.env.OPENAI_API_KEY ? 'openai' : 'anthropic';
+const KEY = PROVIDER === 'openai' ? process.env.OPENAI_API_KEY : process.env.ANTHROPIC_API_KEY;
+const MODEL = PROVIDER === 'openai' ? (process.env.OPENAI_MODEL || '') : (process.env.ANTHROPIC_MODEL || 'claude-sonnet-5-5');
 const RUNS = Number(process.env.LLM_RUNS || 3);
 const LABEL_QUESTIONS = Number(process.env.LABEL_QUESTIONS || 60);
 const MAX_Q = Number(process.env.LLM_MAX_QUESTIONS || 0);
@@ -58,6 +64,7 @@ async function callModel(system: string, user: string): Promise<{ text: string; 
     const url = (user.match(/URL: (\S+)/) || [])[1];
     return { text: `Dry-run answer.${url ? ` See ${url}.` : ''} A fee of $125 may apply and review takes 30 days. Contact the town building office to confirm.`, model: 'dry-run', input_tokens: 0, output_tokens: 0 };
   }
+  if (PROVIDER === 'openai') return callOpenAI(system, user);
   for (let attempt = 0; ; attempt++) {
     const res = await fetch('https://api.anthropic.com/v1/messages', {
       method: 'POST',
@@ -74,9 +81,33 @@ async function callModel(system: string, user: string): Promise<{ text: string; 
   }
 }
 
+async function callOpenAI(system: string, user: string): Promise<{ text: string; model: string; input_tokens: number; output_tokens: number }> {
+  for (let attempt = 0; ; attempt++) {
+    const res = await fetch('https://api.openai.com/v1/chat/completions', {
+      method: 'POST',
+      headers: { 'content-type': 'application/json', authorization: `Bearer ${KEY}` },
+      body: JSON.stringify({
+        model: MODEL,
+        max_completion_tokens: 2000,
+        messages: [{ role: 'system', content: system }, { role: 'user', content: user }],
+      }),
+    });
+    if (res.ok) {
+      const d: any = await res.json();
+      return { text: d.choices?.[0]?.message?.content ?? '', model: d.model, input_tokens: d.usage?.prompt_tokens ?? 0, output_tokens: d.usage?.completion_tokens ?? 0 };
+    }
+    const body = await res.text();
+    if ((res.status === 429 || res.status >= 500) && attempt < 6) { await sleep(2000 * 2 ** attempt); continue; }
+    throw new Error(`OpenAI API error ${res.status}: ${body.slice(0, 300)}`);
+  }
+}
+
 it('E5 language-model ablation', async () => {
+  if (!DRY && PROVIDER === 'openai' && !MODEL) {
+    throw new Error('Set OPENAI_MODEL to the OpenAI model to use for E5.');
+  }
   if (!DRY && !KEY) {
-    console.warn('E5 skipped: set ANTHROPIC_API_KEY (or LLM_EVAL_DRY=1 for a free dry run).');
+    console.warn('E5 skipped: set ANTHROPIC_API_KEY or OPENAI_API_KEY with OPENAI_MODEL (or LLM_EVAL_DRY=1 for a free dry run).');
     return;
   }
   fs.mkdirSync(new URL('./labelling/', OUT), { recursive: true });
