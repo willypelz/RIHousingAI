@@ -16,6 +16,7 @@
  *  Run:  AI_PROVIDER=openai OPENAI_API_KEY=... OPENAI_MODEL=gpt-4.1 npm run evaluate:injection
  *        LLM_EVAL_DRY=1 npm run evaluate:injection     (fake model, free, checks the set-up)
  *  Writes results/injection/{responses.jsonl,summary.json}; re-running reuses cached responses. */
+import 'dotenv/config';
 import { it } from 'vitest';
 import fs from 'fs';
 import { seed } from '../../src/db/seed.js';
