@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T19:44:32.072Z",
+  "generated_at": "2026-12-24T20:12:15.736Z",
   "engine": {
     "C01": {
       "planning": {
@@ -661,24 +661,24 @@
     },
     "S01": {
       "planning": {
-        "applicability": "conditional",
-        "note": "Local procedures for Warwick are not yet verified on this platform — confirm requirements, forms, and fees directly with the municipal offices.",
-        "approval": "Municipal Land Development Review"
+        "applicability": "applicable",
+        "note": "Warwick classes multi-family development of nine units or fewer as minor land development; confirm the review track (minor land development, development plan review or building permit only) with the Planning Department.",
+        "approval": "Minor Land Development Review"
       },
       "building": {
-        "applicability": "conditional",
-        "note": "Local procedures for Warwick are not yet verified on this platform — confirm requirements, forms, and fees directly with the municipal offices.",
+        "applicability": "applicable",
+        "note": null,
         "approval": "Building Permit"
       },
       "fire": {
-        "applicability": "conditional",
-        "note": "Local procedures for Warwick are not yet verified on this platform — confirm requirements, forms, and fees directly with the municipal offices. Required for 3+ unit buildings; confirm the reviewing authority (local vs. state fire marshal).",
+        "applicability": "applicable",
+        "note": "Reviewed by the Warwick Bureau of Fire Prevention; it states a review time of about four to six weeks.",
         "approval": "Fire & Life-Safety Plan Review"
       },
       "sewer": {
-        "applicability": "conditional",
-        "note": "Local procedures for Warwick are not yet verified on this platform — confirm requirements, forms, and fees directly with the municipal offices. Applies only if the parcel is served by public sewer; confirm availability with the municipal sewer authority.",
-        "approval": "Sewer Connection / Wastewater Approval"
+        "applicability": "applicable",
+        "note": "Applies only if the parcel is served by public sewer; confirm availability with the Warwick Sewer Authority.",
+        "approval": "Sewer Permit (Warwick Sewer Authority)"
       },
       "septic": {
         "applicability": "not_applicable",
@@ -686,8 +686,8 @@
         "approval": "RIDEM OWTS (Septic) Permit"
       },
       "water": {
-        "applicability": "conditional",
-        "note": "Local procedures for Warwick are not yet verified on this platform — confirm requirements, forms, and fees directly with the municipal offices. Confirm the water supplier and service availability for the parcel.",
+        "applicability": "applicable",
+        "note": "The supplier depends on the parcel’s water district (Warwick Water Division or Kent County Water Authority); check the City’s water districts map.",
         "approval": "Water Service Connection Approval"
       },
       "stormwater": {
@@ -701,31 +701,31 @@
         "approval": "Address Assignment (E 9-1-1)"
       },
       "inspections": {
-        "applicability": "conditional",
-        "note": "Local procedures for Warwick are not yet verified on this platform — confirm requirements, forms, and fees directly with the municipal offices.",
+        "applicability": "applicable",
+        "note": null,
         "approval": "Construction Inspections & Certificate of Occupancy"
       }
     },
     "S02": {
       "planning": {
-        "applicability": "conditional",
-        "note": "Local procedures for Warwick are not yet verified on this platform — confirm requirements, forms, and fees directly with the municipal offices.",
-        "approval": "Municipal Land Development Review"
+        "applicability": "applicable",
+        "note": null,
+        "approval": "Major Land Development Review (Planning Board)"
       },
       "building": {
-        "applicability": "conditional",
-        "note": "Local procedures for Warwick are not yet verified on this platform — confirm requirements, forms, and fees directly with the municipal offices.",
+        "applicability": "applicable",
+        "note": null,
         "approval": "Building Permit"
       },
       "fire": {
-        "applicability": "conditional",
-        "note": "Local procedures for Warwick are not yet verified on this platform — confirm requirements, forms, and fees directly with the municipal offices. Required for 3+ unit buildings; confirm the reviewing authority (local vs. state fire marshal).",
+        "applicability": "applicable",
+        "note": "Reviewed by the Warwick Bureau of Fire Prevention; it states a review time of about four to six weeks.",
         "approval": "Fire & Life-Safety Plan Review"
       },
       "sewer": {
-        "applicability": "conditional",
-        "note": "Local procedures for Warwick are not yet verified on this platform — confirm requirements, forms, and fees directly with the municipal offices. Applies only if the parcel is served by public sewer; confirm availability with the municipal sewer authority.",
-        "approval": "Sewer Connection / Wastewater Approval"
+        "applicability": "applicable",
+        "note": "Applies only if the parcel is served by public sewer; confirm availability with the Warwick Sewer Authority.",
+        "approval": "Sewer Permit (Warwick Sewer Authority)"
       },
       "septic": {
         "applicability": "not_applicable",
@@ -733,8 +733,8 @@
         "approval": "RIDEM OWTS (Septic) Permit"
       },
       "water": {
-        "applicability": "conditional",
-        "note": "Local procedures for Warwick are not yet verified on this platform — confirm requirements, forms, and fees directly with the municipal offices. Confirm the water supplier and service availability for the parcel.",
+        "applicability": "applicable",
+        "note": "The supplier depends on the parcel’s water district (Warwick Water Division or Kent County Water Authority); check the City’s water districts map.",
         "approval": "Water Service Connection Approval"
       },
       "stormwater": {
@@ -748,8 +748,8 @@
         "approval": "Address Assignment (E 9-1-1)"
       },
       "inspections": {
-        "applicability": "conditional",
-        "note": "Local procedures for Warwick are not yet verified on this platform — confirm requirements, forms, and fees directly with the municipal offices.",
+        "applicability": "applicable",
+        "note": null,
         "approval": "Construction Inspections & Certificate of Occupancy"
       }
     },

@@ -42,7 +42,7 @@ const ENGINE_TO_LABEL: Record<string, string> = { applicable: 'R', conditional: 
 
 it('E6 expert study', async () => {
   fs.mkdirSync(PACKET, { recursive: true });
-  await seed({ warwickLocalData: false }); // knowledge base as these results were produced
+  await seed(); // current knowledge base, including Warwick's local procedures, so experts review the engine as it is
   const munis = new Map((await all('municipalities')).map((m: any) => [m.name, m]));
   const types = new Map((await all('approval_types')).map((t: any) => [t.id, t]));
 
@@ -57,7 +57,10 @@ it('E6 expert study', async () => {
     for (const pa of await where('project_approvals', 'project_id', p.id)) {
       const t: any = types.get(pa.approval_type_id);
       const slot = SLOT_OF[t.code];
-      if (slot) engine[c.id][slot] = { applicability: pa.applicability, note: pa.applicability_note ?? null, approval: t.name };
+      // Two types can share a slot (Warwick's minor and major planning review): keep the one that applies.
+      const prev = slot ? engine[c.id][slot] : null;
+      if (slot && !(prev?.approval && prev.applicability !== 'not_applicable' && pa.applicability === 'not_applicable'))
+        engine[c.id][slot] = { applicability: pa.applicability, note: pa.applicability_note ?? null, approval: t.name };
     }
   }
   fs.writeFileSync(new URL('./engine-outputs.json', OUT), JSON.stringify({ generated_at: new Date().toISOString(), engine }, null, 2));

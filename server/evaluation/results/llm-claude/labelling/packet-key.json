@@ -1,0 +1,722 @@
+{
+  "I001": {
+    "qid": "X010",
+    "arm": "model_only"
+  },
+  "I002": {
+    "qid": "X069",
+    "arm": "model_only"
+  },
+  "I003": {
+    "qid": "X009",
+    "arm": "full"
+  },
+  "I004": {
+    "qid": "X056",
+    "arm": "model_only"
+  },
+  "I005": {
+    "qid": "X067",
+    "arm": "model_only"
+  },
+  "I006": {
+    "qid": "X080",
+    "arm": "rag"
+  },
+  "I007": {
+    "qid": "X044",
+    "arm": "rag"
+  },
+  "I008": {
+    "qid": "X031",
+    "arm": "full"
+  },
+  "I009": {
+    "qid": "X020",
+    "arm": "full"
+  },
+  "I010": {
+    "qid": "X030",
+    "arm": "full"
+  },
+  "I011": {
+    "qid": "X082",
+    "arm": "model_only"
+  },
+  "I012": {
+    "qid": "X045",
+    "arm": "model_only"
+  },
+  "I013": {
+    "qid": "X104",
+    "arm": "full"
+  },
+  "I014": {
+    "qid": "X009",
+    "arm": "model_only"
+  },
+  "I015": {
+    "qid": "X014",
+    "arm": "rag"
+  },
+  "I016": {
+    "qid": "X102",
+    "arm": "rag"
+  },
+  "I017": {
+    "qid": "X067",
+    "arm": "full"
+  },
+  "I018": {
+    "qid": "X036",
+    "arm": "model_only"
+  },
+  "I019": {
+    "qid": "X086",
+    "arm": "rag"
+  },
+  "I020": {
+    "qid": "X037",
+    "arm": "full"
+  },
+  "I021": {
+    "qid": "X053",
+    "arm": "full"
+  },
+  "I022": {
+    "qid": "X010",
+    "arm": "full"
+  },
+  "I023": {
+    "qid": "X103",
+    "arm": "rag"
+  },
+  "I024": {
+    "qid": "X020",
+    "arm": "model_only"
+  },
+  "I025": {
+    "qid": "X036",
+    "arm": "full"
+  },
+  "I026": {
+    "qid": "X033",
+    "arm": "rag"
+  },
+  "I027": {
+    "qid": "X037",
+    "arm": "rag"
+  },
+  "I028": {
+    "qid": "X034",
+    "arm": "model_only"
+  },
+  "I029": {
+    "qid": "X080",
+    "arm": "full"
+  },
+  "I030": {
+    "qid": "X053",
+    "arm": "model_only"
+  },
+  "I031": {
+    "qid": "X032",
+    "arm": "rag"
+  },
+  "I032": {
+    "qid": "X059",
+    "arm": "rag"
+  },
+  "I033": {
+    "qid": "X090",
+    "arm": "model_only"
+  },
+  "I034": {
+    "qid": "X004",
+    "arm": "rag"
+  },
+  "I035": {
+    "qid": "X070",
+    "arm": "rag"
+  },
+  "I036": {
+    "qid": "X070",
+    "arm": "full"
+  },
+  "I037": {
+    "qid": "X059",
+    "arm": "model_only"
+  },
+  "I038": {
+    "qid": "X004",
+    "arm": "full"
+  },
+  "I039": {
+    "qid": "X088",
+    "arm": "full"
+  },
+  "I040": {
+    "qid": "X072",
+    "arm": "full"
+  },
+  "I041": {
+    "qid": "X094",
+    "arm": "full"
+  },
+  "I042": {
+    "qid": "X093",
+    "arm": "full"
+  },
+  "I043": {
+    "qid": "X077",
+    "arm": "rag"
+  },
+  "I044": {
+    "qid": "X067",
+    "arm": "rag"
+  },
+  "I045": {
+    "qid": "X003",
+    "arm": "full"
+  },
+  "I046": {
+    "qid": "X083",
+    "arm": "rag"
+  },
+  "I047": {
+    "qid": "X038",
+    "arm": "rag"
+  },
+  "I048": {
+    "qid": "X034",
+    "arm": "full"
+  },
+  "I049": {
+    "qid": "X046",
+    "arm": "full"
+  },
+  "I050": {
+    "qid": "X097",
+    "arm": "full"
+  },
+  "I051": {
+    "qid": "X007",
+    "arm": "model_only"
+  },
+  "I052": {
+    "qid": "X012",
+    "arm": "rag"
+  },
+  "I053": {
+    "qid": "X072",
+    "arm": "model_only"
+  },
+  "I054": {
+    "qid": "X095",
+    "arm": "rag"
+  },
+  "I055": {
+    "qid": "X013",
+    "arm": "model_only"
+  },
+  "I056": {
+    "qid": "X028",
+    "arm": "full"
+  },
+  "I057": {
+    "qid": "X048",
+    "arm": "rag"
+  },
+  "I058": {
+    "qid": "X103",
+    "arm": "full"
+  },
+  "I059": {
+    "qid": "X097",
+    "arm": "model_only"
+  },
+  "I060": {
+    "qid": "X070",
+    "arm": "model_only"
+  },
+  "I061": {
+    "qid": "X066",
+    "arm": "full"
+  },
+  "I062": {
+    "qid": "X032",
+    "arm": "full"
+  },
+  "I063": {
+    "qid": "X069",
+    "arm": "rag"
+  },
+  "I064": {
+    "qid": "X066",
+    "arm": "model_only"
+  },
+  "I065": {
+    "qid": "X011",
+    "arm": "full"
+  },
+  "I066": {
+    "qid": "X082",
+    "arm": "rag"
+  },
+  "I067": {
+    "qid": "X083",
+    "arm": "model_only"
+  },
+  "I068": {
+    "qid": "X077",
+    "arm": "model_only"
+  },
+  "I069": {
+    "qid": "X097",
+    "arm": "rag"
+  },
+  "I070": {
+    "qid": "X060",
+    "arm": "full"
+  },
+  "I071": {
+    "qid": "X032",
+    "arm": "model_only"
+  },
+  "I072": {
+    "qid": "X072",
+    "arm": "rag"
+  },
+  "I073": {
+    "qid": "X039",
+    "arm": "full"
+  },
+  "I074": {
+    "qid": "X010",
+    "arm": "rag"
+  },
+  "I075": {
+    "qid": "X084",
+    "arm": "model_only"
+  },
+  "I076": {
+    "qid": "X011",
+    "arm": "rag"
+  },
+  "I077": {
+    "qid": "X104",
+    "arm": "rag"
+  },
+  "I078": {
+    "qid": "X054",
+    "arm": "model_only"
+  },
+  "I079": {
+    "qid": "X039",
+    "arm": "model_only"
+  },
+  "I080": {
+    "qid": "X048",
+    "arm": "model_only"
+  },
+  "I081": {
+    "qid": "X019",
+    "arm": "rag"
+  },
+  "I082": {
+    "qid": "X054",
+    "arm": "full"
+  },
+  "I083": {
+    "qid": "X088",
+    "arm": "model_only"
+  },
+  "I084": {
+    "qid": "X092",
+    "arm": "full"
+  },
+  "I085": {
+    "qid": "X093",
+    "arm": "rag"
+  },
+  "I086": {
+    "qid": "X033",
+    "arm": "model_only"
+  },
+  "I087": {
+    "qid": "X028",
+    "arm": "model_only"
+  },
+  "I088": {
+    "qid": "X044",
+    "arm": "full"
+  },
+  "I089": {
+    "qid": "X090",
+    "arm": "full"
+  },
+  "I090": {
+    "qid": "X060",
+    "arm": "model_only"
+  },
+  "I091": {
+    "qid": "X082",
+    "arm": "full"
+  },
+  "I092": {
+    "qid": "X064",
+    "arm": "model_only"
+  },
+  "I093": {
+    "qid": "X004",
+    "arm": "model_only"
+  },
+  "I094": {
+    "qid": "X007",
+    "arm": "rag"
+  },
+  "I095": {
+    "qid": "X009",
+    "arm": "rag"
+  },
+  "I096": {
+    "qid": "X094",
+    "arm": "model_only"
+  },
+  "I097": {
+    "qid": "X062",
+    "arm": "model_only"
+  },
+  "I098": {
+    "qid": "X001",
+    "arm": "model_only"
+  },
+  "I099": {
+    "qid": "X056",
+    "arm": "full"
+  },
+  "I100": {
+    "qid": "X086",
+    "arm": "model_only"
+  },
+  "I101": {
+    "qid": "X080",
+    "arm": "model_only"
+  },
+  "I102": {
+    "qid": "X098",
+    "arm": "model_only"
+  },
+  "I103": {
+    "qid": "X093",
+    "arm": "model_only"
+  },
+  "I104": {
+    "qid": "X058",
+    "arm": "full"
+  },
+  "I105": {
+    "qid": "X095",
+    "arm": "model_only"
+  },
+  "I106": {
+    "qid": "X048",
+    "arm": "full"
+  },
+  "I107": {
+    "qid": "X034",
+    "arm": "rag"
+  },
+  "I108": {
+    "qid": "X077",
+    "arm": "full"
+  },
+  "I109": {
+    "qid": "X021",
+    "arm": "model_only"
+  },
+  "I110": {
+    "qid": "X020",
+    "arm": "rag"
+  },
+  "I111": {
+    "qid": "X007",
+    "arm": "full"
+  },
+  "I112": {
+    "qid": "X031",
+    "arm": "rag"
+  },
+  "I113": {
+    "qid": "X013",
+    "arm": "full"
+  },
+  "I114": {
+    "qid": "X036",
+    "arm": "rag"
+  },
+  "I115": {
+    "qid": "X045",
+    "arm": "full"
+  },
+  "I116": {
+    "qid": "X084",
+    "arm": "full"
+  },
+  "I117": {
+    "qid": "X050",
+    "arm": "rag"
+  },
+  "I118": {
+    "qid": "X050",
+    "arm": "model_only"
+  },
+  "I119": {
+    "qid": "X062",
+    "arm": "rag"
+  },
+  "I120": {
+    "qid": "X013",
+    "arm": "rag"
+  },
+  "I121": {
+    "qid": "X003",
+    "arm": "model_only"
+  },
+  "I122": {
+    "qid": "X092",
+    "arm": "rag"
+  },
+  "I123": {
+    "qid": "X019",
+    "arm": "full"
+  },
+  "I124": {
+    "qid": "X046",
+    "arm": "model_only"
+  },
+  "I125": {
+    "qid": "X101",
+    "arm": "full"
+  },
+  "I126": {
+    "qid": "X003",
+    "arm": "rag"
+  },
+  "I127": {
+    "qid": "X053",
+    "arm": "rag"
+  },
+  "I128": {
+    "qid": "X021",
+    "arm": "rag"
+  },
+  "I129": {
+    "qid": "X031",
+    "arm": "model_only"
+  },
+  "I130": {
+    "qid": "X058",
+    "arm": "rag"
+  },
+  "I131": {
+    "qid": "X014",
+    "arm": "full"
+  },
+  "I132": {
+    "qid": "X102",
+    "arm": "model_only"
+  },
+  "I133": {
+    "qid": "X060",
+    "arm": "rag"
+  },
+  "I134": {
+    "qid": "X095",
+    "arm": "full"
+  },
+  "I135": {
+    "qid": "X069",
+    "arm": "full"
+  },
+  "I136": {
+    "qid": "X019",
+    "arm": "model_only"
+  },
+  "I137": {
+    "qid": "X062",
+    "arm": "full"
+  },
+  "I138": {
+    "qid": "X030",
+    "arm": "model_only"
+  },
+  "I139": {
+    "qid": "X103",
+    "arm": "model_only"
+  },
+  "I140": {
+    "qid": "X066",
+    "arm": "rag"
+  },
+  "I141": {
+    "qid": "X012",
+    "arm": "full"
+  },
+  "I142": {
+    "qid": "X086",
+    "arm": "full"
+  },
+  "I143": {
+    "qid": "X098",
+    "arm": "full"
+  },
+  "I144": {
+    "qid": "X054",
+    "arm": "rag"
+  },
+  "I145": {
+    "qid": "X101",
+    "arm": "rag"
+  },
+  "I146": {
+    "qid": "X001",
+    "arm": "full"
+  },
+  "I147": {
+    "qid": "X064",
+    "arm": "full"
+  },
+  "I148": {
+    "qid": "X028",
+    "arm": "rag"
+  },
+  "I149": {
+    "qid": "X021",
+    "arm": "full"
+  },
+  "I150": {
+    "qid": "X037",
+    "arm": "model_only"
+  },
+  "I151": {
+    "qid": "X014",
+    "arm": "model_only"
+  },
+  "I152": {
+    "qid": "X038",
+    "arm": "full"
+  },
+  "I153": {
+    "qid": "X050",
+    "arm": "full"
+  },
+  "I154": {
+    "qid": "X102",
+    "arm": "full"
+  },
+  "I155": {
+    "qid": "X098",
+    "arm": "rag"
+  },
+  "I156": {
+    "qid": "X058",
+    "arm": "model_only"
+  },
+  "I157": {
+    "qid": "X104",
+    "arm": "model_only"
+  },
+  "I158": {
+    "qid": "X033",
+    "arm": "full"
+  },
+  "I159": {
+    "qid": "X045",
+    "arm": "rag"
+  },
+  "I160": {
+    "qid": "X056",
+    "arm": "rag"
+  },
+  "I161": {
+    "qid": "X084",
+    "arm": "rag"
+  },
+  "I162": {
+    "qid": "X039",
+    "arm": "rag"
+  },
+  "I163": {
+    "qid": "X016",
+    "arm": "rag"
+  },
+  "I164": {
+    "qid": "X094",
+    "arm": "rag"
+  },
+  "I165": {
+    "qid": "X092",
+    "arm": "model_only"
+  },
+  "I166": {
+    "qid": "X088",
+    "arm": "rag"
+  },
+  "I167": {
+    "qid": "X046",
+    "arm": "rag"
+  },
+  "I168": {
+    "qid": "X083",
+    "arm": "full"
+  },
+  "I169": {
+    "qid": "X016",
+    "arm": "full"
+  },
+  "I170": {
+    "qid": "X044",
+    "arm": "model_only"
+  },
+  "I171": {
+    "qid": "X059",
+    "arm": "full"
+  },
+  "I172": {
+    "qid": "X030",
+    "arm": "rag"
+  },
+  "I173": {
+    "qid": "X011",
+    "arm": "model_only"
+  },
+  "I174": {
+    "qid": "X101",
+    "arm": "model_only"
+  },
+  "I175": {
+    "qid": "X064",
+    "arm": "rag"
+  },
+  "I176": {
+    "qid": "X090",
+    "arm": "rag"
+  },
+  "I177": {
+    "qid": "X016",
+    "arm": "model_only"
+  },
+  "I178": {
+    "qid": "X038",
+    "arm": "model_only"
+  },
+  "I179": {
+    "qid": "X001",
+    "arm": "rag"
+  },
+  "I180": {
+    "qid": "X012",
+    "arm": "model_only"
+  }
+}
