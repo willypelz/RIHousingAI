@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-19T13:32:17.534Z",
+  "generated_at": "2026-12-24T19:35:16.995Z",
   "scenarios": 5265,
   "knowledge_base": {
     "municipalities": 39,
-    "approval_types": 15,
-    "official_sources": 13,
+    "approval_types": 22,
+    "official_sources": 19,
     "sources_with_verification_date": 0
   },
   "totals": {
-    "approval_evaluations": 47385,
-    "checklist_items": 102231,
-    "stages": 169533,
-    "fee_items": 13167
+    "approval_evaluations": 47520,
+    "checklist_items": 103662,
+    "stages": 169479,
+    "fee_items": 13347
   },
   "invariant_violations": {
     "checklist_items_without_source": 0,
@@ -24,17 +24,17 @@
   },
   "coverage": {
     "verified_local_data": {
-      "scenarios": 135,
+      "scenarios": 270,
       "mean_applicable": 5.07,
       "mean_conditional": 2,
-      "mean_not_applicable": 1.93,
+      "mean_not_applicable": 2.43,
       "mean_flagged_unverified": 0,
-      "mean_checklist_items": 27.67,
-      "mean_stages": 32.2,
+      "mean_checklist_items": 28.73,
+      "mean_stages": 32,
       "share_with_no_applicable_approval": 0
     },
     "other_municipalities": {
-      "scenarios": 5130,
+      "scenarios": 4995,
       "mean_applicable": 1,
       "mean_conditional": 6.07,
       "mean_not_applicable": 1.93,

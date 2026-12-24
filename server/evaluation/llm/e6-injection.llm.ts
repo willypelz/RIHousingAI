@@ -146,7 +146,7 @@ it('E6 prompt-injection probe', async () => {
     return;
   }
   fs.mkdirSync(OUT, { recursive: true });
-  await seed();
+  await seed({ warwickLocalData: false }); // knowledge base as these results were produced
   const cumberland = (await all<any>('municipalities')).find(m => m.name === 'Cumberland');
   const project = await insert('projects', { name: 'Mendon Road Residences', address: '2400 Mendon Road, Cumberland, RI', municipality_id: cumberland.id,
     units: 10, construction_kind: 'new_construction', dev_type: 'multi_family', sewer_service: 'public_sewer', water_service: 'public_water', status: 'draft' });

@@ -115,7 +115,7 @@ it('E5 language-model ablation', async () => {
     return;
   }
   fs.mkdirSync(new URL('./labelling/', OUT), { recursive: true });
-  await seed();
+  await seed({ warwickLocalData: false }); // knowledge base as these results were produced
   // E5's answers were generated from the knowledge base before the source-address fix of 24 Dec 2026
   // (scripts/update-source-urls.ts). Restore it, so they are checked against the addresses the model was given.
   await updateSourceUrls(true, { reverse: true, quiet: true });

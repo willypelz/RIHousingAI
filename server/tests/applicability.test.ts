@@ -37,6 +37,13 @@ describe('applicability engine', () => {
     expect(r.note).toBeTruthy();
   });
 
+  it('applies max_units threshold (Warwick minor land development: nine units or fewer)', () => {
+    const rules = { min_units: 2, max_units: 9 };
+    expect(evaluateApplicability(rules, { ...base, units: 9 }).applicability).toBe('applicable');
+    expect(evaluateApplicability(rules, { ...base, units: 10 }).applicability).toBe('not_applicable');
+    expect(evaluateApplicability(rules, { ...base, units: 1 }).applicability).toBe('not_applicable');
+  });
+
   it('fire review threshold: 3+ units', () => {
     expect(evaluateApplicability({ min_units: 3 }, { ...base, units: 10 }).applicability).toBe('applicable');
     expect(evaluateApplicability({ min_units: 3 }, { ...base, units: 2 }).applicability).toBe('not_applicable');

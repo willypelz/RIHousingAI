@@ -25,6 +25,14 @@ export const STAGE_TEMPLATES: Record<string, string[]> = {
   inspection: ['inspections','final_signoff'],
 };
 
+/** Stage templates for particular approval codes, used instead of their category's template.
+ *  Warwick's minor land development review (nine units or fewer) has preliminary and final plan
+ *  stages and, under RIGL 45-23-38, no public hearing unless a street is created or unified
+ *  development review is requested. */
+export const STAGE_OVERRIDES: Record<string, string[]> = {
+  warwick_planning_minor: ['preparation','submission','completeness_review','technical_review','rai','revisions','decision','conditions'],
+};
+
 export interface ChecklistTemplateItem {
   title: string;
   item_type: 'form'|'document'|'plan'|'certification'|'fee'|'instruction'|'prerequisite'|'referral'|'hearing';
@@ -83,6 +91,63 @@ export const CHECKLIST_TEMPLATES: Record<string, ChecklistTemplateItem[]> = {
     { title: 'Building permit issued (prerequisite)', item_type: 'prerequisite', description: 'Inspections begin after the building permit is issued.' },
     { title: 'Milestone inspections', item_type: 'instruction', description: 'Schedule required inspections (footing/foundation, framing, electrical, mechanical, plumbing, insulation, fire) with the Building Official at prescribed milestones.' },
     { title: 'Final inspections and Certificate of Occupancy', item_type: 'certification', description: 'Final inspections by building and fire officials, then Certificate of Occupancy from the Building Official before occupancy.' },
+  ],
+
+  // Warwick: from the City's Subdivision and Land Development Review Regulations (adopted 8 May 2024),
+  // the Planning Board's major subdivision/land development checklist, the Building Department's
+  // forms page, the Bureau of Fire Prevention's plan review requirements, the Warwick Sewer
+  // Authority's Rules and Regulations and plan review form, and the City's water districts map.
+  warwick_planning_major: [
+    { title: 'Pre-application meeting with the Planning Department', item_type: 'instruction', description: 'The regulations provide for pre-application meetings before the master plan stage; the administrative officer (the Planning Director, deputy director or principal planner) may combine review stages.' },
+    { title: 'Planning Board application and major land development checklist', item_type: 'form', description: 'Planning Board application signed by the applicant and all property owners, with the items on the City\u2019s Major Subdivision/Land Development checklist for the stage (master, preliminary or final plan), including an electronic (PDF) copy of all plans and documents.' },
+    { title: 'Class I survey and site plans', item_type: 'plan', description: 'Class I survey stamped by a RI Professional Land Surveyor, site context map, and plan, profile and cross-sections of proposed streets and utilities, as listed on the checklist.' },
+    { title: 'Drainage, grading and soil erosion and sediment control plans', item_type: 'plan', description: 'Drainage plan and calculations by a registered engineer, grading plan and soil erosion and sediment control plan, designed under the regulations\u2019 design standards.' },
+    { title: 'Water supply analysis and utility plans', item_type: 'plan', description: 'Water supply analysis (domestic and fire) and water, hydrant and sewer lines shown on the utility plans.' },
+    { title: 'Warwick Sewer Authority plan review', item_type: 'referral', description: 'The Warwick Sewer Authority reviews development plans for the Planning Board process. Submit its Application for Plan Review in person with three sets of plans, a brief project explanation and the review fee shown on the form; the Authority contacts you when review is complete.' },
+    { title: 'Fire Department review of the proposed development', item_type: 'referral', description: 'The checklist lists Fire Department review of the proposed development; the regulations send master plans to the public works, fire and police departments and the building and zoning department for comment.' },
+    { title: 'Traffic impact analysis', item_type: 'document', description: 'Traffic impact analysis by a registered professional engineer, as listed on the checklist.' },
+    { title: 'Application fees (per City fee schedule)', item_type: 'fee', description: 'The checklist lists an application filing fee, an engineering inspection fee and a recording fee, and a payment in lieu of open space where it applies. Confirm current amounts with the Planning Department; this platform does not estimate fees.' },
+    { title: 'Abutter notice and affidavit', item_type: 'document', description: 'Notice of the public hearing is mailed to owners within 200 feet of the project perimeter (400 feet in or next to the A-40 zone) and published at least 14 days before the hearing, at the applicant\u2019s cost; file the Planning Board notice affidavit.' },
+    { title: 'Public hearing (master plan stage)', item_type: 'hearing', description: 'Major land development review includes a public hearing before the master plan decision.' },
+  ],
+  warwick_planning_minor: [
+    { title: 'Confirm the review track with the Planning Department', item_type: 'instruction', description: 'Warwick\u2019s regulations class multi-family or residential condominium development of nine units or fewer as minor land development. Confirm with the Planning Department whether your project needs minor land development review or only development plan review or a building permit.' },
+    { title: 'Planning Board application and minor land development checklist', item_type: 'form', description: 'Planning Board application signed by the applicant and all property owners, with the items on the City\u2019s Minor Subdivision/Land Development checklist.' },
+    { title: 'Site plans by registered professional', item_type: 'plan', description: 'Existing and proposed conditions plans stamped by a RI-registered professional engineer or land surveyor, as listed on the checklist.' },
+    { title: 'Warwick Sewer Authority plan review', item_type: 'referral', description: 'The Warwick Sewer Authority reviews development plans for the Planning Board process. Submit its Application for Plan Review in person with three sets of plans, a brief project explanation and the review fee shown on the form.' },
+    { title: 'Application fee (per City fee schedule)', item_type: 'fee', description: 'Fee amounts are set by the City. Confirm the current amount with the Planning Department; this platform does not estimate fees.' },
+  ],
+  warwick_building_permit: [
+    { title: 'Planning approval (prerequisite)', item_type: 'prerequisite', description: 'Land development projects generally need planning approval before a building permit can be issued.' },
+    { title: 'Online building permit application', item_type: 'form', description: 'Apply through the City\u2019s online permitting system, following the Building Department\u2019s residential or commercial permit checklist.' },
+    { title: 'Stamped construction documents', item_type: 'plan', description: 'Plans, specifications and calculations sealed by the RI-registered architect or engineer responsible for the design, with a survey or site plan for a new building.' },
+    { title: 'Fire Safety Code approval of plans', item_type: 'prerequisite', description: 'The commercial permit checklist requires plans and specifications to have prior approval under the Fire Safety Code.' },
+    { title: 'Sewer permit (prerequisite)', item_type: 'prerequisite', description: 'Under the Warwick Sewer Authority\u2019s regulations, no building permit is issued for work needing a sewer connection until the owner has obtained a sewer permit.' },
+    { title: 'Permit fee (per City permit fee schedule)', item_type: 'fee', description: 'Set by the Building Department\u2019s permit fee schedule. Confirm with the Building Department; this platform does not estimate fees.' },
+    { title: 'Trade permits (electrical, plumbing, mechanical)', item_type: 'referral', description: 'The Building Department issues building, electrical, plumbing and mechanical permits.' },
+  ],
+  warwick_fire_plan_review: [
+    { title: 'Code footprint (early design stage)', item_type: 'plan', description: 'Code footprint with the minimum items listed by the Bureau of Fire Prevention (occupancy classification, floor plan, rated corridors and stairs, door and window schedules), submitted early in plan development.' },
+    { title: 'Project narrative', item_type: 'document', description: 'Narrative with the project purpose, codes of record, owner and designer, designer\u2019s seal and construction type.' },
+    { title: 'Construction documents with fire protection', item_type: 'plan', description: 'Construction documents showing all fire protection requirements, sealed by each trade\u2019s designer, with a Fire Code analysis on the cover sheet.' },
+    { title: 'Allow time for review', item_type: 'instruction', description: 'The Bureau reviews plans in the order received and states a review time of about four to six weeks before permits issue.' },
+  ],
+  warwick_sewer_connection: [
+    { title: 'Confirm sewer availability for the parcel', item_type: 'instruction', description: 'Call the Warwick Sewer Authority\u2019s sewer availability line to confirm the parcel is on a public sewer.' },
+    { title: 'Connection plan for apartment buildings', item_type: 'plan', description: 'For an apartment or other non-residential building, submit three copies of a plan and the proposed connection method, with a review fee, at least 30 days before the permit is needed.' },
+    { title: 'Sewer permit application (licensed contractor)', item_type: 'form', description: 'Apply online through the Authority\u2019s permitting portal. Only a RI-licensed underground utility contractor or master plumber may apply, and the application needs proof of a building permit application.' },
+    { title: 'Sewer permit fees', item_type: 'fee', description: 'Set by the Authority\u2019s regulations. Confirm with the Warwick Sewer Authority; this platform does not estimate fees.' },
+    { title: 'Connection inspection', item_type: 'instruction', description: 'Inspections are arranged by phone at least one business day ahead; the connection is made under the Authority\u2019s supervision.' },
+  ],
+  warwick_water_connection: [
+    { title: 'Identify the water supplier for the parcel', item_type: 'instruction', description: 'Warwick is served by two water districts: the Warwick Water Division and, in the western part of the city, the Kent County Water Authority. Check the City\u2019s water districts map and contact the supplier for the parcel.' },
+    { title: 'Water availability and connection requirements', item_type: 'instruction', description: 'Ask the supplier for availability, connection requirements and any capacity or fire-flow review for a multi-unit project.' },
+    { title: 'Connection fee', item_type: 'fee', description: 'Set by the supplier. Confirm before design; this platform does not estimate fees.' },
+  ],
+  warwick_inspections_co: [
+    { title: 'Building permit issued (prerequisite)', item_type: 'prerequisite', description: 'Inspections begin after the building permit is issued.' },
+    { title: 'Schedule inspections with the Building Department', item_type: 'instruction', description: 'Schedule permit inspections through the Building Department\u2019s inspection line at the required construction milestones.' },
+    { title: 'Final inspections and Certificate of Occupancy', item_type: 'certification', description: 'Final inspections, then a Certificate of Occupancy under the RI State Building Code before occupancy.' },
   ],
 
   // Generic statewide fallbacks — used for municipalities whose local procedures

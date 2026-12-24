@@ -35,12 +35,14 @@ const SLOT_OF: Record<string, string> = {
   fire_plan_review: 'fire', fire_generic: 'fire', sewer_connection: 'sewer', sewer_generic: 'sewer', ridem_owts: 'septic',
   water_connection: 'water', water_generic: 'water', ridem_stormwater: 'stormwater', e911_addressing: 'e911',
   inspections_co: 'inspections', inspections_generic: 'inspections',
+  warwick_planning_minor: 'planning', warwick_planning_major: 'planning', warwick_building_permit: 'building',
+  warwick_fire_plan_review: 'fire', warwick_sewer_connection: 'sewer', warwick_water_connection: 'water', warwick_inspections_co: 'inspections',
 };
 const ENGINE_TO_LABEL: Record<string, string> = { applicable: 'R', conditional: 'C', not_applicable: 'N' };
 
 it('E6 expert study', async () => {
   fs.mkdirSync(PACKET, { recursive: true });
-  await seed();
+  await seed({ warwickLocalData: false }); // knowledge base as these results were produced
   const munis = new Map((await all('municipalities')).map((m: any) => [m.name, m]));
   const types = new Map((await all('approval_types')).map((t: any) => [t.id, t]));
 

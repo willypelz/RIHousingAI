@@ -33,7 +33,7 @@ it('E5 link sources', async () => {
   const byKey = new Map<string, any>(lc.links.map((l: any) => [key(l.url), l]));
   const wrongPage = (l: any) => redirectedToUnrelatedPage(l);
 
-  await seed();
+  await seed({ warwickLocalData: false }); // knowledge base as these results were produced
   // E5's answers were generated from the knowledge base before the source-address fix of 24 Dec 2026
   // (scripts/update-source-urls.ts). Restore it, so they are checked against the addresses the model was given.
   await updateSourceUrls(true, { reverse: true, quiet: true });

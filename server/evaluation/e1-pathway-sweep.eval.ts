@@ -58,8 +58,8 @@ it('E1 pathway sweep', async () => {
       dependency_cycle: cycle,
       other_municipality_approval: pas.some((pa: any) => { const t = types[pa.approval_type_id]; return t.municipality_id != null && t.municipality_id !== m.id; }),
       septic_approval: live(['ridem_owts']),
-      sewer_approval: live(['sewer_connection', 'sewer_generic']),
-      water_approval: live(['water_connection', 'water_generic']),
+      sewer_approval: live(['sewer_connection', 'sewer_generic', 'warwick_sewer_connection']),
+      water_approval: live(['water_connection', 'water_generic', 'warwick_water_connection']),
     });
   }
 

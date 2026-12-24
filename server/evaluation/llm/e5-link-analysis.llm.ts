@@ -40,7 +40,7 @@ it('E5 link and subset analysis', async () => {
   const qById = new Map(questions.map(q => [q.id, q]));
 
   // Every URL the knowledge base holds: official sources and agency websites.
-  await seed();
+  await seed({ warwickLocalData: false }); // knowledge base as these results were produced
   // E5's answers were generated from the knowledge base before the source-address fix of 24 Dec 2026
   // (scripts/update-source-urls.ts). Restore it, so they are checked against the addresses the model was given.
   await updateSourceUrls(true, { reverse: true, quiet: true });

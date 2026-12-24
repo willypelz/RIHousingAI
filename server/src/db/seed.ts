@@ -1,4 +1,5 @@
 import { insert, all, col } from './firestore.js';
+import { seedWarwick } from './seedWarwick.js';
 
 const RI_MUNICIPALITIES = [
   'Barrington','Bristol','Burrillville','Central Falls','Charlestown','Coventry','Cranston','Cumberland',
@@ -9,7 +10,10 @@ const RI_MUNICIPALITIES = [
   'Westerly','Woonsocket',
 ];
 
-export async function seed() {
+/** warwickLocalData: false seeds the knowledge base as it was before Warwick's verified local
+ *  procedures were added (Cumberland only). The released E5, E6 and expert-study results were
+ *  produced on that knowledge base, so their scripts pass false to reproduce them. */
+export async function seed(opts: { warwickLocalData?: boolean } = {}) {
   const existing = await all('municipalities');
   if (existing.length) { console.log('already seeded'); return; }
 
@@ -263,6 +267,8 @@ Confirm sewer availability for the specific parcel with DPW.`,
   await at('inspections_generic', 'Construction Inspections & Certificate of Occupancy', 'inspection',
     'Required construction milestone inspections and final Certificate of Occupancy from the municipal building official under the RI State Building Code.',
     null, { min_units: 1 }, sSbc, null, 'inspections', true);
+
+  if (opts.warwickLocalData !== false) await seedWarwick();
 
   console.log('seed complete');
 }

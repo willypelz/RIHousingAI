@@ -1,6 +1,7 @@
 /** E2: assistant source retrieval (paper Sections 5 and 6.3).
  *  Runs the platform's own retrieveSources() on 30 labelled questions with no
- *  municipality, a Cumberland project and a Warwick project, and compares it with a
+ *  municipality, a Cumberland project and a Warwick project (without verified local data in this
+ *  knowledge base), and compares it with a
  *  BM25 baseline. Writes evaluation/results/e2-retrieval.json. */
 import { it, expect } from 'vitest';
 import fs from 'fs';
@@ -14,7 +15,9 @@ const { questions } = JSON.parse(fs.readFileSync(new URL('./questions.json', imp
   { questions: { id: string; question: string; relevant_source_ids: number[] }[] };
 
 it('E2 retrieval', async () => {
-  await seed();
+  // The 30 questions were labelled against the 13-source knowledge base, before Warwick's six local
+  // sources were added; E2 runs on that knowledge base so the labels stay complete.
+  await seed({ warwickLocalData: false });
   const munis = await all('municipalities');
   const sources = await all('official_sources');
   const statute = sources.find((s: any) => String(s.title).includes('45-23'))!;

@@ -11,6 +11,7 @@ export interface ProjectFacts {
 
 export interface ApplicabilityRules {
   min_units?: number;
+  max_units?: number;
   construction_kinds?: string[];
   requires?: Record<string, string>;
   conditional?: boolean;
@@ -26,6 +27,9 @@ export interface ApplicabilityResult {
 export function evaluateApplicability(rules: ApplicabilityRules, project: ProjectFacts): ApplicabilityResult {
   if (rules.min_units != null && project.units < rules.min_units) {
     return { applicability: 'not_applicable', note: `Applies to projects with ${rules.min_units}+ units.` };
+  }
+  if (rules.max_units != null && project.units > rules.max_units) {
+    return { applicability: 'not_applicable', note: `Applies to projects with at most ${rules.max_units} units.` };
   }
   if (rules.construction_kinds && !rules.construction_kinds.includes(project.construction_kind)) {
     return { applicability: 'not_applicable', note: `Applies to: ${rules.construction_kinds.join(', ')}.` };
