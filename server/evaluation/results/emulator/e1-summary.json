@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-24T14:43:50.485Z",
+  "generated_at": "2026-12-24T19:43:12.479Z",
   "scenarios": 270,
   "knowledge_base": {
     "municipalities": 2,
-    "approval_types": 15,
-    "official_sources": 13,
+    "approval_types": 22,
+    "official_sources": 19,
     "sources_with_verification_date": 0
   },
   "totals": {
-    "approval_evaluations": 2430,
-    "checklist_items": 6327,
-    "stages": 8694,
-    "fee_items": 846
+    "approval_evaluations": 2565,
+    "checklist_items": 7758,
+    "stages": 8640,
+    "fee_items": 1026
   },
   "invariant_violations": {
     "checklist_items_without_source": 0,
@@ -24,24 +24,24 @@
   },
   "coverage": {
     "verified_local_data": {
-      "scenarios": 135,
+      "scenarios": 270,
       "mean_applicable": 5.07,
       "mean_conditional": 2,
-      "mean_not_applicable": 1.93,
+      "mean_not_applicable": 2.43,
       "mean_flagged_unverified": 0,
-      "mean_checklist_items": 27.67,
-      "mean_stages": 32.2,
+      "mean_checklist_items": 28.73,
+      "mean_stages": 32,
       "share_with_no_applicable_approval": 0
     },
     "other_municipalities": {
-      "scenarios": 135,
-      "mean_applicable": 1,
-      "mean_conditional": 6.07,
-      "mean_not_applicable": 1.93,
-      "mean_flagged_unverified": 4.73,
-      "mean_checklist_items": 19.2,
-      "mean_stages": 32.2,
-      "share_with_no_applicable_approval": 0.222
+      "scenarios": 0,
+      "mean_applicable": null,
+      "mean_conditional": null,
+      "mean_not_applicable": null,
+      "mean_flagged_unverified": null,
+      "mean_checklist_items": null,
+      "mean_stages": null,
+      "share_with_no_applicable_approval": null
     }
   },
   "private_well_scenarios_with_any_water_approval": 0
