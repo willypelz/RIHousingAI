@@ -22,6 +22,7 @@ import { all, col } from '../src/db/firestore.js';
 /** Old address -> new address, for official_sources.url, agencies.website and municipalities.website. */
 const URLS: Record<string, string> = {
   'https://www.cumberlandri.org': 'https://www.cumberlandri.gov',
+  'http://webserver.rilegislature.gov': 'https://www.rilegislature.gov', // General Assembly website: the bare host returns 404 (source check, 24 Dec 2026)
   'https://www.cumberlandri.org/180/Planning-Community-Development': 'https://www.cumberlandri.gov/196/Planning-Community-Development',
   'https://www.cumberlandri.org/168/Building-Zoning': 'https://www.cumberlandri.gov/186/Building-Zoning',
   'https://www.cumberlandri.org/221/Water-Department': 'https://www.cumberlandri.gov/246/Water',

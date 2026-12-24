@@ -1,0 +1,11 @@
+{
+  "generated_at": "2026-12-24T14:43:51.490Z",
+  "municipalities": [
+    "Warwick",
+    "Cumberland"
+  ],
+  "scenarios_compared": 270,
+  "in_memory_scenarios_for_those_municipalities": 270,
+  "columns_compared": 21,
+  "differences": []
+}

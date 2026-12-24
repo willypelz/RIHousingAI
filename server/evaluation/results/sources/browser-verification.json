@@ -1,0 +1,164 @@
+{
+  "checked_at": "2026-12-24",
+  "method": "Opened in a desktop browser (the Claude desktop app's built-in browser), which passes the bot challenge that blocked the scripted check; recorded the page title and final address.",
+  "links": [
+    [
+      "Bristol",
+      "https://library.municode.com/ri/bristol/codes/code_of_ordinances",
+      "Code of Ordinances | Bristol, RI | Municode Library",
+      "works"
+    ],
+    [
+      "Burrillville",
+      "https://library.municode.com/ri/burrillville",
+      "redirects to /ri/burrillville/codes/code_of_ordinances (Code of Ordinances | Burrillville, RI)",
+      "works"
+    ],
+    [
+      "Central Falls",
+      "https://library.municode.com/ri/central_falls/codes/code_of_ordinances",
+      "Code of Ordinances | Central Falls, RI | Municode Library",
+      "works"
+    ],
+    [
+      "Cranston",
+      "https://library.municode.com/ri/cranston",
+      "Municode: 'The requested content cannot be found'; the city's code is now on eCode360 (Title 17 Zoning, https://ecode360.com/46510951)",
+      "broken, replaced"
+    ],
+    [
+      "East Providence",
+      "https://library.municode.com/ri/east_providence",
+      "Code of Ordinances | East Providence, RI | Municode Library",
+      "works"
+    ],
+    [
+      "Exeter",
+      "https://library.municode.com/ri/exeter",
+      "redirects to /ri/exeter/codes/code_of_ordinances",
+      "works"
+    ],
+    [
+      "Foster",
+      "https://library.municode.com/ri/foster",
+      "Code of Ordinances | Foster, RI | Municode Library",
+      "works"
+    ],
+    [
+      "Hopkinton",
+      "https://library.municode.com/ri/hopkinton",
+      "Code of Ordinances | Hopkinton, RI | Municode Library",
+      "works"
+    ],
+    [
+      "Jamestown",
+      "https://library.municode.com/ri/jamestown",
+      "Code of Ordinances | Jamestown, RI | Municode Library",
+      "works"
+    ],
+    [
+      "Middletown",
+      "https://codelibrary.amlegal.com/codes/middletown/latest/middletown_ri/0-0-0-6285",
+      "CHAPTER 152: ZONING CODE",
+      "works"
+    ],
+    [
+      "Narragansett",
+      "https://library.municode.com/ri/narragansett",
+      "Code of Ordinances | Narragansett, RI | Municode Library",
+      "works"
+    ],
+    [
+      "Newport",
+      "https://library.municode.com/ri/newport",
+      "Code of Ordinances | Newport, RI | Municode Library",
+      "works"
+    ],
+    [
+      "North Kingstown",
+      "https://library.municode.com/ri/north_kingstown",
+      "Code of Ordinances | North Kingstown, RI | Municode Library",
+      "works"
+    ],
+    [
+      "Providence",
+      "https://library.municode.com/ri/providence/codes/code_of_ordinances",
+      "Code of Ordinances | Providence, RI | Municode Library",
+      "works"
+    ],
+    [
+      "Scituate",
+      "https://library.municode.com/ri/scituate",
+      "Code of Ordinances | Scituate, RI | Municode Library",
+      "works"
+    ],
+    [
+      "Smithfield",
+      "https://ecode360.com/SM2013",
+      "Table of Contents - Town of Smithfield, RI",
+      "works"
+    ],
+    [
+      "South Kingstown",
+      "https://library.municode.com/ri/south_kingstown",
+      "Code of Ordinances | South Kingstown, RI | Municode Library",
+      "works"
+    ],
+    [
+      "Tiverton",
+      "https://library.municode.com/ri/tiverton",
+      "Code of Ordinances | Tiverton, RI | Municode Library",
+      "works"
+    ],
+    [
+      "Warren",
+      "https://library.municode.com/ri/warren/codes/zoning_ordinance",
+      "Zoning Ordinance | Warren, RI | Municode Library",
+      "works"
+    ],
+    [
+      "West Greenwich",
+      "https://ecode360.com/31440174",
+      "Chapter 400: Zoning - Town of West Greenwich, RI",
+      "works"
+    ],
+    [
+      "West Warwick",
+      "https://library.municode.com/ri/west_warwick",
+      "Code of Ordinances | West Warwick, RI | Municode Library",
+      "works"
+    ],
+    [
+      "Westerly",
+      "https://ecode360.com/7756211",
+      "Chapter 260: Zoning - Town of Westerly, RI",
+      "works"
+    ]
+  ],
+  "replacements": [
+    [
+      "Cranston",
+      "https://library.municode.com/ri/cranston",
+      "https://ecode360.com/46510951",
+      "Title 17: Zoning - City of Cranston, RI"
+    ],
+    [
+      "New Shoreham",
+      "https://clerkshq.com/NewShorehamRI?docId=NShoreAppE&path=NewShoreham_Code%2CNShoreP2%2CNShoreAppE%2C (404)",
+      "https://ecode360.com/36749402",
+      "Appendix E: Zoning Ordinance - Town of New Shoreham, RI"
+    ],
+    [
+      "Warwick",
+      "https://www.warwickri.gov/city-council-legislative-department/pages/zoning-ordinances (404)",
+      "https://library.municode.com/ri/warwick/codes/code_of_ordinances?nodeId=PTIICOOR_APZO",
+      "APPENDIX A ZONING | Code of Ordinances | Warwick, RI"
+    ],
+    [
+      "Rhode Island General Assembly (agency website)",
+      "http://webserver.rilegislature.gov (404)",
+      "https://www.rilegislature.gov",
+      "State of Rhode Island General Assembly"
+    ]
+  ]
+}

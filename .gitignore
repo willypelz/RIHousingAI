@@ -6,3 +6,4 @@ server/uploads/*
 .idea/
 .DS_Store
 .firebase/
+firestore-debug.log

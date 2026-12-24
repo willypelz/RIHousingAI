@@ -44,7 +44,7 @@ export async function seed() {
   const e911Id = await agency('state', 'RI E 9-1-1 / Local Addressing Authority', null, null, null, null, 'https://ri911.ri.gov/', false);
   // State statutes are statewide: they must not hang off a municipal agency, or the
   // municipality filter in retrieval hides them from every other town.
-  const legislatureId = await agency('state', 'Rhode Island General Assembly', 'General Laws', null, null, null, 'http://webserver.rilegislature.gov', false);
+  const legislatureId = await agency('state', 'Rhode Island General Assembly', 'General Laws', null, null, null, 'https://www.rilegislature.gov', false);
   const statewidePlanningId = await agency('state', 'RI Division of Statewide Planning', null, null, null, null, 'https://planning.ri.gov', false);
   const zoningAtlasId = await agency('state', 'HousingWorks RI / National Zoning Atlas', null, null, null, null, null, false);
   const rihousingId = await agency('state', 'RIHousing', null, null, null, null, 'https://www.rihousing.com/developers/', false);

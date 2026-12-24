@@ -3,7 +3,7 @@
  *  Checked October 2026. This platform links to official sources — it does not make
  *  zoning determinations; the legal answer comes from the town's ordinance and official map. */
 
-export const ZONING_LINKS_CHECKED = '2026-10-07';
+export const ZONING_LINKS_CHECKED = '2026-12-24';
 
 export interface OrdinanceLink { platform: string; where: string | null; url: string; }
 
@@ -15,7 +15,7 @@ export const ORDINANCE_LINKS: Record<string, OrdinanceLink> = {
   'Central Falls': { platform: 'Municode', where: 'Revised Ordinances, Part II, Appendix A', url: 'https://library.municode.com/ri/central_falls/codes/code_of_ordinances' },
   'Charlestown': { platform: 'eCode360', where: null, url: 'https://ecode360.com/8492633' },
   'Coventry': { platform: 'eCode360', where: 'Chapter 255', url: 'https://ecode360.com/6648479' },
-  'Cranston': { platform: 'Municode', where: 'Chapter 17', url: 'https://library.municode.com/ri/cranston' },
+  'Cranston': { platform: 'eCode360', where: 'Title 17 Zoning', url: 'https://ecode360.com/46510951' },
   'Cumberland': { platform: 'eCode360', where: 'Code of Ordinances, Appendix B', url: 'https://ecode360.com/30187156' },
   'East Greenwich': { platform: 'eCode360', where: 'Chapter 260', url: 'https://ecode360.com/13130364' },
   'East Providence': { platform: 'Municode', where: 'City Code, Zoning chapter', url: 'https://library.municode.com/ri/east_providence' },
@@ -29,7 +29,7 @@ export const ORDINANCE_LINKS: Record<string, OrdinanceLink> = {
   'Little Compton': { platform: 'eCode360', where: 'Town Code, Chapter XIV', url: 'https://ecode360.com/35244527' },
   'Middletown': { platform: 'American Legal Publishing', where: 'Title XV, Chapter 152', url: 'https://codelibrary.amlegal.com/codes/middletown/latest/middletown_ri/0-0-0-6285' },
   'Narragansett': { platform: 'Municode', where: 'Appendix A', url: 'https://library.municode.com/ri/narragansett' },
-  'New Shoreham': { platform: 'ClerksHQ', where: 'Zoning Ordinance', url: 'https://clerkshq.com/NewShorehamRI?docId=NShoreAppE&path=NewShoreham_Code%2CNShoreP2%2CNShoreAppE%2C' },
+  'New Shoreham': { platform: 'eCode360', where: 'Appendix E Zoning Ordinance', url: 'https://ecode360.com/36749402' },
   'Newport': { platform: 'Municode', where: null, url: 'https://library.municode.com/ri/newport' },
   'North Kingstown': { platform: 'Municode', where: 'Chapter 21', url: 'https://library.municode.com/ri/north_kingstown' },
   'North Providence': { platform: 'Town website (PDF)', where: 'Whole file is the zoning ordinance', url: 'https://northprovidenceri.gov/pdf/plan/North_Providence_Zoning_Ordinance_amended.pdf' },
@@ -43,7 +43,7 @@ export const ORDINANCE_LINKS: Record<string, OrdinanceLink> = {
   'South Kingstown': { platform: 'Municode', where: null, url: 'https://library.municode.com/ri/south_kingstown' },
   'Tiverton': { platform: 'Municode', where: 'Appendix A', url: 'https://library.municode.com/ri/tiverton' },
   'Warren': { platform: 'Municode', where: 'Chapter 32', url: 'https://library.municode.com/ri/warren/codes/zoning_ordinance' },
-  'Warwick': { platform: 'Town website', where: 'Zoning ordinance page', url: 'https://www.warwickri.gov/city-council-legislative-department/pages/zoning-ordinances' },
+  'Warwick': { platform: 'Municode', where: 'Appendix A Zoning', url: 'https://library.municode.com/ri/warwick/codes/code_of_ordinances?nodeId=PTIICOOR_APZO' },
   'West Greenwich': { platform: 'eCode360', where: 'Chapter 450', url: 'https://ecode360.com/31440174' },
   'West Warwick': { platform: 'Municode', where: null, url: 'https://library.municode.com/ri/west_warwick' },
   'Westerly': { platform: 'eCode360', where: 'Chapter 260', url: 'https://ecode360.com/7756211' },
