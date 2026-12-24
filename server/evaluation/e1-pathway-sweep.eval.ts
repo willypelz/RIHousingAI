@@ -8,7 +8,9 @@ import { all, insert, where } from '../src/db/firestore.js';
 import { buildPathway } from '../src/modules/pathways.js';
 import { round } from './lib/stats.js';
 
-const OUT = new URL('./results/', import.meta.url);
+// E1_OUT and E1_MUNICIPALITIES run a subset into another folder (used by npm run test:emulator).
+const OUT = new URL(process.env.E1_OUT ? `./${process.env.E1_OUT.replace(/\/?$/, '/')}` : './results/', import.meta.url);
+const ONLY = process.env.E1_MUNICIPALITIES ? process.env.E1_MUNICIPALITIES.split(',').map(s => s.trim()) : null;
 const UNITS = [1, 2, 3, 10, 50];
 const KINDS = ['new_construction', 'conversion', 'addition'];
 const SEWER = ['public_sewer', 'septic', 'unknown'];
@@ -16,7 +18,8 @@ const WATER = ['public_water', 'well', 'unknown'];
 
 it('E1 pathway sweep', async () => {
   await seed();
-  const munis = await all('municipalities');
+  const munis = (await all('municipalities')).filter((m: any) => !ONLY || ONLY.includes(m.name));
+  if (ONLY && munis.length !== ONLY.length) throw new Error(`E1: unknown municipality in E1_MUNICIPALITIES=${process.env.E1_MUNICIPALITIES}`);
   const types: Record<number, any> = Object.fromEntries((await all('approval_types')).map((t: any) => [t.id, t]));
   const sources: Record<number, any> = Object.fromEntries((await all('official_sources')).map((s: any) => [s.id, s]));
   const rows: any[] = [];

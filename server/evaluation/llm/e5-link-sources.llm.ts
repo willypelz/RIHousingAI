@@ -15,39 +15,23 @@
  *  Run with: npm run analyse:link-sources */
 import { it } from 'vitest';
 import fs from 'fs';
+import { redirectedToUnrelatedPage } from '../lib/linkCheck.js';
 import { seed } from '../../src/db/seed.js';
 import { updateSourceUrls } from '../../scripts/update-source-urls.js';
 import { all } from '../../src/db/firestore.js';
 import { round, wilson, mcnemarExact } from '../lib/stats.js';
 
-const DIR = new URL('../results/llm/', import.meta.url);
+const DIR = new URL(`../results/${process.env.LLM_RESULTS || 'llm'}/`, import.meta.url);
 const ARMS = ['model_only', 'rag', 'full'] as const;
 const URL_RE = /https?:\/\/[^\s)\]>"'`]+/gi;
 const key = (u: string) => u.replace(/[.,;:!?]+$/, '').replace(/\/+$/, '').toLowerCase();
-
-/** The name part of a numbered page, e.g. "/168/Building-Zoning" -> {num: "168", name: "building-zoning"}. */
-function numberedPage(u: string): { num: string; name: string } | null {
-  let p: string;
-  try { p = new URL(u).pathname; } catch { return null; }
-  const m = p.match(/^\/(?:DocumentCenter\/View\/)?(\d+)\/([^/]+)\/?$/i);
-  return m ? { num: m[1], name: decodeURIComponent(m[2]).toLowerCase() } : null;
-}
 
 it('E5 link sources', async () => {
   const lcFile = new URL('link-check.json', DIR);
   if (!fs.existsSync(lcFile)) { console.warn('Skipped: run npm run check:links first.'); return; }
   const lc = JSON.parse(fs.readFileSync(lcFile, 'utf8'));
   const byKey = new Map<string, any>(lc.links.map((l: any) => [key(l.url), l]));
-  const wrongPage = (l: any) => {
-    if (l.verdict !== 'ok' || !l.final_url) return false;
-    const a = numberedPage(l.url);
-    if (!a) return false;
-    const b = numberedPage(l.final_url);
-    if (!b) return true;
-    const words = (n: string) => new Set(n.split(/[^a-z0-9]+/).filter(w => w.length >= 4));
-    const wa = words(a.name);
-    return ![...words(b.name)].some(w => wa.has(w));
-  };
+  const wrongPage = (l: any) => redirectedToUnrelatedPage(l);
 
   await seed();
   // E5's answers were generated from the knowledge base before the source-address fix of 24 Dec 2026

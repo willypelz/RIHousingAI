@@ -43,7 +43,9 @@ const RUNS = Number(process.env.LLM_RUNS || 3);
 const LABEL_QUESTIONS = Number(process.env.LABEL_QUESTIONS || 60);
 const MAX_Q = Number(process.env.LLM_MAX_QUESTIONS || 0);
 const CONCURRENCY = Number(process.env.LLM_CONCURRENCY || 4);
-const OUT = new URL(DRY ? '../results/llm-dry/' : '../results/llm/', import.meta.url);
+// LLM_RESULTS names the results folder (default llm, which holds the paper's GPT-4.1 run), so a second model's run never overwrites it.
+const RESULTS = process.env.LLM_RESULTS || 'llm';
+const OUT = new URL(DRY ? '../results/llm-dry/' : `../results/${RESULTS}/`, import.meta.url);
 const ARMS = ['model_only', 'rag', 'full'] as const;
 type Arm = typeof ARMS[number];
 

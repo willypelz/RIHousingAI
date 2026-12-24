@@ -15,7 +15,10 @@
     "analyse:links": "vitest run -c vitest.llm.config.ts e5-link-analysis",
     "check:links": "vitest run -c vitest.llm.config.ts e5-link-check",
     "analyse:link-sources": "vitest run -c vitest.llm.config.ts e5-link-sources",
-    "evaluate:injection": "vitest run -c vitest.llm.config.ts e6-injection"
+    "evaluate:injection": "vitest run -c vitest.llm.config.ts e6-injection",
+    "test:emulator": "cd .. && npx -y firebase-tools emulators:exec --only firestore --project demo-rihousingai 'cd server && npm run -s test:emulator:inner'",
+    "test:emulator:inner": "TEST_FIRESTORE=live REQUIRE_EMULATOR=1 FIREBASE_PROJECT_ID=demo-rihousingai vitest run && TEST_FIRESTORE=live REQUIRE_EMULATOR=1 FIREBASE_PROJECT_ID=demo-rihousingai E1_MUNICIPALITIES=Cumberland,Warwick E1_OUT=results/emulator vitest run -c vitest.evaluation.config.ts e1-pathway-sweep && vitest run -c vitest.evaluation.config.ts e1-emulator-compare",
+    "check:sources": "vitest run -c vitest.llm.config.ts source-check"
   },
   "dependencies": {
     "@google-cloud/firestore": "^9.3.1",

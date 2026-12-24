@@ -13,8 +13,10 @@
 import { it } from 'vitest';
 import fs from 'fs';
 import { round, wilson, mcnemarExact } from '../lib/stats.js';
+import { checkLink, type LinkResult, type Verdict } from '../lib/linkCheck.js';
+export { classify } from '../lib/linkCheck.js';
 
-const DIR = new URL('../results/llm/', import.meta.url);
+const DIR = new URL(`../results/${process.env.LLM_RESULTS || 'llm'}/`, import.meta.url);
 const ARMS = ['model_only', 'rag', 'full'] as const;
 const TIMEOUT_MS = Number(process.env.LINK_TIMEOUT_MS || 15000);
 const CONCURRENCY = Number(process.env.LINK_CONCURRENCY || 6);
@@ -24,33 +26,8 @@ const URL_RE = /https?:\/\/[^\s)\]>"'`]+/gi;
 const clean = (u: string) => u.replace(/[.,;:!?]+$/, '');
 const key = (u: string) => clean(u).replace(/\/+$/, '').toLowerCase();
 
-type Verdict = 'ok' | 'broken' | 'unknown';
-interface Result { url: string; verdict: Verdict; status: number | null; final_url: string | null; error: string | null }
-
-export function classify(status: number | null, error: string | null): Verdict {
-  // Only failures that mean the address itself is wrong count as broken: the host name does not exist
-  // (ENOTFOUND) or the host refuses connections (ECONNREFUSED). Timeouts, certificate problems and
-  // other network errors are 'unknown', so a slow site or a local network problem is not called broken.
-  if (status == null) return error && /ENOTFOUND|ECONNREFUSED/.test(error) ? 'broken' : 'unknown';
-  if (status >= 200 && status < 400) return 'ok';
-  if (status === 404 || status === 410) return 'broken';
-  return 'unknown';
-}
-
-async function check(url: string): Promise<Result> {
-  try {
-    const res = await fetch(url, {
-      redirect: 'follow',
-      signal: AbortSignal.timeout(TIMEOUT_MS),
-      headers: { 'user-agent': 'Mozilla/5.0 (research link check; contact via the paper)', accept: 'text/html,application/pdf,*/*' },
-    });
-    await res.body?.cancel().catch(() => {});
-    return { url, verdict: classify(res.status, null), status: res.status, final_url: res.url || null, error: null };
-  } catch (e: any) {
-    const msg = [e?.name, e?.message, e?.cause?.code, e?.cause?.message].filter(Boolean).join(' ');
-    return { url, verdict: classify(null, msg), status: null, final_url: null, error: msg.slice(0, 200) };
-  }
-}
+type Result = LinkResult;
+const check = (url: string) => checkLink(url, TIMEOUT_MS);
 
 it('E5 link check', async () => {
   const metricsFile = new URL('auto-metrics.json', DIR);

@@ -14,7 +14,7 @@ import { updateSourceUrls } from '../../scripts/update-source-urls.js';
 import { all } from '../../src/db/firestore.js';
 import { round, wilson, mcnemarExact } from '../lib/stats.js';
 
-const DIR = new URL('../results/llm/', import.meta.url);
+const DIR = new URL(`../results/${process.env.LLM_RESULTS || 'llm'}/`, import.meta.url);
 const ARMS = ['model_only', 'rag', 'full'] as const;
 type Arm = typeof ARMS[number];
 

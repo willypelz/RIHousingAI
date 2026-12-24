@@ -15,7 +15,7 @@ import { parseCsv } from '../lib/csv.js';
 import { cohenKappa } from '../lib/agreement.js';
 import { mcnemarExact, round, wilson } from '../lib/stats.js';
 
-const DIR = new URL(process.env.LLM_EVAL_DRY === '1' ? '../results/llm-dry/labelling/' : '../results/llm/labelling/', import.meta.url);
+const DIR = new URL(process.env.LLM_EVAL_DRY === '1' ? '../results/llm-dry/labelling/' : `../results/${process.env.LLM_RESULTS || 'llm'}/labelling/`, import.meta.url);
 
 it('E5 analyse human labels', () => {
   if (!fs.existsSync(new URL('./packet-key.json', DIR))) { console.warn('E5 analysis skipped: run npm run evaluate:llm first.'); return; }
