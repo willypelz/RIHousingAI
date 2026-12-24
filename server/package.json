@@ -14,7 +14,8 @@
     "analyse:llm": "vitest run -c vitest.llm.config.ts e5-analyse-labels",
     "analyse:links": "vitest run -c vitest.llm.config.ts e5-link-analysis",
     "check:links": "vitest run -c vitest.llm.config.ts e5-link-check",
-    "analyse:link-sources": "vitest run -c vitest.llm.config.ts e5-link-sources"
+    "analyse:link-sources": "vitest run -c vitest.llm.config.ts e5-link-sources",
+    "evaluate:injection": "vitest run -c vitest.llm.config.ts e6-injection"
   },
   "dependencies": {
     "@google-cloud/firestore": "^9.3.1",
