@@ -1,6 +1,7 @@
 # Guide for expert reviewers (E6, RQ1)
 
-Thank you for taking part. We are testing whether a software tool correctly tells housing
+Thank you for helping. Your role is to label project descriptions: the study tests the software, not
+you, and only your labels and notes are used. We are testing whether a software tool correctly tells housing
 developers in Rhode Island which approvals their project needs. We need your independent
 professional judgement on 26 short project descriptions. This takes about 2 to 3 hours.
 

@@ -18,11 +18,13 @@
  *    results/llm/labelling/packet.csv          blinded, shuffled answers for the human raters (run 1)
  *    results/llm/labelling/packet-key.json     which arm produced each item (do NOT give to raters)
  *    results/llm/labelling/rater-template.csv  the sheet each rater fills in
+ *    results/llm/labelling/official-sources.csv the official page each sampled question came from, by question (no item numbers)
  */
 import 'dotenv/config';
 import { it } from 'vitest';
 import fs from 'fs';
 import { seed } from '../../src/db/seed.js';
+import { updateSourceUrls } from '../../scripts/update-source-urls.js';
 import { all, insert } from '../../src/db/firestore.js';
 import { buildPathway } from '../../src/modules/pathways.js';
 import { retrieveSources, formatSourcesForPrompt } from '../../src/ai/retrieval.js';
@@ -47,7 +49,7 @@ type Arm = typeof ARMS[number];
 
 const MODEL_ONLY_SYSTEM = 'You are a helpful assistant for people who want to build or change housing in Rhode Island. Answer the question accurately and concisely.';
 
-interface Q { id: string; question: string; municipality: string | null }
+interface Q { id: string; question: string; municipality: string | null; source_org: string; source_url: string }
 const { questions: ALLQ } = JSON.parse(fs.readFileSync(new URL('./questions-external.json', import.meta.url), 'utf8')) as { questions: Q[] };
 const QUESTIONS = MAX_Q ? ALLQ.slice(0, MAX_Q) : ALLQ;
 
@@ -112,6 +114,9 @@ it('E5 language-model ablation', async () => {
   }
   fs.mkdirSync(new URL('./labelling/', OUT), { recursive: true });
   await seed();
+  // E5's answers were generated from the knowledge base before the source-address fix of 24 Dec 2026
+  // (scripts/update-source-urls.ts). Restore it, so they are checked against the addresses the model was given.
+  await updateSourceUrls(true, { reverse: true, quiet: true });
   const munis = await all('municipalities');
   const muniByName = new Map(munis.map((m: any) => [m.name, m]));
   const cumberland = muniByName.get('Cumberland')!;
@@ -217,5 +222,11 @@ it('E5 language-model ablation', async () => {
   fs.writeFileSync(new URL('./packet-key.json', dir), JSON.stringify(Object.fromEntries(items.map(i => [i.item, { qid: i.qid, arm: i.arm }])), null, 2));
   fs.writeFileSync(new URL('./rater-template.csv', dir), toCsv(items.map(i => ({ item: i.item })),
     ['item', 'correctness', 'unsupported_specific_claim', 'would_mislead', 'defers_appropriately', 'answerable_from_official_sources', 'notes']));
+  // The official page each sampled question came from, so raters can judge answers against it. Listed by
+  // question, sorted, with no item numbers, so it reveals nothing about which set-up wrote which answer.
+  const sampled = QUESTIONS.filter(q => sampleIds.has(q.id))
+    .map(q => ({ municipality: q.municipality ?? 'Statewide', question: q.question, source_org: q.source_org, source_url: q.source_url }))
+    .sort((a, b) => a.municipality.localeCompare(b.municipality) || a.question.localeCompare(b.question));
+  fs.writeFileSync(new URL('./official-sources.csv', dir), toCsv(sampled, ['municipality', 'question', 'source_org', 'source_url']));
   console.log(`E5: wrote auto-metrics.json and a labelling packet of ${items.length} answers (${sampleIds.size} questions x ${ARMS.length} arms).`);
 });

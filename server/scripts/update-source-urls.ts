@@ -10,7 +10,11 @@
  *  The replacements below were checked on 24 December 2026 (commit message and paper Section 6.8).
  *  Two agency phone numbers are corrected at the same time, from the agencies' own pages.
  *  Rows are matched on their old values, so running the script twice changes nothing the second time.
- *  Verification dates are not touched: a working address is not a check of the source's content. */
+ *  Verification dates are not touched: a working address is not a check of the source's content.
+ *
+ *  With { reverse: true } it undoes the change. The E5 evaluation scripts use that to restore the
+ *  knowledge base its answers were generated from (before this fix), so the released answers are
+ *  still checked against the source addresses the model was actually given. */
 import 'dotenv/config';
 import { pathToFileURL } from 'url';
 import { all, col } from '../src/db/firestore.js';
@@ -64,35 +68,44 @@ const AGENCY_FIELDS: Record<string, { field: string; from: string | null; to: st
   ],
 };
 
-export async function updateSourceUrls(APPLY: boolean): Promise<number> {
-  console.log(APPLY ? 'APPLYING changes' : 'DRY RUN (pass --apply to write)');
+const invert = (m: Record<string, string>) => Object.fromEntries(Object.entries(m).map(([from, to]) => [to, from]));
+
+export async function updateSourceUrls(APPLY: boolean, opts: { reverse?: boolean; quiet?: boolean } = {}): Promise<number> {
+  const REVERSE = !!opts.reverse;
+  const log = opts.quiet ? () => {} : console.log;
+  const sourceUrls = REVERSE ? invert(SOURCE_URLS) : SOURCE_URLS;
+  const agencyUrls = REVERSE ? invert(AGENCY_URLS) : AGENCY_URLS;
+  const townUrls = REVERSE ? invert(URLS) : URLS;
+  log((APPLY ? 'APPLYING changes' : 'DRY RUN (pass --apply to write)') + (REVERSE ? ', in reverse' : ''));
   let changes = 0;
   const change = async (collection: string, id: number, data: Record<string, unknown>, what: string) => {
     changes++;
-    console.log(`${collection} ${id}: ${what}`);
+    log(`${collection} ${id}: ${what}`);
     if (APPLY) await col(collection).doc(String(id)).update(data);
   };
 
   for (const s of await all<any>('official_sources')) {
-    const to = SOURCE_URLS[s.url];
+    const to = sourceUrls[s.url];
     if (to) await change('official_sources', s.id, { url: to }, `"${s.title}" ${s.url} -> ${to}`);
   }
   for (const a of await all<any>('agencies')) {
-    const to = AGENCY_URLS[a.website];
-    const site = to ?? a.website;
+    const to = agencyUrls[a.website];
+    // AGENCY_FIELDS is keyed by the new website: forwards that is where the agency is going, in reverse where it is.
+    const site = REVERSE ? a.website : (to ?? a.website);
     const data: Record<string, unknown> = {};
     const notes: string[] = [];
     if (to) { data.website = to; notes.push(`website ${a.website} -> ${to}`); }
     for (const f of AGENCY_FIELDS[site] ?? []) {
-      if ((a[f.field] ?? null) === f.from) { data[f.field] = f.to; notes.push(`${f.field} ${JSON.stringify(a[f.field] ?? null)} -> ${JSON.stringify(f.to)}`); }
+      const [from, toValue] = REVERSE ? [f.to, f.from] : [f.from, f.to];
+      if ((a[f.field] ?? null) === from) { data[f.field] = toValue; notes.push(`${f.field} ${JSON.stringify(a[f.field] ?? null)} -> ${JSON.stringify(toValue)}`); }
     }
     if (notes.length) await change('agencies', a.id, data, `${a.name}: ${notes.join('; ')}`);
   }
   for (const m of await all<any>('municipalities')) {
-    const to = URLS[m.website];
+    const to = townUrls[m.website];
     if (to) await change('municipalities', m.id, { website: to }, `${m.name} website ${m.website} -> ${to}`);
   }
-  console.log(changes ? `${changes} row(s) ${APPLY ? 'updated' : 'would change'}.` : 'Nothing to change.');
+  log(changes ? `${changes} row(s) ${APPLY ? 'updated' : 'would change'}.` : 'Nothing to change.');
   return changes;
 }
 

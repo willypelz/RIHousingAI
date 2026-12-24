@@ -1,5 +1,8 @@
 # Usability study protocol (E7, RQ3)
 
+**Not run.** The paper does not include this study; it is kept here as a protocol for future work.
+It involves human participants, so it needs ethics approval before anyone is recruited.
+
 **Question.** Compared with the sources applicants use today, does the platform help people identify
 the approvals a project needs, faster and with fewer errors, and do they trust it appropriately?
 

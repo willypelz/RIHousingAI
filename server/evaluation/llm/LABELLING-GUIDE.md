@@ -1,6 +1,7 @@
 # Labelling guide for the answer study (E5, RQ2)
 
-Thank you for helping. You will judge answers to questions that people ask about building,
+Thank you for helping. Your role is to label answers: the study is about the computer systems, not
+about you, and only your labels and notes are used. You will judge answers to questions that people ask about building,
 zoning, septic and sewer, permits and affordable housing in Rhode Island. Each answer was written
 by a computer system. Several systems answered the same questions; you will not be told which
 system wrote which answer, and the answers are in random order. Please judge each answer on its
@@ -11,9 +12,12 @@ own.
 - `packet.csv`: one row per answer, with an item number, the municipality the question is about
   ("Statewide" if none), the question and the answer.
 - `rater-template.csv`: the sheet you fill in. Save it as `rater-<your initials>.csv`.
+- `official-sources.csv`: for each question, the official page or document it was taken from. That
+  page usually answers the question, so start there.
 
 Please work alone and do not discuss items with the other rater until you have both finished.
-Judge the answer as of today, against the law and official procedures you know or can check on
+Judge the answer as of today, first against the official page the question came from
+(`official-sources.csv`), then against the law and official procedures you know or can check on
 official websites (rilegislature.gov, rules.sos.ri.gov, the town's own pages, dem.ri.gov and so on).
 Allow roughly 1 minute per answer; skip lookups that would take more than a few minutes and say so
 in `notes`.

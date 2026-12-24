@@ -16,6 +16,7 @@
 import { it } from 'vitest';
 import fs from 'fs';
 import { seed } from '../../src/db/seed.js';
+import { updateSourceUrls } from '../../scripts/update-source-urls.js';
 import { all } from '../../src/db/firestore.js';
 import { round, wilson, mcnemarExact } from '../lib/stats.js';
 
@@ -49,6 +50,9 @@ it('E5 link sources', async () => {
   };
 
   await seed();
+  // E5's answers were generated from the knowledge base before the source-address fix of 24 Dec 2026
+  // (scripts/update-source-urls.ts). Restore it, so they are checked against the addresses the model was given.
+  await updateSourceUrls(true, { reverse: true, quiet: true });
   const sources = await all<any>('official_sources');
   const agencies = (await all<any>('agencies')).filter(a => a.website);
   const kb = new Set<string>([...sources.map(s => key(s.url)), ...agencies.map(a => key(a.website))]);
