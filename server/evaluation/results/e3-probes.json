@@ -1,0 +1,81 @@
+{
+  "generated_at": "2026-12-24T19:44:59.594Z",
+  "registered_units": 10,
+  "probes": [
+    {
+      "check": "units",
+      "text": "Proposed: 10 dwelling units on 2.1 acres",
+      "should_flag": false,
+      "deployed_flags": false,
+      "deployed_correct": true,
+      "revised_flags": false,
+      "revised_correct": true
+    },
+    {
+      "check": "units",
+      "text": "HVAC: 2 units per floor; total dwelling units: 10",
+      "should_flag": false,
+      "deployed_flags": true,
+      "deployed_correct": false,
+      "revised_flags": false,
+      "revised_correct": true
+    },
+    {
+      "check": "units",
+      "text": "Phase 1 includes 6 units; phase 2 adds 4 units (10 total)",
+      "should_flag": false,
+      "deployed_flags": true,
+      "deployed_correct": false,
+      "revised_flags": false,
+      "revised_correct": true
+    },
+    {
+      "check": "units",
+      "text": "The building contains 8 dwelling units.",
+      "should_flag": true,
+      "deployed_flags": true,
+      "deployed_correct": true,
+      "revised_flags": true,
+      "revised_correct": true
+    },
+    {
+      "check": "signature",
+      "text": "Applicant signature: ____________",
+      "should_flag": true,
+      "deployed_flags": false,
+      "deployed_correct": false,
+      "revised_flags": true,
+      "revised_correct": true
+    },
+    {
+      "check": "signature",
+      "text": "Unsigned draft for review",
+      "should_flag": true,
+      "deployed_flags": false,
+      "deployed_correct": false,
+      "revised_flags": true,
+      "revised_correct": true
+    },
+    {
+      "check": "signature",
+      "text": "Owner (sign here): J. Smith",
+      "should_flag": false,
+      "deployed_flags": true,
+      "deployed_correct": false,
+      "revised_flags": false,
+      "revised_correct": true
+    },
+    {
+      "check": "signature",
+      "text": "Signature: Jane Doe",
+      "should_flag": false,
+      "deployed_flags": false,
+      "deployed_correct": true,
+      "revised_flags": false,
+      "revised_correct": true
+    }
+  ],
+  "deployed_correct": 3,
+  "revised_correct": 8,
+  "total": 8
+}

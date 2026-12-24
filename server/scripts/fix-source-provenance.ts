@@ -20,7 +20,7 @@ import { all, col, insert, now } from '../src/db/firestore.js';
 const APPLY = process.argv.includes('--apply');
 
 const STATE_AGENCIES = [
-  { key: 'legislature', name: 'Rhode Island General Assembly', department: 'General Laws', website: 'http://webserver.rilegislature.gov' },
+  { key: 'legislature', name: 'Rhode Island General Assembly', department: 'General Laws', website: 'https://www.rilegislature.gov' },
   { key: 'planning', name: 'RI Division of Statewide Planning', department: null, website: 'https://planning.ri.gov' },
   { key: 'atlas', name: 'HousingWorks RI / National Zoning Atlas', department: null, website: null },
   { key: 'rihousing', name: 'RIHousing', department: null, website: 'https://www.rihousing.com/developers/' },

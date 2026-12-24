@@ -1,0 +1,48 @@
+{
+  "generated_at": "2026-12-24T19:43:12.479Z",
+  "scenarios": 270,
+  "knowledge_base": {
+    "municipalities": 2,
+    "approval_types": 22,
+    "official_sources": 19,
+    "sources_with_verification_date": 0
+  },
+  "totals": {
+    "approval_evaluations": 2565,
+    "checklist_items": 7758,
+    "stages": 8640,
+    "fee_items": 1026
+  },
+  "invariant_violations": {
+    "checklist_items_without_source": 0,
+    "fee_items_with_amount": 0,
+    "dependency_cycles": 0,
+    "other_municipality_approvals": 0,
+    "septic_approval_on_public_sewer": 0,
+    "sewer_approval_on_septic": 0,
+    "unknown_sewer_without_both_conditional": 0
+  },
+  "coverage": {
+    "verified_local_data": {
+      "scenarios": 270,
+      "mean_applicable": 5.07,
+      "mean_conditional": 2,
+      "mean_not_applicable": 2.43,
+      "mean_flagged_unverified": 0,
+      "mean_checklist_items": 28.73,
+      "mean_stages": 32,
+      "share_with_no_applicable_approval": 0
+    },
+    "other_municipalities": {
+      "scenarios": 0,
+      "mean_applicable": null,
+      "mean_conditional": null,
+      "mean_not_applicable": null,
+      "mean_flagged_unverified": null,
+      "mean_checklist_items": null,
+      "mean_stages": null,
+      "share_with_no_applicable_approval": null
+    }
+  },
+  "private_well_scenarios_with_any_water_approval": 0
+}

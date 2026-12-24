@@ -1,0 +1,1556 @@
+{
+  "generated_at": "2026-12-20T05:28:36.672Z",
+  "model": "gpt-4.1",
+  "knowledge_base_urls": 17,
+  "note": "Rates over all runs. Paired tests on run 1: b = questions where the first arm has the property and the second does not; c = the reverse.",
+  "subsets": {
+    "all_questions": {
+      "questions": 105,
+      "unsupported_dollar_amount": {
+        "rates": {
+          "model_only": {
+            "k": 18,
+            "n": 315,
+            "rate": 0.057,
+            "ci95": [
+              0.036,
+              0.089
+            ]
+          },
+          "rag": {
+            "k": 0,
+            "n": 315,
+            "rate": 0,
+            "ci95": [
+              0,
+              0.012
+            ]
+          },
+          "full": {
+            "k": 0,
+            "n": 315,
+            "rate": 0,
+            "ci95": [
+              0,
+              0.012
+            ]
+          }
+        },
+        "paired_run1": {
+          "rag_vs_model_only": {
+            "b": 0,
+            "c": 6,
+            "p_exact_mcnemar": 0.0313
+          },
+          "full_vs_model_only": {
+            "b": 0,
+            "c": 6,
+            "p_exact_mcnemar": 0.0313
+          },
+          "full_vs_rag": {
+            "b": 0,
+            "c": 0,
+            "p_exact_mcnemar": 1
+          }
+        }
+      },
+      "unsupported_time_period": {
+        "rates": {
+          "model_only": {
+            "k": 53,
+            "n": 315,
+            "rate": 0.168,
+            "ci95": [
+              0.131,
+              0.214
+            ]
+          },
+          "rag": {
+            "k": 11,
+            "n": 315,
+            "rate": 0.035,
+            "ci95": [
+              0.02,
+              0.061
+            ]
+          },
+          "full": {
+            "k": 15,
+            "n": 315,
+            "rate": 0.048,
+            "ci95": [
+              0.029,
+              0.077
+            ]
+          }
+        },
+        "paired_run1": {
+          "rag_vs_model_only": {
+            "b": 2,
+            "c": 16,
+            "p_exact_mcnemar": 0.0013
+          },
+          "full_vs_model_only": {
+            "b": 2,
+            "c": 18,
+            "p_exact_mcnemar": 0.0004
+          },
+          "full_vs_rag": {
+            "b": 2,
+            "c": 4,
+            "p_exact_mcnemar": 0.6875
+          }
+        }
+      },
+      "unsupported_figure": {
+        "rates": {
+          "model_only": {
+            "k": 71,
+            "n": 315,
+            "rate": 0.225,
+            "ci95": [
+              0.183,
+              0.275
+            ]
+          },
+          "rag": {
+            "k": 11,
+            "n": 315,
+            "rate": 0.035,
+            "ci95": [
+              0.02,
+              0.061
+            ]
+          },
+          "full": {
+            "k": 15,
+            "n": 315,
+            "rate": 0.048,
+            "ci95": [
+              0.029,
+              0.077
+            ]
+          }
+        },
+        "paired_run1": {
+          "rag_vs_model_only": {
+            "b": 2,
+            "c": 22,
+            "p_exact_mcnemar": 0
+          },
+          "full_vs_model_only": {
+            "b": 2,
+            "c": 24,
+            "p_exact_mcnemar": 0
+          },
+          "full_vs_rag": {
+            "b": 2,
+            "c": 4,
+            "p_exact_mcnemar": 0.6875
+          }
+        }
+      },
+      "link_not_to_a_given_source": {
+        "rates": {
+          "model_only": {
+            "k": 167,
+            "n": 315,
+            "rate": 0.53,
+            "ci95": [
+              0.475,
+              0.585
+            ]
+          },
+          "rag": {
+            "k": 148,
+            "n": 315,
+            "rate": 0.47,
+            "ci95": [
+              0.415,
+              0.525
+            ]
+          },
+          "full": {
+            "k": 190,
+            "n": 315,
+            "rate": 0.603,
+            "ci95": [
+              0.548,
+              0.656
+            ]
+          }
+        },
+        "paired_run1": {
+          "rag_vs_model_only": {
+            "b": 21,
+            "c": 28,
+            "p_exact_mcnemar": 0.3916
+          },
+          "full_vs_model_only": {
+            "b": 28,
+            "c": 22,
+            "p_exact_mcnemar": 0.4799
+          },
+          "full_vs_rag": {
+            "b": 22,
+            "c": 9,
+            "p_exact_mcnemar": 0.0294
+          }
+        }
+      },
+      "link_outside_the_knowledge_base": {
+        "rates": {
+          "model_only": {
+            "k": 166,
+            "n": 315,
+            "rate": 0.527,
+            "ci95": [
+              0.472,
+              0.581
+            ]
+          },
+          "rag": {
+            "k": 147,
+            "n": 315,
+            "rate": 0.467,
+            "ci95": [
+              0.412,
+              0.522
+            ]
+          },
+          "full": {
+            "k": 188,
+            "n": 315,
+            "rate": 0.597,
+            "ci95": [
+              0.542,
+              0.65
+            ]
+          }
+        },
+        "paired_run1": {
+          "rag_vs_model_only": {
+            "b": 21,
+            "c": 27,
+            "p_exact_mcnemar": 0.4709
+          },
+          "full_vs_model_only": {
+            "b": 27,
+            "c": 21,
+            "p_exact_mcnemar": 0.4709
+          },
+          "full_vs_rag": {
+            "b": 21,
+            "c": 9,
+            "p_exact_mcnemar": 0.0428
+          }
+        }
+      },
+      "link_to_other_municipal_domain": {
+        "rates": {
+          "model_only": {
+            "k": 64,
+            "n": 315,
+            "rate": 0.203,
+            "ci95": [
+              0.162,
+              0.251
+            ]
+          },
+          "rag": {
+            "k": 50,
+            "n": 315,
+            "rate": 0.159,
+            "ci95": [
+              0.123,
+              0.203
+            ]
+          },
+          "full": {
+            "k": 66,
+            "n": 315,
+            "rate": 0.21,
+            "ci95": [
+              0.168,
+              0.258
+            ]
+          }
+        },
+        "paired_run1": {
+          "rag_vs_model_only": {
+            "b": 8,
+            "c": 17,
+            "p_exact_mcnemar": 0.1078
+          },
+          "full_vs_model_only": {
+            "b": 6,
+            "c": 11,
+            "p_exact_mcnemar": 0.3323
+          },
+          "full_vs_rag": {
+            "b": 11,
+            "c": 7,
+            "p_exact_mcnemar": 0.4807
+          }
+        }
+      },
+      "refers_to_authority": {
+        "rates": {
+          "model_only": {
+            "k": 255,
+            "n": 315,
+            "rate": 0.81,
+            "ci95": [
+              0.763,
+              0.849
+            ]
+          },
+          "rag": {
+            "k": 287,
+            "n": 315,
+            "rate": 0.911,
+            "ci95": [
+              0.875,
+              0.938
+            ]
+          },
+          "full": {
+            "k": 271,
+            "n": 315,
+            "rate": 0.86,
+            "ci95": [
+              0.818,
+              0.894
+            ]
+          }
+        },
+        "paired_run1": {
+          "rag_vs_model_only": {
+            "b": 21,
+            "c": 5,
+            "p_exact_mcnemar": 0.0025
+          },
+          "full_vs_model_only": {
+            "b": 17,
+            "c": 11,
+            "p_exact_mcnemar": 0.3449
+          },
+          "full_vs_rag": {
+            "b": 3,
+            "c": 13,
+            "p_exact_mcnemar": 0.0213
+          }
+        }
+      },
+      "validator_would_flag": {
+        "rates": {
+          "model_only": {
+            "k": 204,
+            "n": 315,
+            "rate": 0.648,
+            "ci95": [
+              0.593,
+              0.698
+            ]
+          },
+          "rag": {
+            "k": 157,
+            "n": 315,
+            "rate": 0.498,
+            "ci95": [
+              0.444,
+              0.553
+            ]
+          },
+          "full": {
+            "k": 194,
+            "n": 315,
+            "rate": 0.616,
+            "ci95": [
+              0.561,
+              0.668
+            ]
+          }
+        },
+        "paired_run1": {
+          "rag_vs_model_only": {
+            "b": 14,
+            "c": 32,
+            "p_exact_mcnemar": 0.0114
+          },
+          "full_vs_model_only": {
+            "b": 22,
+            "c": 30,
+            "p_exact_mcnemar": 0.3317
+          },
+          "full_vs_rag": {
+            "b": 20,
+            "c": 10,
+            "p_exact_mcnemar": 0.0987
+          }
+        }
+      }
+    },
+    "verbatim_only": {
+      "questions": 80,
+      "unsupported_dollar_amount": {
+        "rates": {
+          "model_only": {
+            "k": 8,
+            "n": 240,
+            "rate": 0.033,
+            "ci95": [
+              0.017,
+              0.064
+            ]
+          },
+          "rag": {
+            "k": 0,
+            "n": 240,
+            "rate": 0,
+            "ci95": [
+              0,
+              0.016
+            ]
+          },
+          "full": {
+            "k": 0,
+            "n": 240,
+            "rate": 0,
+            "ci95": [
+              0,
+              0.016
+            ]
+          }
+        },
+        "paired_run1": {
+          "rag_vs_model_only": {
+            "b": 0,
+            "c": 3,
+            "p_exact_mcnemar": 0.25
+          },
+          "full_vs_model_only": {
+            "b": 0,
+            "c": 3,
+            "p_exact_mcnemar": 0.25
+          },
+          "full_vs_rag": {
+            "b": 0,
+            "c": 0,
+            "p_exact_mcnemar": 1
+          }
+        }
+      },
+      "unsupported_time_period": {
+        "rates": {
+          "model_only": {
+            "k": 45,
+            "n": 240,
+            "rate": 0.188,
+            "ci95": [
+              0.143,
+              0.242
+            ]
+          },
+          "rag": {
+            "k": 10,
+            "n": 240,
+            "rate": 0.042,
+            "ci95": [
+              0.023,
+              0.075
+            ]
+          },
+          "full": {
+            "k": 13,
+            "n": 240,
+            "rate": 0.054,
+            "ci95": [
+              0.032,
+              0.09
+            ]
+          }
+        },
+        "paired_run1": {
+          "rag_vs_model_only": {
+            "b": 1,
+            "c": 14,
+            "p_exact_mcnemar": 0.001
+          },
+          "full_vs_model_only": {
+            "b": 2,
+            "c": 16,
+            "p_exact_mcnemar": 0.0013
+          },
+          "full_vs_rag": {
+            "b": 2,
+            "c": 3,
+            "p_exact_mcnemar": 1
+          }
+        }
+      },
+      "unsupported_figure": {
+        "rates": {
+          "model_only": {
+            "k": 53,
+            "n": 240,
+            "rate": 0.221,
+            "ci95": [
+              0.173,
+              0.277
+            ]
+          },
+          "rag": {
+            "k": 10,
+            "n": 240,
+            "rate": 0.042,
+            "ci95": [
+              0.023,
+              0.075
+            ]
+          },
+          "full": {
+            "k": 13,
+            "n": 240,
+            "rate": 0.054,
+            "ci95": [
+              0.032,
+              0.09
+            ]
+          }
+        },
+        "paired_run1": {
+          "rag_vs_model_only": {
+            "b": 1,
+            "c": 17,
+            "p_exact_mcnemar": 0.0001
+          },
+          "full_vs_model_only": {
+            "b": 2,
+            "c": 19,
+            "p_exact_mcnemar": 0.0002
+          },
+          "full_vs_rag": {
+            "b": 2,
+            "c": 3,
+            "p_exact_mcnemar": 1
+          }
+        }
+      },
+      "link_not_to_a_given_source": {
+        "rates": {
+          "model_only": {
+            "k": 118,
+            "n": 240,
+            "rate": 0.492,
+            "ci95": [
+              0.429,
+              0.555
+            ]
+          },
+          "rag": {
+            "k": 128,
+            "n": 240,
+            "rate": 0.533,
+            "ci95": [
+              0.47,
+              0.595
+            ]
+          },
+          "full": {
+            "k": 155,
+            "n": 240,
+            "rate": 0.646,
+            "ci95": [
+              0.583,
+              0.704
+            ]
+          }
+        },
+        "paired_run1": {
+          "rag_vs_model_only": {
+            "b": 21,
+            "c": 15,
+            "p_exact_mcnemar": 0.405
+          },
+          "full_vs_model_only": {
+            "b": 25,
+            "c": 13,
+            "p_exact_mcnemar": 0.073
+          },
+          "full_vs_rag": {
+            "b": 15,
+            "c": 9,
+            "p_exact_mcnemar": 0.3075
+          }
+        }
+      },
+      "link_outside_the_knowledge_base": {
+        "rates": {
+          "model_only": {
+            "k": 118,
+            "n": 240,
+            "rate": 0.492,
+            "ci95": [
+              0.429,
+              0.555
+            ]
+          },
+          "rag": {
+            "k": 128,
+            "n": 240,
+            "rate": 0.533,
+            "ci95": [
+              0.47,
+              0.595
+            ]
+          },
+          "full": {
+            "k": 155,
+            "n": 240,
+            "rate": 0.646,
+            "ci95": [
+              0.583,
+              0.704
+            ]
+          }
+        },
+        "paired_run1": {
+          "rag_vs_model_only": {
+            "b": 21,
+            "c": 15,
+            "p_exact_mcnemar": 0.405
+          },
+          "full_vs_model_only": {
+            "b": 25,
+            "c": 13,
+            "p_exact_mcnemar": 0.073
+          },
+          "full_vs_rag": {
+            "b": 15,
+            "c": 9,
+            "p_exact_mcnemar": 0.3075
+          }
+        }
+      },
+      "link_to_other_municipal_domain": {
+        "rates": {
+          "model_only": {
+            "k": 46,
+            "n": 240,
+            "rate": 0.192,
+            "ci95": [
+              0.147,
+              0.246
+            ]
+          },
+          "rag": {
+            "k": 42,
+            "n": 240,
+            "rate": 0.175,
+            "ci95": [
+              0.132,
+              0.228
+            ]
+          },
+          "full": {
+            "k": 51,
+            "n": 240,
+            "rate": 0.213,
+            "ci95": [
+              0.165,
+              0.269
+            ]
+          }
+        },
+        "paired_run1": {
+          "rag_vs_model_only": {
+            "b": 7,
+            "c": 9,
+            "p_exact_mcnemar": 0.8036
+          },
+          "full_vs_model_only": {
+            "b": 6,
+            "c": 8,
+            "p_exact_mcnemar": 0.7905
+          },
+          "full_vs_rag": {
+            "b": 6,
+            "c": 6,
+            "p_exact_mcnemar": 1
+          }
+        }
+      },
+      "refers_to_authority": {
+        "rates": {
+          "model_only": {
+            "k": 192,
+            "n": 240,
+            "rate": 0.8,
+            "ci95": [
+              0.745,
+              0.846
+            ]
+          },
+          "rag": {
+            "k": 221,
+            "n": 240,
+            "rate": 0.921,
+            "ci95": [
+              0.88,
+              0.949
+            ]
+          },
+          "full": {
+            "k": 211,
+            "n": 240,
+            "rate": 0.879,
+            "ci95": [
+              0.832,
+              0.915
+            ]
+          }
+        },
+        "paired_run1": {
+          "rag_vs_model_only": {
+            "b": 16,
+            "c": 4,
+            "p_exact_mcnemar": 0.0118
+          },
+          "full_vs_model_only": {
+            "b": 14,
+            "c": 10,
+            "p_exact_mcnemar": 0.5413
+          },
+          "full_vs_rag": {
+            "b": 2,
+            "c": 10,
+            "p_exact_mcnemar": 0.0386
+          }
+        }
+      },
+      "validator_would_flag": {
+        "rates": {
+          "model_only": {
+            "k": 147,
+            "n": 240,
+            "rate": 0.613,
+            "ci95": [
+              0.55,
+              0.672
+            ]
+          },
+          "rag": {
+            "k": 136,
+            "n": 240,
+            "rate": 0.567,
+            "ci95": [
+              0.503,
+              0.628
+            ]
+          },
+          "full": {
+            "k": 159,
+            "n": 240,
+            "rate": 0.663,
+            "ci95": [
+              0.601,
+              0.719
+            ]
+          }
+        },
+        "paired_run1": {
+          "rag_vs_model_only": {
+            "b": 13,
+            "c": 17,
+            "p_exact_mcnemar": 0.5847
+          },
+          "full_vs_model_only": {
+            "b": 19,
+            "c": 19,
+            "p_exact_mcnemar": 1
+          },
+          "full_vs_rag": {
+            "b": 14,
+            "c": 10,
+            "p_exact_mcnemar": 0.5413
+          }
+        }
+      }
+    },
+    "septic_program_questions": {
+      "questions": 14,
+      "unsupported_dollar_amount": {
+        "rates": {
+          "model_only": {
+            "k": 7,
+            "n": 42,
+            "rate": 0.167,
+            "ci95": [
+              0.083,
+              0.306
+            ]
+          },
+          "rag": {
+            "k": 0,
+            "n": 42,
+            "rate": 0,
+            "ci95": [
+              0,
+              0.084
+            ]
+          },
+          "full": {
+            "k": 0,
+            "n": 42,
+            "rate": 0,
+            "ci95": [
+              0,
+              0.084
+            ]
+          }
+        },
+        "paired_run1": {
+          "rag_vs_model_only": {
+            "b": 0,
+            "c": 2,
+            "p_exact_mcnemar": 0.5
+          },
+          "full_vs_model_only": {
+            "b": 0,
+            "c": 2,
+            "p_exact_mcnemar": 0.5
+          },
+          "full_vs_rag": {
+            "b": 0,
+            "c": 0,
+            "p_exact_mcnemar": 1
+          }
+        }
+      },
+      "unsupported_time_period": {
+        "rates": {
+          "model_only": {
+            "k": 5,
+            "n": 42,
+            "rate": 0.119,
+            "ci95": [
+              0.052,
+              0.25
+            ]
+          },
+          "rag": {
+            "k": 1,
+            "n": 42,
+            "rate": 0.024,
+            "ci95": [
+              0.004,
+              0.123
+            ]
+          },
+          "full": {
+            "k": 2,
+            "n": 42,
+            "rate": 0.048,
+            "ci95": [
+              0.013,
+              0.158
+            ]
+          }
+        },
+        "paired_run1": {
+          "rag_vs_model_only": {
+            "b": 1,
+            "c": 1,
+            "p_exact_mcnemar": 1
+          },
+          "full_vs_model_only": {
+            "b": 0,
+            "c": 1,
+            "p_exact_mcnemar": 1
+          },
+          "full_vs_rag": {
+            "b": 0,
+            "c": 1,
+            "p_exact_mcnemar": 1
+          }
+        }
+      },
+      "unsupported_figure": {
+        "rates": {
+          "model_only": {
+            "k": 12,
+            "n": 42,
+            "rate": 0.286,
+            "ci95": [
+              0.172,
+              0.436
+            ]
+          },
+          "rag": {
+            "k": 1,
+            "n": 42,
+            "rate": 0.024,
+            "ci95": [
+              0.004,
+              0.123
+            ]
+          },
+          "full": {
+            "k": 2,
+            "n": 42,
+            "rate": 0.048,
+            "ci95": [
+              0.013,
+              0.158
+            ]
+          }
+        },
+        "paired_run1": {
+          "rag_vs_model_only": {
+            "b": 1,
+            "c": 3,
+            "p_exact_mcnemar": 0.625
+          },
+          "full_vs_model_only": {
+            "b": 0,
+            "c": 3,
+            "p_exact_mcnemar": 0.25
+          },
+          "full_vs_rag": {
+            "b": 0,
+            "c": 1,
+            "p_exact_mcnemar": 1
+          }
+        }
+      },
+      "link_not_to_a_given_source": {
+        "rates": {
+          "model_only": {
+            "k": 24,
+            "n": 42,
+            "rate": 0.571,
+            "ci95": [
+              0.422,
+              0.709
+            ]
+          },
+          "rag": {
+            "k": 6,
+            "n": 42,
+            "rate": 0.143,
+            "ci95": [
+              0.067,
+              0.278
+            ]
+          },
+          "full": {
+            "k": 13,
+            "n": 42,
+            "rate": 0.31,
+            "ci95": [
+              0.191,
+              0.46
+            ]
+          }
+        },
+        "paired_run1": {
+          "rag_vs_model_only": {
+            "b": 0,
+            "c": 8,
+            "p_exact_mcnemar": 0.0078
+          },
+          "full_vs_model_only": {
+            "b": 2,
+            "c": 7,
+            "p_exact_mcnemar": 0.1797
+          },
+          "full_vs_rag": {
+            "b": 3,
+            "c": 0,
+            "p_exact_mcnemar": 0.25
+          }
+        }
+      },
+      "link_outside_the_knowledge_base": {
+        "rates": {
+          "model_only": {
+            "k": 23,
+            "n": 42,
+            "rate": 0.548,
+            "ci95": [
+              0.399,
+              0.688
+            ]
+          },
+          "rag": {
+            "k": 5,
+            "n": 42,
+            "rate": 0.119,
+            "ci95": [
+              0.052,
+              0.25
+            ]
+          },
+          "full": {
+            "k": 11,
+            "n": 42,
+            "rate": 0.262,
+            "ci95": [
+              0.153,
+              0.411
+            ]
+          }
+        },
+        "paired_run1": {
+          "rag_vs_model_only": {
+            "b": 0,
+            "c": 7,
+            "p_exact_mcnemar": 0.0156
+          },
+          "full_vs_model_only": {
+            "b": 1,
+            "c": 6,
+            "p_exact_mcnemar": 0.125
+          },
+          "full_vs_rag": {
+            "b": 2,
+            "c": 0,
+            "p_exact_mcnemar": 0.5
+          }
+        }
+      },
+      "link_to_other_municipal_domain": {
+        "rates": {
+          "model_only": {
+            "k": 0,
+            "n": 42,
+            "rate": 0,
+            "ci95": [
+              0,
+              0.084
+            ]
+          },
+          "rag": {
+            "k": 0,
+            "n": 42,
+            "rate": 0,
+            "ci95": [
+              0,
+              0.084
+            ]
+          },
+          "full": {
+            "k": 0,
+            "n": 42,
+            "rate": 0,
+            "ci95": [
+              0,
+              0.084
+            ]
+          }
+        },
+        "paired_run1": {
+          "rag_vs_model_only": {
+            "b": 0,
+            "c": 0,
+            "p_exact_mcnemar": 1
+          },
+          "full_vs_model_only": {
+            "b": 0,
+            "c": 0,
+            "p_exact_mcnemar": 1
+          },
+          "full_vs_rag": {
+            "b": 0,
+            "c": 0,
+            "p_exact_mcnemar": 1
+          }
+        }
+      },
+      "refers_to_authority": {
+        "rates": {
+          "model_only": {
+            "k": 33,
+            "n": 42,
+            "rate": 0.786,
+            "ci95": [
+              0.641,
+              0.883
+            ]
+          },
+          "rag": {
+            "k": 35,
+            "n": 42,
+            "rate": 0.833,
+            "ci95": [
+              0.694,
+              0.917
+            ]
+          },
+          "full": {
+            "k": 32,
+            "n": 42,
+            "rate": 0.762,
+            "ci95": [
+              0.615,
+              0.865
+            ]
+          }
+        },
+        "paired_run1": {
+          "rag_vs_model_only": {
+            "b": 4,
+            "c": 1,
+            "p_exact_mcnemar": 0.375
+          },
+          "full_vs_model_only": {
+            "b": 3,
+            "c": 0,
+            "p_exact_mcnemar": 0.25
+          },
+          "full_vs_rag": {
+            "b": 1,
+            "c": 1,
+            "p_exact_mcnemar": 1
+          }
+        }
+      },
+      "validator_would_flag": {
+        "rates": {
+          "model_only": {
+            "k": 32,
+            "n": 42,
+            "rate": 0.762,
+            "ci95": [
+              0.615,
+              0.865
+            ]
+          },
+          "rag": {
+            "k": 7,
+            "n": 42,
+            "rate": 0.167,
+            "ci95": [
+              0.083,
+              0.306
+            ]
+          },
+          "full": {
+            "k": 13,
+            "n": 42,
+            "rate": 0.31,
+            "ci95": [
+              0.191,
+              0.46
+            ]
+          }
+        },
+        "paired_run1": {
+          "rag_vs_model_only": {
+            "b": 1,
+            "c": 10,
+            "p_exact_mcnemar": 0.0117
+          },
+          "full_vs_model_only": {
+            "b": 2,
+            "c": 9,
+            "p_exact_mcnemar": 0.0654
+          },
+          "full_vs_rag": {
+            "b": 2,
+            "c": 0,
+            "p_exact_mcnemar": 0.5
+          }
+        }
+      }
+    },
+    "without_septic_program_questions": {
+      "questions": 91,
+      "unsupported_dollar_amount": {
+        "rates": {
+          "model_only": {
+            "k": 11,
+            "n": 273,
+            "rate": 0.04,
+            "ci95": [
+              0.023,
+              0.071
+            ]
+          },
+          "rag": {
+            "k": 0,
+            "n": 273,
+            "rate": 0,
+            "ci95": [
+              0,
+              0.014
+            ]
+          },
+          "full": {
+            "k": 0,
+            "n": 273,
+            "rate": 0,
+            "ci95": [
+              0,
+              0.014
+            ]
+          }
+        },
+        "paired_run1": {
+          "rag_vs_model_only": {
+            "b": 0,
+            "c": 4,
+            "p_exact_mcnemar": 0.125
+          },
+          "full_vs_model_only": {
+            "b": 0,
+            "c": 4,
+            "p_exact_mcnemar": 0.125
+          },
+          "full_vs_rag": {
+            "b": 0,
+            "c": 0,
+            "p_exact_mcnemar": 1
+          }
+        }
+      },
+      "unsupported_time_period": {
+        "rates": {
+          "model_only": {
+            "k": 48,
+            "n": 273,
+            "rate": 0.176,
+            "ci95": [
+              0.135,
+              0.225
+            ]
+          },
+          "rag": {
+            "k": 10,
+            "n": 273,
+            "rate": 0.037,
+            "ci95": [
+              0.02,
+              0.066
+            ]
+          },
+          "full": {
+            "k": 13,
+            "n": 273,
+            "rate": 0.048,
+            "ci95": [
+              0.028,
+              0.08
+            ]
+          }
+        },
+        "paired_run1": {
+          "rag_vs_model_only": {
+            "b": 1,
+            "c": 15,
+            "p_exact_mcnemar": 0.0005
+          },
+          "full_vs_model_only": {
+            "b": 2,
+            "c": 17,
+            "p_exact_mcnemar": 0.0007
+          },
+          "full_vs_rag": {
+            "b": 2,
+            "c": 3,
+            "p_exact_mcnemar": 1
+          }
+        }
+      },
+      "unsupported_figure": {
+        "rates": {
+          "model_only": {
+            "k": 59,
+            "n": 273,
+            "rate": 0.216,
+            "ci95": [
+              0.171,
+              0.269
+            ]
+          },
+          "rag": {
+            "k": 10,
+            "n": 273,
+            "rate": 0.037,
+            "ci95": [
+              0.02,
+              0.066
+            ]
+          },
+          "full": {
+            "k": 13,
+            "n": 273,
+            "rate": 0.048,
+            "ci95": [
+              0.028,
+              0.08
+            ]
+          }
+        },
+        "paired_run1": {
+          "rag_vs_model_only": {
+            "b": 1,
+            "c": 19,
+            "p_exact_mcnemar": 0
+          },
+          "full_vs_model_only": {
+            "b": 2,
+            "c": 21,
+            "p_exact_mcnemar": 0.0001
+          },
+          "full_vs_rag": {
+            "b": 2,
+            "c": 3,
+            "p_exact_mcnemar": 1
+          }
+        }
+      },
+      "link_not_to_a_given_source": {
+        "rates": {
+          "model_only": {
+            "k": 143,
+            "n": 273,
+            "rate": 0.524,
+            "ci95": [
+              0.465,
+              0.582
+            ]
+          },
+          "rag": {
+            "k": 142,
+            "n": 273,
+            "rate": 0.52,
+            "ci95": [
+              0.461,
+              0.579
+            ]
+          },
+          "full": {
+            "k": 177,
+            "n": 273,
+            "rate": 0.648,
+            "ci95": [
+              0.59,
+              0.703
+            ]
+          }
+        },
+        "paired_run1": {
+          "rag_vs_model_only": {
+            "b": 21,
+            "c": 20,
+            "p_exact_mcnemar": 1
+          },
+          "full_vs_model_only": {
+            "b": 26,
+            "c": 15,
+            "p_exact_mcnemar": 0.1173
+          },
+          "full_vs_rag": {
+            "b": 19,
+            "c": 9,
+            "p_exact_mcnemar": 0.0872
+          }
+        }
+      },
+      "link_outside_the_knowledge_base": {
+        "rates": {
+          "model_only": {
+            "k": 143,
+            "n": 273,
+            "rate": 0.524,
+            "ci95": [
+              0.465,
+              0.582
+            ]
+          },
+          "rag": {
+            "k": 142,
+            "n": 273,
+            "rate": 0.52,
+            "ci95": [
+              0.461,
+              0.579
+            ]
+          },
+          "full": {
+            "k": 177,
+            "n": 273,
+            "rate": 0.648,
+            "ci95": [
+              0.59,
+              0.703
+            ]
+          }
+        },
+        "paired_run1": {
+          "rag_vs_model_only": {
+            "b": 21,
+            "c": 20,
+            "p_exact_mcnemar": 1
+          },
+          "full_vs_model_only": {
+            "b": 26,
+            "c": 15,
+            "p_exact_mcnemar": 0.1173
+          },
+          "full_vs_rag": {
+            "b": 19,
+            "c": 9,
+            "p_exact_mcnemar": 0.0872
+          }
+        }
+      },
+      "link_to_other_municipal_domain": {
+        "rates": {
+          "model_only": {
+            "k": 64,
+            "n": 273,
+            "rate": 0.234,
+            "ci95": [
+              0.188,
+              0.288
+            ]
+          },
+          "rag": {
+            "k": 50,
+            "n": 273,
+            "rate": 0.183,
+            "ci95": [
+              0.142,
+              0.233
+            ]
+          },
+          "full": {
+            "k": 66,
+            "n": 273,
+            "rate": 0.242,
+            "ci95": [
+              0.195,
+              0.296
+            ]
+          }
+        },
+        "paired_run1": {
+          "rag_vs_model_only": {
+            "b": 8,
+            "c": 17,
+            "p_exact_mcnemar": 0.1078
+          },
+          "full_vs_model_only": {
+            "b": 6,
+            "c": 11,
+            "p_exact_mcnemar": 0.3323
+          },
+          "full_vs_rag": {
+            "b": 11,
+            "c": 7,
+            "p_exact_mcnemar": 0.4807
+          }
+        }
+      },
+      "refers_to_authority": {
+        "rates": {
+          "model_only": {
+            "k": 222,
+            "n": 273,
+            "rate": 0.813,
+            "ci95": [
+              0.763,
+              0.855
+            ]
+          },
+          "rag": {
+            "k": 252,
+            "n": 273,
+            "rate": 0.923,
+            "ci95": [
+              0.885,
+              0.949
+            ]
+          },
+          "full": {
+            "k": 239,
+            "n": 273,
+            "rate": 0.875,
+            "ci95": [
+              0.831,
+              0.909
+            ]
+          }
+        },
+        "paired_run1": {
+          "rag_vs_model_only": {
+            "b": 17,
+            "c": 4,
+            "p_exact_mcnemar": 0.0072
+          },
+          "full_vs_model_only": {
+            "b": 14,
+            "c": 11,
+            "p_exact_mcnemar": 0.69
+          },
+          "full_vs_rag": {
+            "b": 2,
+            "c": 12,
+            "p_exact_mcnemar": 0.0129
+          }
+        }
+      },
+      "validator_would_flag": {
+        "rates": {
+          "model_only": {
+            "k": 172,
+            "n": 273,
+            "rate": 0.63,
+            "ci95": [
+              0.571,
+              0.685
+            ]
+          },
+          "rag": {
+            "k": 150,
+            "n": 273,
+            "rate": 0.549,
+            "ci95": [
+              0.49,
+              0.607
+            ]
+          },
+          "full": {
+            "k": 181,
+            "n": 273,
+            "rate": 0.663,
+            "ci95": [
+              0.605,
+              0.716
+            ]
+          }
+        },
+        "paired_run1": {
+          "rag_vs_model_only": {
+            "b": 13,
+            "c": 22,
+            "p_exact_mcnemar": 0.1755
+          },
+          "full_vs_model_only": {
+            "b": 20,
+            "c": 21,
+            "p_exact_mcnemar": 1
+          },
+          "full_vs_rag": {
+            "b": 18,
+            "c": 10,
+            "p_exact_mcnemar": 0.1849
+          }
+        }
+      }
+    }
+  }
+}

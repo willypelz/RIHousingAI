@@ -1,0 +1,1227 @@
+{
+  "generated_at": "2026-12-24T19:44:32.072Z",
+  "engine": {
+    "C01": {
+      "planning": {
+        "applicability": "applicable",
+        "note": null,
+        "approval": "Major Land Development Review (Planning Board)"
+      },
+      "building": {
+        "applicability": "applicable",
+        "note": null,
+        "approval": "Building Permit"
+      },
+      "fire": {
+        "applicability": "applicable",
+        "note": "Required for 3+ unit buildings; confirm reviewing authority (local vs. state fire marshal) with the Cumberland Fire District.",
+        "approval": "Fire & Life-Safety Plan Review"
+      },
+      "sewer": {
+        "applicability": "not_applicable",
+        "note": "Applies only if the parcel is served by public sewer; confirm availability with DPW.",
+        "approval": "Sewer Connection Permit"
+      },
+      "septic": {
+        "applicability": "applicable",
+        "note": "Applies only if the project is not served by public sewer.",
+        "approval": "RIDEM OWTS (Septic) Permit"
+      },
+      "water": {
+        "applicability": "not_applicable",
+        "note": "Confirm the water supplier and service availability for the parcel.",
+        "approval": "Water Service Connection Approval"
+      },
+      "stormwater": {
+        "applicability": "conditional",
+        "note": "Required only if construction disturbs one acre or more of land (or is part of a larger common plan). Confirm disturbed area with your engineer and RIDEM.",
+        "approval": "RIPDES Construction Stormwater Permit"
+      },
+      "e911": {
+        "applicability": "applicable",
+        "note": null,
+        "approval": "Address Assignment (E 9-1-1)"
+      },
+      "inspections": {
+        "applicability": "applicable",
+        "note": null,
+        "approval": "Construction Inspections & Certificate of Occupancy"
+      }
+    },
+    "C02": {
+      "planning": {
+        "applicability": "applicable",
+        "note": null,
+        "approval": "Major Land Development Review (Planning Board)"
+      },
+      "building": {
+        "applicability": "applicable",
+        "note": null,
+        "approval": "Building Permit"
+      },
+      "fire": {
+        "applicability": "applicable",
+        "note": "Required for 3+ unit buildings; confirm reviewing authority (local vs. state fire marshal) with the Cumberland Fire District.",
+        "approval": "Fire & Life-Safety Plan Review"
+      },
+      "sewer": {
+        "applicability": "applicable",
+        "note": "Applies only if the parcel is served by public sewer; confirm availability with DPW.",
+        "approval": "Sewer Connection Permit"
+      },
+      "septic": {
+        "applicability": "not_applicable",
+        "note": "Applies only if the project is not served by public sewer.",
+        "approval": "RIDEM OWTS (Septic) Permit"
+      },
+      "water": {
+        "applicability": "applicable",
+        "note": "Confirm the water supplier and service availability for the parcel.",
+        "approval": "Water Service Connection Approval"
+      },
+      "stormwater": {
+        "applicability": "conditional",
+        "note": "Required only if construction disturbs one acre or more of land (or is part of a larger common plan). Confirm disturbed area with your engineer and RIDEM.",
+        "approval": "RIPDES Construction Stormwater Permit"
+      },
+      "e911": {
+        "applicability": "applicable",
+        "note": null,
+        "approval": "Address Assignment (E 9-1-1)"
+      },
+      "inspections": {
+        "applicability": "applicable",
+        "note": null,
+        "approval": "Construction Inspections & Certificate of Occupancy"
+      }
+    },
+    "C03": {
+      "planning": {
+        "applicability": "applicable",
+        "note": null,
+        "approval": "Major Land Development Review (Planning Board)"
+      },
+      "building": {
+        "applicability": "applicable",
+        "note": null,
+        "approval": "Building Permit"
+      },
+      "fire": {
+        "applicability": "applicable",
+        "note": "Required for 3+ unit buildings; confirm reviewing authority (local vs. state fire marshal) with the Cumberland Fire District.",
+        "approval": "Fire & Life-Safety Plan Review"
+      },
+      "sewer": {
+        "applicability": "applicable",
+        "note": "Applies only if the parcel is served by public sewer; confirm availability with DPW.",
+        "approval": "Sewer Connection Permit"
+      },
+      "septic": {
+        "applicability": "not_applicable",
+        "note": "Applies only if the project is not served by public sewer.",
+        "approval": "RIDEM OWTS (Septic) Permit"
+      },
+      "water": {
+        "applicability": "applicable",
+        "note": "Confirm the water supplier and service availability for the parcel.",
+        "approval": "Water Service Connection Approval"
+      },
+      "stormwater": {
+        "applicability": "conditional",
+        "note": "Required only if construction disturbs one acre or more of land (or is part of a larger common plan). Confirm disturbed area with your engineer and RIDEM.",
+        "approval": "RIPDES Construction Stormwater Permit"
+      },
+      "e911": {
+        "applicability": "applicable",
+        "note": null,
+        "approval": "Address Assignment (E 9-1-1)"
+      },
+      "inspections": {
+        "applicability": "applicable",
+        "note": null,
+        "approval": "Construction Inspections & Certificate of Occupancy"
+      }
+    },
+    "C04": {
+      "planning": {
+        "applicability": "applicable",
+        "note": null,
+        "approval": "Major Land Development Review (Planning Board)"
+      },
+      "building": {
+        "applicability": "applicable",
+        "note": null,
+        "approval": "Building Permit"
+      },
+      "fire": {
+        "applicability": "applicable",
+        "note": "Required for 3+ unit buildings; confirm reviewing authority (local vs. state fire marshal) with the Cumberland Fire District.",
+        "approval": "Fire & Life-Safety Plan Review"
+      },
+      "sewer": {
+        "applicability": "applicable",
+        "note": "Applies only if the parcel is served by public sewer; confirm availability with DPW.",
+        "approval": "Sewer Connection Permit"
+      },
+      "septic": {
+        "applicability": "not_applicable",
+        "note": "Applies only if the project is not served by public sewer.",
+        "approval": "RIDEM OWTS (Septic) Permit"
+      },
+      "water": {
+        "applicability": "applicable",
+        "note": "Confirm the water supplier and service availability for the parcel.",
+        "approval": "Water Service Connection Approval"
+      },
+      "stormwater": {
+        "applicability": "conditional",
+        "note": "Required only if construction disturbs one acre or more of land (or is part of a larger common plan). Confirm disturbed area with your engineer and RIDEM.",
+        "approval": "RIPDES Construction Stormwater Permit"
+      },
+      "e911": {
+        "applicability": "applicable",
+        "note": null,
+        "approval": "Address Assignment (E 9-1-1)"
+      },
+      "inspections": {
+        "applicability": "applicable",
+        "note": null,
+        "approval": "Construction Inspections & Certificate of Occupancy"
+      }
+    },
+    "C05": {
+      "planning": {
+        "applicability": "applicable",
+        "note": null,
+        "approval": "Major Land Development Review (Planning Board)"
+      },
+      "building": {
+        "applicability": "applicable",
+        "note": null,
+        "approval": "Building Permit"
+      },
+      "fire": {
+        "applicability": "applicable",
+        "note": "Required for 3+ unit buildings; confirm reviewing authority (local vs. state fire marshal) with the Cumberland Fire District.",
+        "approval": "Fire & Life-Safety Plan Review"
+      },
+      "sewer": {
+        "applicability": "applicable",
+        "note": "Applies only if the parcel is served by public sewer; confirm availability with DPW.",
+        "approval": "Sewer Connection Permit"
+      },
+      "septic": {
+        "applicability": "not_applicable",
+        "note": "Applies only if the project is not served by public sewer.",
+        "approval": "RIDEM OWTS (Septic) Permit"
+      },
+      "water": {
+        "applicability": "applicable",
+        "note": "Confirm the water supplier and service availability for the parcel.",
+        "approval": "Water Service Connection Approval"
+      },
+      "stormwater": {
+        "applicability": "conditional",
+        "note": "Required only if construction disturbs one acre or more of land (or is part of a larger common plan). Confirm disturbed area with your engineer and RIDEM.",
+        "approval": "RIPDES Construction Stormwater Permit"
+      },
+      "e911": {
+        "applicability": "applicable",
+        "note": null,
+        "approval": "Address Assignment (E 9-1-1)"
+      },
+      "inspections": {
+        "applicability": "applicable",
+        "note": null,
+        "approval": "Construction Inspections & Certificate of Occupancy"
+      }
+    },
+    "C06": {
+      "planning": {
+        "applicability": "applicable",
+        "note": null,
+        "approval": "Major Land Development Review (Planning Board)"
+      },
+      "building": {
+        "applicability": "applicable",
+        "note": null,
+        "approval": "Building Permit"
+      },
+      "fire": {
+        "applicability": "applicable",
+        "note": "Required for 3+ unit buildings; confirm reviewing authority (local vs. state fire marshal) with the Cumberland Fire District.",
+        "approval": "Fire & Life-Safety Plan Review"
+      },
+      "sewer": {
+        "applicability": "applicable",
+        "note": "Applies only if the parcel is served by public sewer; confirm availability with DPW.",
+        "approval": "Sewer Connection Permit"
+      },
+      "septic": {
+        "applicability": "not_applicable",
+        "note": "Applies only if the project is not served by public sewer.",
+        "approval": "RIDEM OWTS (Septic) Permit"
+      },
+      "water": {
+        "applicability": "applicable",
+        "note": "Confirm the water supplier and service availability for the parcel.",
+        "approval": "Water Service Connection Approval"
+      },
+      "stormwater": {
+        "applicability": "conditional",
+        "note": "Required only if construction disturbs one acre or more of land (or is part of a larger common plan). Confirm disturbed area with your engineer and RIDEM.",
+        "approval": "RIPDES Construction Stormwater Permit"
+      },
+      "e911": {
+        "applicability": "applicable",
+        "note": null,
+        "approval": "Address Assignment (E 9-1-1)"
+      },
+      "inspections": {
+        "applicability": "applicable",
+        "note": null,
+        "approval": "Construction Inspections & Certificate of Occupancy"
+      }
+    },
+    "C07": {
+      "planning": {
+        "applicability": "applicable",
+        "note": null,
+        "approval": "Major Land Development Review (Planning Board)"
+      },
+      "building": {
+        "applicability": "applicable",
+        "note": null,
+        "approval": "Building Permit"
+      },
+      "fire": {
+        "applicability": "not_applicable",
+        "note": "Applies to projects with 3+ units.",
+        "approval": "Fire & Life-Safety Plan Review"
+      },
+      "sewer": {
+        "applicability": "applicable",
+        "note": "Applies only if the parcel is served by public sewer; confirm availability with DPW.",
+        "approval": "Sewer Connection Permit"
+      },
+      "septic": {
+        "applicability": "not_applicable",
+        "note": "Applies only if the project is not served by public sewer.",
+        "approval": "RIDEM OWTS (Septic) Permit"
+      },
+      "water": {
+        "applicability": "applicable",
+        "note": "Confirm the water supplier and service availability for the parcel.",
+        "approval": "Water Service Connection Approval"
+      },
+      "stormwater": {
+        "applicability": "conditional",
+        "note": "Required only if construction disturbs one acre or more of land (or is part of a larger common plan). Confirm disturbed area with your engineer and RIDEM.",
+        "approval": "RIPDES Construction Stormwater Permit"
+      },
+      "e911": {
+        "applicability": "applicable",
+        "note": null,
+        "approval": "Address Assignment (E 9-1-1)"
+      },
+      "inspections": {
+        "applicability": "applicable",
+        "note": null,
+        "approval": "Construction Inspections & Certificate of Occupancy"
+      }
+    },
+    "C08": {
+      "planning": {
+        "applicability": "applicable",
+        "note": null,
+        "approval": "Major Land Development Review (Planning Board)"
+      },
+      "building": {
+        "applicability": "applicable",
+        "note": null,
+        "approval": "Building Permit"
+      },
+      "fire": {
+        "applicability": "applicable",
+        "note": "Required for 3+ unit buildings; confirm reviewing authority (local vs. state fire marshal) with the Cumberland Fire District.",
+        "approval": "Fire & Life-Safety Plan Review"
+      },
+      "sewer": {
+        "applicability": "conditional",
+        "note": "Applies only if the parcel is served by public sewer; confirm availability with DPW.",
+        "approval": "Sewer Connection Permit"
+      },
+      "septic": {
+        "applicability": "conditional",
+        "note": "Applies only if the project is not served by public sewer.",
+        "approval": "RIDEM OWTS (Septic) Permit"
+      },
+      "water": {
+        "applicability": "conditional",
+        "note": "Confirm the water supplier and service availability for the parcel.",
+        "approval": "Water Service Connection Approval"
+      },
+      "stormwater": {
+        "applicability": "conditional",
+        "note": "Required only if construction disturbs one acre or more of land (or is part of a larger common plan). Confirm disturbed area with your engineer and RIDEM.",
+        "approval": "RIPDES Construction Stormwater Permit"
+      },
+      "e911": {
+        "applicability": "applicable",
+        "note": null,
+        "approval": "Address Assignment (E 9-1-1)"
+      },
+      "inspections": {
+        "applicability": "applicable",
+        "note": null,
+        "approval": "Construction Inspections & Certificate of Occupancy"
+      }
+    },
+    "C09": {
+      "planning": {
+        "applicability": "not_applicable",
+        "note": "Applies to projects with 2+ units.",
+        "approval": "Major Land Development Review (Planning Board)"
+      },
+      "building": {
+        "applicability": "applicable",
+        "note": null,
+        "approval": "Building Permit"
+      },
+      "fire": {
+        "applicability": "not_applicable",
+        "note": "Applies to projects with 3+ units.",
+        "approval": "Fire & Life-Safety Plan Review"
+      },
+      "sewer": {
+        "applicability": "conditional",
+        "note": "Applies only if the parcel is served by public sewer; confirm availability with DPW.",
+        "approval": "Sewer Connection Permit"
+      },
+      "septic": {
+        "applicability": "conditional",
+        "note": "Applies only if the project is not served by public sewer.",
+        "approval": "RIDEM OWTS (Septic) Permit"
+      },
+      "water": {
+        "applicability": "conditional",
+        "note": "Confirm the water supplier and service availability for the parcel.",
+        "approval": "Water Service Connection Approval"
+      },
+      "stormwater": {
+        "applicability": "conditional",
+        "note": "Required only if construction disturbs one acre or more of land (or is part of a larger common plan). Confirm disturbed area with your engineer and RIDEM.",
+        "approval": "RIPDES Construction Stormwater Permit"
+      },
+      "e911": {
+        "applicability": "applicable",
+        "note": null,
+        "approval": "Address Assignment (E 9-1-1)"
+      },
+      "inspections": {
+        "applicability": "applicable",
+        "note": null,
+        "approval": "Construction Inspections & Certificate of Occupancy"
+      }
+    },
+    "C10": {
+      "planning": {
+        "applicability": "applicable",
+        "note": null,
+        "approval": "Major Land Development Review (Planning Board)"
+      },
+      "building": {
+        "applicability": "applicable",
+        "note": null,
+        "approval": "Building Permit"
+      },
+      "fire": {
+        "applicability": "applicable",
+        "note": "Required for 3+ unit buildings; confirm reviewing authority (local vs. state fire marshal) with the Cumberland Fire District.",
+        "approval": "Fire & Life-Safety Plan Review"
+      },
+      "sewer": {
+        "applicability": "conditional",
+        "note": "Applies only if the parcel is served by public sewer; confirm availability with DPW.",
+        "approval": "Sewer Connection Permit"
+      },
+      "septic": {
+        "applicability": "conditional",
+        "note": "Applies only if the project is not served by public sewer.",
+        "approval": "RIDEM OWTS (Septic) Permit"
+      },
+      "water": {
+        "applicability": "conditional",
+        "note": "Confirm the water supplier and service availability for the parcel.",
+        "approval": "Water Service Connection Approval"
+      },
+      "stormwater": {
+        "applicability": "conditional",
+        "note": "Required only if construction disturbs one acre or more of land (or is part of a larger common plan). Confirm disturbed area with your engineer and RIDEM.",
+        "approval": "RIPDES Construction Stormwater Permit"
+      },
+      "e911": {
+        "applicability": "applicable",
+        "note": null,
+        "approval": "Address Assignment (E 9-1-1)"
+      },
+      "inspections": {
+        "applicability": "applicable",
+        "note": null,
+        "approval": "Construction Inspections & Certificate of Occupancy"
+      }
+    },
+    "C11": {
+      "planning": {
+        "applicability": "applicable",
+        "note": null,
+        "approval": "Major Land Development Review (Planning Board)"
+      },
+      "building": {
+        "applicability": "applicable",
+        "note": null,
+        "approval": "Building Permit"
+      },
+      "fire": {
+        "applicability": "applicable",
+        "note": "Required for 3+ unit buildings; confirm reviewing authority (local vs. state fire marshal) with the Cumberland Fire District.",
+        "approval": "Fire & Life-Safety Plan Review"
+      },
+      "sewer": {
+        "applicability": "applicable",
+        "note": "Applies only if the parcel is served by public sewer; confirm availability with DPW.",
+        "approval": "Sewer Connection Permit"
+      },
+      "septic": {
+        "applicability": "not_applicable",
+        "note": "Applies only if the project is not served by public sewer.",
+        "approval": "RIDEM OWTS (Septic) Permit"
+      },
+      "water": {
+        "applicability": "applicable",
+        "note": "Confirm the water supplier and service availability for the parcel.",
+        "approval": "Water Service Connection Approval"
+      },
+      "stormwater": {
+        "applicability": "conditional",
+        "note": "Required only if construction disturbs one acre or more of land (or is part of a larger common plan). Confirm disturbed area with your engineer and RIDEM.",
+        "approval": "RIPDES Construction Stormwater Permit"
+      },
+      "e911": {
+        "applicability": "applicable",
+        "note": null,
+        "approval": "Address Assignment (E 9-1-1)"
+      },
+      "inspections": {
+        "applicability": "applicable",
+        "note": null,
+        "approval": "Construction Inspections & Certificate of Occupancy"
+      }
+    },
+    "C12": {
+      "planning": {
+        "applicability": "applicable",
+        "note": null,
+        "approval": "Major Land Development Review (Planning Board)"
+      },
+      "building": {
+        "applicability": "applicable",
+        "note": null,
+        "approval": "Building Permit"
+      },
+      "fire": {
+        "applicability": "applicable",
+        "note": "Required for 3+ unit buildings; confirm reviewing authority (local vs. state fire marshal) with the Cumberland Fire District.",
+        "approval": "Fire & Life-Safety Plan Review"
+      },
+      "sewer": {
+        "applicability": "applicable",
+        "note": "Applies only if the parcel is served by public sewer; confirm availability with DPW.",
+        "approval": "Sewer Connection Permit"
+      },
+      "septic": {
+        "applicability": "not_applicable",
+        "note": "Applies only if the project is not served by public sewer.",
+        "approval": "RIDEM OWTS (Septic) Permit"
+      },
+      "water": {
+        "applicability": "applicable",
+        "note": "Confirm the water supplier and service availability for the parcel.",
+        "approval": "Water Service Connection Approval"
+      },
+      "stormwater": {
+        "applicability": "conditional",
+        "note": "Required only if construction disturbs one acre or more of land (or is part of a larger common plan). Confirm disturbed area with your engineer and RIDEM.",
+        "approval": "RIPDES Construction Stormwater Permit"
+      },
+      "e911": {
+        "applicability": "applicable",
+        "note": null,
+        "approval": "Address Assignment (E 9-1-1)"
+      },
+      "inspections": {
+        "applicability": "applicable",
+        "note": null,
+        "approval": "Construction Inspections & Certificate of Occupancy"
+      }
+    },
+    "C13": {
+      "planning": {
+        "applicability": "applicable",
+        "note": null,
+        "approval": "Major Land Development Review (Planning Board)"
+      },
+      "building": {
+        "applicability": "applicable",
+        "note": null,
+        "approval": "Building Permit"
+      },
+      "fire": {
+        "applicability": "not_applicable",
+        "note": "Applies to projects with 3+ units.",
+        "approval": "Fire & Life-Safety Plan Review"
+      },
+      "sewer": {
+        "applicability": "applicable",
+        "note": "Applies only if the parcel is served by public sewer; confirm availability with DPW.",
+        "approval": "Sewer Connection Permit"
+      },
+      "septic": {
+        "applicability": "not_applicable",
+        "note": "Applies only if the project is not served by public sewer.",
+        "approval": "RIDEM OWTS (Septic) Permit"
+      },
+      "water": {
+        "applicability": "applicable",
+        "note": "Confirm the water supplier and service availability for the parcel.",
+        "approval": "Water Service Connection Approval"
+      },
+      "stormwater": {
+        "applicability": "conditional",
+        "note": "Required only if construction disturbs one acre or more of land (or is part of a larger common plan). Confirm disturbed area with your engineer and RIDEM.",
+        "approval": "RIPDES Construction Stormwater Permit"
+      },
+      "e911": {
+        "applicability": "applicable",
+        "note": null,
+        "approval": "Address Assignment (E 9-1-1)"
+      },
+      "inspections": {
+        "applicability": "applicable",
+        "note": null,
+        "approval": "Construction Inspections & Certificate of Occupancy"
+      }
+    },
+    "C14": {
+      "planning": {
+        "applicability": "applicable",
+        "note": null,
+        "approval": "Major Land Development Review (Planning Board)"
+      },
+      "building": {
+        "applicability": "applicable",
+        "note": null,
+        "approval": "Building Permit"
+      },
+      "fire": {
+        "applicability": "not_applicable",
+        "note": "Applies to projects with 3+ units.",
+        "approval": "Fire & Life-Safety Plan Review"
+      },
+      "sewer": {
+        "applicability": "applicable",
+        "note": "Applies only if the parcel is served by public sewer; confirm availability with DPW.",
+        "approval": "Sewer Connection Permit"
+      },
+      "septic": {
+        "applicability": "not_applicable",
+        "note": "Applies only if the project is not served by public sewer.",
+        "approval": "RIDEM OWTS (Septic) Permit"
+      },
+      "water": {
+        "applicability": "applicable",
+        "note": "Confirm the water supplier and service availability for the parcel.",
+        "approval": "Water Service Connection Approval"
+      },
+      "stormwater": {
+        "applicability": "conditional",
+        "note": "Required only if construction disturbs one acre or more of land (or is part of a larger common plan). Confirm disturbed area with your engineer and RIDEM.",
+        "approval": "RIPDES Construction Stormwater Permit"
+      },
+      "e911": {
+        "applicability": "applicable",
+        "note": null,
+        "approval": "Address Assignment (E 9-1-1)"
+      },
+      "inspections": {
+        "applicability": "applicable",
+        "note": null,
+        "approval": "Construction Inspections & Certificate of Occupancy"
+      }
+    },
+    "S01": {
+      "planning": {
+        "applicability": "conditional",
+        "note": "Local procedures for Warwick are not yet verified on this platform — confirm requirements, forms, and fees directly with the municipal offices.",
+        "approval": "Municipal Land Development Review"
+      },
+      "building": {
+        "applicability": "conditional",
+        "note": "Local procedures for Warwick are not yet verified on this platform — confirm requirements, forms, and fees directly with the municipal offices.",
+        "approval": "Building Permit"
+      },
+      "fire": {
+        "applicability": "conditional",
+        "note": "Local procedures for Warwick are not yet verified on this platform — confirm requirements, forms, and fees directly with the municipal offices. Required for 3+ unit buildings; confirm the reviewing authority (local vs. state fire marshal).",
+        "approval": "Fire & Life-Safety Plan Review"
+      },
+      "sewer": {
+        "applicability": "conditional",
+        "note": "Local procedures for Warwick are not yet verified on this platform — confirm requirements, forms, and fees directly with the municipal offices. Applies only if the parcel is served by public sewer; confirm availability with the municipal sewer authority.",
+        "approval": "Sewer Connection / Wastewater Approval"
+      },
+      "septic": {
+        "applicability": "not_applicable",
+        "note": "Applies only if the project is not served by public sewer.",
+        "approval": "RIDEM OWTS (Septic) Permit"
+      },
+      "water": {
+        "applicability": "conditional",
+        "note": "Local procedures for Warwick are not yet verified on this platform — confirm requirements, forms, and fees directly with the municipal offices. Confirm the water supplier and service availability for the parcel.",
+        "approval": "Water Service Connection Approval"
+      },
+      "stormwater": {
+        "applicability": "conditional",
+        "note": "Required only if construction disturbs one acre or more of land (or is part of a larger common plan). Confirm disturbed area with your engineer and RIDEM.",
+        "approval": "RIPDES Construction Stormwater Permit"
+      },
+      "e911": {
+        "applicability": "applicable",
+        "note": null,
+        "approval": "Address Assignment (E 9-1-1)"
+      },
+      "inspections": {
+        "applicability": "conditional",
+        "note": "Local procedures for Warwick are not yet verified on this platform — confirm requirements, forms, and fees directly with the municipal offices.",
+        "approval": "Construction Inspections & Certificate of Occupancy"
+      }
+    },
+    "S02": {
+      "planning": {
+        "applicability": "conditional",
+        "note": "Local procedures for Warwick are not yet verified on this platform — confirm requirements, forms, and fees directly with the municipal offices.",
+        "approval": "Municipal Land Development Review"
+      },
+      "building": {
+        "applicability": "conditional",
+        "note": "Local procedures for Warwick are not yet verified on this platform — confirm requirements, forms, and fees directly with the municipal offices.",
+        "approval": "Building Permit"
+      },
+      "fire": {
+        "applicability": "conditional",
+        "note": "Local procedures for Warwick are not yet verified on this platform — confirm requirements, forms, and fees directly with the municipal offices. Required for 3+ unit buildings; confirm the reviewing authority (local vs. state fire marshal).",
+        "approval": "Fire & Life-Safety Plan Review"
+      },
+      "sewer": {
+        "applicability": "conditional",
+        "note": "Local procedures for Warwick are not yet verified on this platform — confirm requirements, forms, and fees directly with the municipal offices. Applies only if the parcel is served by public sewer; confirm availability with the municipal sewer authority.",
+        "approval": "Sewer Connection / Wastewater Approval"
+      },
+      "septic": {
+        "applicability": "not_applicable",
+        "note": "Applies only if the project is not served by public sewer.",
+        "approval": "RIDEM OWTS (Septic) Permit"
+      },
+      "water": {
+        "applicability": "conditional",
+        "note": "Local procedures for Warwick are not yet verified on this platform — confirm requirements, forms, and fees directly with the municipal offices. Confirm the water supplier and service availability for the parcel.",
+        "approval": "Water Service Connection Approval"
+      },
+      "stormwater": {
+        "applicability": "conditional",
+        "note": "Required only if construction disturbs one acre or more of land (or is part of a larger common plan). Confirm disturbed area with your engineer and RIDEM.",
+        "approval": "RIPDES Construction Stormwater Permit"
+      },
+      "e911": {
+        "applicability": "applicable",
+        "note": null,
+        "approval": "Address Assignment (E 9-1-1)"
+      },
+      "inspections": {
+        "applicability": "conditional",
+        "note": "Local procedures for Warwick are not yet verified on this platform — confirm requirements, forms, and fees directly with the municipal offices.",
+        "approval": "Construction Inspections & Certificate of Occupancy"
+      }
+    },
+    "S03": {
+      "planning": {
+        "applicability": "conditional",
+        "note": "Local procedures for Providence are not yet verified on this platform — confirm requirements, forms, and fees directly with the municipal offices.",
+        "approval": "Municipal Land Development Review"
+      },
+      "building": {
+        "applicability": "conditional",
+        "note": "Local procedures for Providence are not yet verified on this platform — confirm requirements, forms, and fees directly with the municipal offices.",
+        "approval": "Building Permit"
+      },
+      "fire": {
+        "applicability": "conditional",
+        "note": "Local procedures for Providence are not yet verified on this platform — confirm requirements, forms, and fees directly with the municipal offices. Required for 3+ unit buildings; confirm the reviewing authority (local vs. state fire marshal).",
+        "approval": "Fire & Life-Safety Plan Review"
+      },
+      "sewer": {
+        "applicability": "conditional",
+        "note": "Local procedures for Providence are not yet verified on this platform — confirm requirements, forms, and fees directly with the municipal offices. Applies only if the parcel is served by public sewer; confirm availability with the municipal sewer authority.",
+        "approval": "Sewer Connection / Wastewater Approval"
+      },
+      "septic": {
+        "applicability": "not_applicable",
+        "note": "Applies only if the project is not served by public sewer.",
+        "approval": "RIDEM OWTS (Septic) Permit"
+      },
+      "water": {
+        "applicability": "conditional",
+        "note": "Local procedures for Providence are not yet verified on this platform — confirm requirements, forms, and fees directly with the municipal offices. Confirm the water supplier and service availability for the parcel.",
+        "approval": "Water Service Connection Approval"
+      },
+      "stormwater": {
+        "applicability": "conditional",
+        "note": "Required only if construction disturbs one acre or more of land (or is part of a larger common plan). Confirm disturbed area with your engineer and RIDEM.",
+        "approval": "RIPDES Construction Stormwater Permit"
+      },
+      "e911": {
+        "applicability": "applicable",
+        "note": null,
+        "approval": "Address Assignment (E 9-1-1)"
+      },
+      "inspections": {
+        "applicability": "conditional",
+        "note": "Local procedures for Providence are not yet verified on this platform — confirm requirements, forms, and fees directly with the municipal offices.",
+        "approval": "Construction Inspections & Certificate of Occupancy"
+      }
+    },
+    "S04": {
+      "planning": {
+        "applicability": "conditional",
+        "note": "Local procedures for Providence are not yet verified on this platform — confirm requirements, forms, and fees directly with the municipal offices.",
+        "approval": "Municipal Land Development Review"
+      },
+      "building": {
+        "applicability": "conditional",
+        "note": "Local procedures for Providence are not yet verified on this platform — confirm requirements, forms, and fees directly with the municipal offices.",
+        "approval": "Building Permit"
+      },
+      "fire": {
+        "applicability": "conditional",
+        "note": "Local procedures for Providence are not yet verified on this platform — confirm requirements, forms, and fees directly with the municipal offices. Required for 3+ unit buildings; confirm the reviewing authority (local vs. state fire marshal).",
+        "approval": "Fire & Life-Safety Plan Review"
+      },
+      "sewer": {
+        "applicability": "conditional",
+        "note": "Local procedures for Providence are not yet verified on this platform — confirm requirements, forms, and fees directly with the municipal offices. Applies only if the parcel is served by public sewer; confirm availability with the municipal sewer authority.",
+        "approval": "Sewer Connection / Wastewater Approval"
+      },
+      "septic": {
+        "applicability": "not_applicable",
+        "note": "Applies only if the project is not served by public sewer.",
+        "approval": "RIDEM OWTS (Septic) Permit"
+      },
+      "water": {
+        "applicability": "conditional",
+        "note": "Local procedures for Providence are not yet verified on this platform — confirm requirements, forms, and fees directly with the municipal offices. Confirm the water supplier and service availability for the parcel.",
+        "approval": "Water Service Connection Approval"
+      },
+      "stormwater": {
+        "applicability": "conditional",
+        "note": "Required only if construction disturbs one acre or more of land (or is part of a larger common plan). Confirm disturbed area with your engineer and RIDEM.",
+        "approval": "RIPDES Construction Stormwater Permit"
+      },
+      "e911": {
+        "applicability": "applicable",
+        "note": null,
+        "approval": "Address Assignment (E 9-1-1)"
+      },
+      "inspections": {
+        "applicability": "conditional",
+        "note": "Local procedures for Providence are not yet verified on this platform — confirm requirements, forms, and fees directly with the municipal offices.",
+        "approval": "Construction Inspections & Certificate of Occupancy"
+      }
+    },
+    "S05": {
+      "planning": {
+        "applicability": "not_applicable",
+        "note": "Applies to projects with 2+ units.",
+        "approval": "Municipal Land Development Review"
+      },
+      "building": {
+        "applicability": "conditional",
+        "note": "Local procedures for South Kingstown are not yet verified on this platform — confirm requirements, forms, and fees directly with the municipal offices.",
+        "approval": "Building Permit"
+      },
+      "fire": {
+        "applicability": "not_applicable",
+        "note": "Applies to projects with 3+ units.",
+        "approval": "Fire & Life-Safety Plan Review"
+      },
+      "sewer": {
+        "applicability": "not_applicable",
+        "note": "Applies only if the parcel is served by public sewer; confirm availability with the municipal sewer authority.",
+        "approval": "Sewer Connection / Wastewater Approval"
+      },
+      "septic": {
+        "applicability": "applicable",
+        "note": "Applies only if the project is not served by public sewer.",
+        "approval": "RIDEM OWTS (Septic) Permit"
+      },
+      "water": {
+        "applicability": "not_applicable",
+        "note": "Confirm the water supplier and service availability for the parcel.",
+        "approval": "Water Service Connection Approval"
+      },
+      "stormwater": {
+        "applicability": "conditional",
+        "note": "Required only if construction disturbs one acre or more of land (or is part of a larger common plan). Confirm disturbed area with your engineer and RIDEM.",
+        "approval": "RIPDES Construction Stormwater Permit"
+      },
+      "e911": {
+        "applicability": "not_applicable",
+        "note": "Applies to: new_construction, conversion.",
+        "approval": "Address Assignment (E 9-1-1)"
+      },
+      "inspections": {
+        "applicability": "conditional",
+        "note": "Local procedures for South Kingstown are not yet verified on this platform — confirm requirements, forms, and fees directly with the municipal offices.",
+        "approval": "Construction Inspections & Certificate of Occupancy"
+      }
+    },
+    "S06": {
+      "planning": {
+        "applicability": "conditional",
+        "note": "Local procedures for South Kingstown are not yet verified on this platform — confirm requirements, forms, and fees directly with the municipal offices.",
+        "approval": "Municipal Land Development Review"
+      },
+      "building": {
+        "applicability": "conditional",
+        "note": "Local procedures for South Kingstown are not yet verified on this platform — confirm requirements, forms, and fees directly with the municipal offices.",
+        "approval": "Building Permit"
+      },
+      "fire": {
+        "applicability": "conditional",
+        "note": "Local procedures for South Kingstown are not yet verified on this platform — confirm requirements, forms, and fees directly with the municipal offices. Required for 3+ unit buildings; confirm the reviewing authority (local vs. state fire marshal).",
+        "approval": "Fire & Life-Safety Plan Review"
+      },
+      "sewer": {
+        "applicability": "not_applicable",
+        "note": "Applies only if the parcel is served by public sewer; confirm availability with the municipal sewer authority.",
+        "approval": "Sewer Connection / Wastewater Approval"
+      },
+      "septic": {
+        "applicability": "applicable",
+        "note": "Applies only if the project is not served by public sewer.",
+        "approval": "RIDEM OWTS (Septic) Permit"
+      },
+      "water": {
+        "applicability": "conditional",
+        "note": "Local procedures for South Kingstown are not yet verified on this platform — confirm requirements, forms, and fees directly with the municipal offices. Confirm the water supplier and service availability for the parcel.",
+        "approval": "Water Service Connection Approval"
+      },
+      "stormwater": {
+        "applicability": "conditional",
+        "note": "Required only if construction disturbs one acre or more of land (or is part of a larger common plan). Confirm disturbed area with your engineer and RIDEM.",
+        "approval": "RIPDES Construction Stormwater Permit"
+      },
+      "e911": {
+        "applicability": "applicable",
+        "note": null,
+        "approval": "Address Assignment (E 9-1-1)"
+      },
+      "inspections": {
+        "applicability": "conditional",
+        "note": "Local procedures for South Kingstown are not yet verified on this platform — confirm requirements, forms, and fees directly with the municipal offices.",
+        "approval": "Construction Inspections & Certificate of Occupancy"
+      }
+    },
+    "S07": {
+      "planning": {
+        "applicability": "not_applicable",
+        "note": "Applies to projects with 2+ units.",
+        "approval": "Municipal Land Development Review"
+      },
+      "building": {
+        "applicability": "conditional",
+        "note": "Local procedures for Westerly are not yet verified on this platform — confirm requirements, forms, and fees directly with the municipal offices.",
+        "approval": "Building Permit"
+      },
+      "fire": {
+        "applicability": "not_applicable",
+        "note": "Applies to projects with 3+ units.",
+        "approval": "Fire & Life-Safety Plan Review"
+      },
+      "sewer": {
+        "applicability": "conditional",
+        "note": "Local procedures for Westerly are not yet verified on this platform — confirm requirements, forms, and fees directly with the municipal offices. Applies only if the parcel is served by public sewer; confirm availability with the municipal sewer authority.",
+        "approval": "Sewer Connection / Wastewater Approval"
+      },
+      "septic": {
+        "applicability": "conditional",
+        "note": "Applies only if the project is not served by public sewer.",
+        "approval": "RIDEM OWTS (Septic) Permit"
+      },
+      "water": {
+        "applicability": "conditional",
+        "note": "Local procedures for Westerly are not yet verified on this platform — confirm requirements, forms, and fees directly with the municipal offices. Confirm the water supplier and service availability for the parcel.",
+        "approval": "Water Service Connection Approval"
+      },
+      "stormwater": {
+        "applicability": "conditional",
+        "note": "Required only if construction disturbs one acre or more of land (or is part of a larger common plan). Confirm disturbed area with your engineer and RIDEM.",
+        "approval": "RIPDES Construction Stormwater Permit"
+      },
+      "e911": {
+        "applicability": "not_applicable",
+        "note": "Applies to: new_construction, conversion.",
+        "approval": "Address Assignment (E 9-1-1)"
+      },
+      "inspections": {
+        "applicability": "conditional",
+        "note": "Local procedures for Westerly are not yet verified on this platform — confirm requirements, forms, and fees directly with the municipal offices.",
+        "approval": "Construction Inspections & Certificate of Occupancy"
+      }
+    },
+    "S08": {
+      "planning": {
+        "applicability": "conditional",
+        "note": "Local procedures for Burrillville are not yet verified on this platform — confirm requirements, forms, and fees directly with the municipal offices.",
+        "approval": "Municipal Land Development Review"
+      },
+      "building": {
+        "applicability": "conditional",
+        "note": "Local procedures for Burrillville are not yet verified on this platform — confirm requirements, forms, and fees directly with the municipal offices.",
+        "approval": "Building Permit"
+      },
+      "fire": {
+        "applicability": "conditional",
+        "note": "Local procedures for Burrillville are not yet verified on this platform — confirm requirements, forms, and fees directly with the municipal offices. Required for 3+ unit buildings; confirm the reviewing authority (local vs. state fire marshal).",
+        "approval": "Fire & Life-Safety Plan Review"
+      },
+      "sewer": {
+        "applicability": "not_applicable",
+        "note": "Applies only if the parcel is served by public sewer; confirm availability with the municipal sewer authority.",
+        "approval": "Sewer Connection / Wastewater Approval"
+      },
+      "septic": {
+        "applicability": "applicable",
+        "note": "Applies only if the project is not served by public sewer.",
+        "approval": "RIDEM OWTS (Septic) Permit"
+      },
+      "water": {
+        "applicability": "not_applicable",
+        "note": "Confirm the water supplier and service availability for the parcel.",
+        "approval": "Water Service Connection Approval"
+      },
+      "stormwater": {
+        "applicability": "conditional",
+        "note": "Required only if construction disturbs one acre or more of land (or is part of a larger common plan). Confirm disturbed area with your engineer and RIDEM.",
+        "approval": "RIPDES Construction Stormwater Permit"
+      },
+      "e911": {
+        "applicability": "applicable",
+        "note": null,
+        "approval": "Address Assignment (E 9-1-1)"
+      },
+      "inspections": {
+        "applicability": "conditional",
+        "note": "Local procedures for Burrillville are not yet verified on this platform — confirm requirements, forms, and fees directly with the municipal offices.",
+        "approval": "Construction Inspections & Certificate of Occupancy"
+      }
+    },
+    "S09": {
+      "planning": {
+        "applicability": "conditional",
+        "note": "Local procedures for Pawtucket are not yet verified on this platform — confirm requirements, forms, and fees directly with the municipal offices.",
+        "approval": "Municipal Land Development Review"
+      },
+      "building": {
+        "applicability": "conditional",
+        "note": "Local procedures for Pawtucket are not yet verified on this platform — confirm requirements, forms, and fees directly with the municipal offices.",
+        "approval": "Building Permit"
+      },
+      "fire": {
+        "applicability": "conditional",
+        "note": "Local procedures for Pawtucket are not yet verified on this platform — confirm requirements, forms, and fees directly with the municipal offices. Required for 3+ unit buildings; confirm the reviewing authority (local vs. state fire marshal).",
+        "approval": "Fire & Life-Safety Plan Review"
+      },
+      "sewer": {
+        "applicability": "conditional",
+        "note": "Local procedures for Pawtucket are not yet verified on this platform — confirm requirements, forms, and fees directly with the municipal offices. Applies only if the parcel is served by public sewer; confirm availability with the municipal sewer authority.",
+        "approval": "Sewer Connection / Wastewater Approval"
+      },
+      "septic": {
+        "applicability": "not_applicable",
+        "note": "Applies only if the project is not served by public sewer.",
+        "approval": "RIDEM OWTS (Septic) Permit"
+      },
+      "water": {
+        "applicability": "conditional",
+        "note": "Local procedures for Pawtucket are not yet verified on this platform — confirm requirements, forms, and fees directly with the municipal offices. Confirm the water supplier and service availability for the parcel.",
+        "approval": "Water Service Connection Approval"
+      },
+      "stormwater": {
+        "applicability": "conditional",
+        "note": "Required only if construction disturbs one acre or more of land (or is part of a larger common plan). Confirm disturbed area with your engineer and RIDEM.",
+        "approval": "RIPDES Construction Stormwater Permit"
+      },
+      "e911": {
+        "applicability": "applicable",
+        "note": null,
+        "approval": "Address Assignment (E 9-1-1)"
+      },
+      "inspections": {
+        "applicability": "conditional",
+        "note": "Local procedures for Pawtucket are not yet verified on this platform — confirm requirements, forms, and fees directly with the municipal offices.",
+        "approval": "Construction Inspections & Certificate of Occupancy"
+      }
+    },
+    "S10": {
+      "planning": {
+        "applicability": "conditional",
+        "note": "Local procedures for Newport are not yet verified on this platform — confirm requirements, forms, and fees directly with the municipal offices.",
+        "approval": "Municipal Land Development Review"
+      },
+      "building": {
+        "applicability": "conditional",
+        "note": "Local procedures for Newport are not yet verified on this platform — confirm requirements, forms, and fees directly with the municipal offices.",
+        "approval": "Building Permit"
+      },
+      "fire": {
+        "applicability": "not_applicable",
+        "note": "Applies to projects with 3+ units.",
+        "approval": "Fire & Life-Safety Plan Review"
+      },
+      "sewer": {
+        "applicability": "conditional",
+        "note": "Local procedures for Newport are not yet verified on this platform — confirm requirements, forms, and fees directly with the municipal offices. Applies only if the parcel is served by public sewer; confirm availability with the municipal sewer authority.",
+        "approval": "Sewer Connection / Wastewater Approval"
+      },
+      "septic": {
+        "applicability": "not_applicable",
+        "note": "Applies only if the project is not served by public sewer.",
+        "approval": "RIDEM OWTS (Septic) Permit"
+      },
+      "water": {
+        "applicability": "conditional",
+        "note": "Local procedures for Newport are not yet verified on this platform — confirm requirements, forms, and fees directly with the municipal offices. Confirm the water supplier and service availability for the parcel.",
+        "approval": "Water Service Connection Approval"
+      },
+      "stormwater": {
+        "applicability": "conditional",
+        "note": "Required only if construction disturbs one acre or more of land (or is part of a larger common plan). Confirm disturbed area with your engineer and RIDEM.",
+        "approval": "RIPDES Construction Stormwater Permit"
+      },
+      "e911": {
+        "applicability": "applicable",
+        "note": null,
+        "approval": "Address Assignment (E 9-1-1)"
+      },
+      "inspections": {
+        "applicability": "conditional",
+        "note": "Local procedures for Newport are not yet verified on this platform — confirm requirements, forms, and fees directly with the municipal offices.",
+        "approval": "Construction Inspections & Certificate of Occupancy"
+      }
+    },
+    "S11": {
+      "planning": {
+        "applicability": "conditional",
+        "note": "Local procedures for Coventry are not yet verified on this platform — confirm requirements, forms, and fees directly with the municipal offices.",
+        "approval": "Municipal Land Development Review"
+      },
+      "building": {
+        "applicability": "conditional",
+        "note": "Local procedures for Coventry are not yet verified on this platform — confirm requirements, forms, and fees directly with the municipal offices.",
+        "approval": "Building Permit"
+      },
+      "fire": {
+        "applicability": "conditional",
+        "note": "Local procedures for Coventry are not yet verified on this platform — confirm requirements, forms, and fees directly with the municipal offices. Required for 3+ unit buildings; confirm the reviewing authority (local vs. state fire marshal).",
+        "approval": "Fire & Life-Safety Plan Review"
+      },
+      "sewer": {
+        "applicability": "conditional",
+        "note": "Local procedures for Coventry are not yet verified on this platform — confirm requirements, forms, and fees directly with the municipal offices. Applies only if the parcel is served by public sewer; confirm availability with the municipal sewer authority.",
+        "approval": "Sewer Connection / Wastewater Approval"
+      },
+      "septic": {
+        "applicability": "conditional",
+        "note": "Applies only if the project is not served by public sewer.",
+        "approval": "RIDEM OWTS (Septic) Permit"
+      },
+      "water": {
+        "applicability": "conditional",
+        "note": "Local procedures for Coventry are not yet verified on this platform — confirm requirements, forms, and fees directly with the municipal offices. Confirm the water supplier and service availability for the parcel.",
+        "approval": "Water Service Connection Approval"
+      },
+      "stormwater": {
+        "applicability": "conditional",
+        "note": "Required only if construction disturbs one acre or more of land (or is part of a larger common plan). Confirm disturbed area with your engineer and RIDEM.",
+        "approval": "RIPDES Construction Stormwater Permit"
+      },
+      "e911": {
+        "applicability": "applicable",
+        "note": null,
+        "approval": "Address Assignment (E 9-1-1)"
+      },
+      "inspections": {
+        "applicability": "conditional",
+        "note": "Local procedures for Coventry are not yet verified on this platform — confirm requirements, forms, and fees directly with the municipal offices.",
+        "approval": "Construction Inspections & Certificate of Occupancy"
+      }
+    },
+    "S12": {
+      "planning": {
+        "applicability": "conditional",
+        "note": "Local procedures for Middletown are not yet verified on this platform — confirm requirements, forms, and fees directly with the municipal offices.",
+        "approval": "Municipal Land Development Review"
+      },
+      "building": {
+        "applicability": "conditional",
+        "note": "Local procedures for Middletown are not yet verified on this platform — confirm requirements, forms, and fees directly with the municipal offices.",
+        "approval": "Building Permit"
+      },
+      "fire": {
+        "applicability": "conditional",
+        "note": "Local procedures for Middletown are not yet verified on this platform — confirm requirements, forms, and fees directly with the municipal offices. Required for 3+ unit buildings; confirm the reviewing authority (local vs. state fire marshal).",
+        "approval": "Fire & Life-Safety Plan Review"
+      },
+      "sewer": {
+        "applicability": "conditional",
+        "note": "Local procedures for Middletown are not yet verified on this platform — confirm requirements, forms, and fees directly with the municipal offices. Applies only if the parcel is served by public sewer; confirm availability with the municipal sewer authority.",
+        "approval": "Sewer Connection / Wastewater Approval"
+      },
+      "septic": {
+        "applicability": "not_applicable",
+        "note": "Applies only if the project is not served by public sewer.",
+        "approval": "RIDEM OWTS (Septic) Permit"
+      },
+      "water": {
+        "applicability": "conditional",
+        "note": "Local procedures for Middletown are not yet verified on this platform — confirm requirements, forms, and fees directly with the municipal offices. Confirm the water supplier and service availability for the parcel.",
+        "approval": "Water Service Connection Approval"
+      },
+      "stormwater": {
+        "applicability": "conditional",
+        "note": "Required only if construction disturbs one acre or more of land (or is part of a larger common plan). Confirm disturbed area with your engineer and RIDEM.",
+        "approval": "RIPDES Construction Stormwater Permit"
+      },
+      "e911": {
+        "applicability": "applicable",
+        "note": null,
+        "approval": "Address Assignment (E 9-1-1)"
+      },
+      "inspections": {
+        "applicability": "conditional",
+        "note": "Local procedures for Middletown are not yet verified on this platform — confirm requirements, forms, and fees directly with the municipal offices.",
+        "approval": "Construction Inspections & Certificate of Occupancy"
+      }
+    }
+  }
+}

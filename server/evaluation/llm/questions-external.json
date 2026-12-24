@@ -1,0 +1,846 @@
+{
+  "description": "External question set for RQ2. Questions were taken from official Rhode Island state and municipal FAQ pages (collected 19 December 2026), not written by the authors. Inclusion: questions about building, zoning, land development, septic or sewer, affordable housing or ADUs that an applicant or property owner could ask. Excluded: questions about court enforcement, board procedure (ethics filings, roll calls, liability), business relocation and records requests. 'municipality' is the town whose FAQ the question came from (null for statewide sources); the evaluation scopes retrieval to it. 'wording' marks the few questions whose exact wording the collection tool could not return and that were recorded in paraphrase. No answers or relevance labels are given: correctness is judged by independent raters (see LABELLING-GUIDE.md).",
+  "collected": "2026-12-19",
+  "questions": [
+    {
+      "id": "X001",
+      "question": "What setbacks should be used for an ADU?",
+      "municipality": null,
+      "source_org": "RI Division of Statewide Planning (2025 local officials training FAQ)",
+      "source_url": "https://planning.ri.gov/sites/g/files/xkgbur826/files/2025-12/2025%20RILOT%20Training%20Frequently%20Asked%20Questions%20%28FAQ%29.pdf",
+      "wording": "verbatim"
+    },
+    {
+      "id": "X002",
+      "question": "How to enforce ADUs are not used for short-term rentals or posted on any hosting platforms?",
+      "municipality": null,
+      "source_org": "RI Division of Statewide Planning (2025 local officials training FAQ)",
+      "source_url": "https://planning.ri.gov/sites/g/files/xkgbur826/files/2025-12/2025%20RILOT%20Training%20Frequently%20Asked%20Questions%20%28FAQ%29.pdf",
+      "wording": "verbatim"
+    },
+    {
+      "id": "X003",
+      "question": "Can ADUs count as affordable units?",
+      "municipality": null,
+      "source_org": "RI Division of Statewide Planning (2025 local officials training FAQ)",
+      "source_url": "https://planning.ri.gov/sites/g/files/xkgbur826/files/2025-12/2025%20RILOT%20Training%20Frequently%20Asked%20Questions%20%28FAQ%29.pdf",
+      "wording": "verbatim"
+    },
+    {
+      "id": "X004",
+      "question": "What happens if an owner-occupied ADU is sold and becomes non-owner occupied?",
+      "municipality": null,
+      "source_org": "RI Division of Statewide Planning (2025 local officials training FAQ)",
+      "source_url": "https://planning.ri.gov/sites/g/files/xkgbur826/files/2025-12/2025%20RILOT%20Training%20Frequently%20Asked%20Questions%20%28FAQ%29.pdf",
+      "wording": "verbatim"
+    },
+    {
+      "id": "X005",
+      "question": "Can a municipality disqualify an application when a private septic system in a critical area is the waste system?",
+      "municipality": null,
+      "source_org": "RI Division of Statewide Planning (2025 local officials training FAQ)",
+      "source_url": "https://planning.ri.gov/sites/g/files/xkgbur826/files/2025-12/2025%20RILOT%20Training%20Frequently%20Asked%20Questions%20%28FAQ%29.pdf",
+      "wording": "paraphrased_by_retrieval_tool"
+    },
+    {
+      "id": "X006",
+      "question": "Unrelated Persons - how to determine & prove unrelated?",
+      "municipality": null,
+      "source_org": "RI Division of Statewide Planning (2025 local officials training FAQ)",
+      "source_url": "https://planning.ri.gov/sites/g/files/xkgbur826/files/2025-12/2025%20RILOT%20Training%20Frequently%20Asked%20Questions%20%28FAQ%29.pdf",
+      "wording": "verbatim"
+    },
+    {
+      "id": "X007",
+      "question": "Setbacks for Nonconforming Lots- which do we use?",
+      "municipality": null,
+      "source_org": "RI Division of Statewide Planning (2025 local officials training FAQ)",
+      "source_url": "https://planning.ri.gov/sites/g/files/xkgbur826/files/2025-12/2025%20RILOT%20Training%20Frequently%20Asked%20Questions%20%28FAQ%29.pdf",
+      "wording": "verbatim"
+    },
+    {
+      "id": "X008",
+      "question": "How to calculate FAR with basement Units?",
+      "municipality": null,
+      "source_org": "RI Division of Statewide Planning (2025 local officials training FAQ)",
+      "source_url": "https://planning.ri.gov/sites/g/files/xkgbur826/files/2025-12/2025%20RILOT%20Training%20Frequently%20Asked%20Questions%20%28FAQ%29.pdf",
+      "wording": "verbatim"
+    },
+    {
+      "id": "X009",
+      "question": "Zoning decisions must be rendered in 15 days — is that State Law?",
+      "municipality": null,
+      "source_org": "RI Division of Statewide Planning (2025 local officials training FAQ)",
+      "source_url": "https://planning.ri.gov/sites/g/files/xkgbur826/files/2025-12/2025%20RILOT%20Training%20Frequently%20Asked%20Questions%20%28FAQ%29.pdf",
+      "wording": "verbatim"
+    },
+    {
+      "id": "X010",
+      "question": "Is there still Master Plan requirement as part of the Major Land Development/Subdivision Process?",
+      "municipality": null,
+      "source_org": "RI Division of Statewide Planning (2025 local officials training FAQ)",
+      "source_url": "https://planning.ri.gov/sites/g/files/xkgbur826/files/2025-12/2025%20RILOT%20Training%20Frequently%20Asked%20Questions%20%28FAQ%29.pdf",
+      "wording": "verbatim"
+    },
+    {
+      "id": "X011",
+      "question": "Do boards/commissions have the authority to make decisions on the completeness of an application?",
+      "municipality": null,
+      "source_org": "RI Division of Statewide Planning (2025 local officials training FAQ)",
+      "source_url": "https://planning.ri.gov/sites/g/files/xkgbur826/files/2025-12/2025%20RILOT%20Training%20Frequently%20Asked%20Questions%20%28FAQ%29.pdf",
+      "wording": "verbatim"
+    },
+    {
+      "id": "X012",
+      "question": "Mobile Homes / affordability – is this for rented or owner occupied mobile homes?",
+      "municipality": null,
+      "source_org": "RI Division of Statewide Planning (2025 local officials training FAQ)",
+      "source_url": "https://planning.ri.gov/sites/g/files/xkgbur826/files/2025-12/2025%20RILOT%20Training%20Frequently%20Asked%20Questions%20%28FAQ%29.pdf",
+      "wording": "verbatim"
+    },
+    {
+      "id": "X013",
+      "question": "What is the procedure for including Section 8 housing within municipal affordable housing counts?",
+      "municipality": null,
+      "source_org": "RI Division of Statewide Planning (2025 local officials training FAQ)",
+      "source_url": "https://planning.ri.gov/sites/g/files/xkgbur826/files/2025-12/2025%20RILOT%20Training%20Frequently%20Asked%20Questions%20%28FAQ%29.pdf",
+      "wording": "verbatim"
+    },
+    {
+      "id": "X014",
+      "question": "Can boards/commissions vote to reject but not deny applications?",
+      "municipality": null,
+      "source_org": "RI Division of Statewide Planning (2025 local officials training FAQ)",
+      "source_url": "https://planning.ri.gov/sites/g/files/xkgbur826/files/2025-12/2025%20RILOT%20Training%20Frequently%20Asked%20Questions%20%28FAQ%29.pdf",
+      "wording": "verbatim"
+    },
+    {
+      "id": "X015",
+      "question": "How to petition the Zoning Board of Review?",
+      "municipality": "Providence",
+      "source_org": "City of Providence, Department of Inspection and Standards",
+      "source_url": "https://providenceri.gov/inspection/building-board-review",
+      "wording": "verbatim"
+    },
+    {
+      "id": "X016",
+      "question": "What documentation is needed at a preliminary review?",
+      "municipality": "Providence",
+      "source_org": "City of Providence, Department of Inspection and Standards",
+      "source_url": "https://providenceri.gov/inspection/building-board-review",
+      "wording": "verbatim"
+    },
+    {
+      "id": "X017",
+      "question": "After the preliminary review and the application is accepted, how long is the wait to appear before the Board?",
+      "municipality": "Providence",
+      "source_org": "City of Providence, Department of Inspection and Standards",
+      "source_url": "https://providenceri.gov/inspection/building-board-review",
+      "wording": "verbatim"
+    },
+    {
+      "id": "X018",
+      "question": "What should be expected at the hearing?",
+      "municipality": "Providence",
+      "source_org": "City of Providence, Department of Inspection and Standards",
+      "source_url": "https://providenceri.gov/inspection/building-board-review",
+      "wording": "verbatim"
+    },
+    {
+      "id": "X019",
+      "question": "Does the variance expire?",
+      "municipality": "Providence",
+      "source_org": "City of Providence, Department of Inspection and Standards",
+      "source_url": "https://providenceri.gov/inspection/building-board-review",
+      "wording": "verbatim"
+    },
+    {
+      "id": "X020",
+      "question": "Is there any recourse if my application is denied?",
+      "municipality": "Providence",
+      "source_org": "City of Providence, Department of Inspection and Standards",
+      "source_url": "https://providenceri.gov/inspection/building-board-review",
+      "wording": "verbatim"
+    },
+    {
+      "id": "X021",
+      "question": "How to petition the Building Board of Review?",
+      "municipality": "Providence",
+      "source_org": "City of Providence, Department of Inspection and Standards",
+      "source_url": "https://providenceri.gov/inspection/building-board-review",
+      "wording": "verbatim"
+    },
+    {
+      "id": "X022",
+      "question": "When is a permit required?",
+      "municipality": "Providence",
+      "source_org": "City of Providence, Department of Inspection and Standards",
+      "source_url": "https://providenceri.gov/inspection/building-board-review",
+      "wording": "verbatim"
+    },
+    {
+      "id": "X023",
+      "question": "What inspections are required?",
+      "municipality": "Providence",
+      "source_org": "City of Providence, Department of Inspection and Standards",
+      "source_url": "https://providenceri.gov/inspection/building-board-review",
+      "wording": "verbatim"
+    },
+    {
+      "id": "X024",
+      "question": "How much will the permit cost?",
+      "municipality": "Providence",
+      "source_org": "City of Providence, Department of Inspection and Standards",
+      "source_url": "https://providenceri.gov/inspection/building-board-review",
+      "wording": "verbatim"
+    },
+    {
+      "id": "X025",
+      "question": "When is a Certificate of Occupancy (CO) required?",
+      "municipality": "Providence",
+      "source_org": "City of Providence, Department of Inspection and Standards",
+      "source_url": "https://providenceri.gov/inspection/building-board-review",
+      "wording": "verbatim"
+    },
+    {
+      "id": "X026",
+      "question": "How long does it take to issue a permit?",
+      "municipality": "Providence",
+      "source_org": "City of Providence, Department of Inspection and Standards",
+      "source_url": "https://providenceri.gov/inspection/building-board-review",
+      "wording": "verbatim"
+    },
+    {
+      "id": "X027",
+      "question": "Where are plans submitted for a permit and/or plan review?",
+      "municipality": "Providence",
+      "source_org": "City of Providence, Department of Inspection and Standards",
+      "source_url": "https://providenceri.gov/inspection/building-board-review",
+      "wording": "verbatim"
+    },
+    {
+      "id": "X028",
+      "question": "Who can take out a permit and who can do the work?",
+      "municipality": "Providence",
+      "source_org": "City of Providence, Department of Inspection and Standards",
+      "source_url": "https://providenceri.gov/inspection/building-board-review",
+      "wording": "verbatim"
+    },
+    {
+      "id": "X029",
+      "question": "Are any other approvals or permits required other than the Mechanical Permit?",
+      "municipality": "Providence",
+      "source_org": "City of Providence, Department of Inspection and Standards",
+      "source_url": "https://providenceri.gov/inspection/building-board-review",
+      "wording": "verbatim"
+    },
+    {
+      "id": "X030",
+      "question": "What is the correct code governing electrical work?",
+      "municipality": "Providence",
+      "source_org": "City of Providence, Department of Inspection and Standards",
+      "source_url": "https://providenceri.gov/inspection/building-board-review",
+      "wording": "verbatim"
+    },
+    {
+      "id": "X031",
+      "question": "How long does DEM take to approve a septic system plan?",
+      "municipality": null,
+      "source_org": "RI Department of Environmental Management, OWTS program",
+      "source_url": "https://dem.ri.gov/septic",
+      "wording": "paraphrased_by_retrieval_tool"
+    },
+    {
+      "id": "X032",
+      "question": "What do I need to do if I want to add a bedroom to my home?",
+      "municipality": null,
+      "source_org": "RI Department of Environmental Management, OWTS program",
+      "source_url": "https://dem.ri.gov/septic",
+      "wording": "paraphrased_by_retrieval_tool"
+    },
+    {
+      "id": "X033",
+      "question": "How much does a typical septic system cost?",
+      "municipality": null,
+      "source_org": "RI Department of Environmental Management, OWTS program",
+      "source_url": "https://dem.ri.gov/septic",
+      "wording": "paraphrased_by_retrieval_tool"
+    },
+    {
+      "id": "X034",
+      "question": "Is financial assistance available if I need to replace my septic system?",
+      "municipality": null,
+      "source_org": "RI Department of Environmental Management, OWTS program",
+      "source_url": "https://dem.ri.gov/septic",
+      "wording": "paraphrased_by_retrieval_tool"
+    },
+    {
+      "id": "X035",
+      "question": "How do I know what type of septic system my lot requires?",
+      "municipality": null,
+      "source_org": "RI Department of Environmental Management, OWTS program",
+      "source_url": "https://dem.ri.gov/septic",
+      "wording": "paraphrased_by_retrieval_tool"
+    },
+    {
+      "id": "X036",
+      "question": "What is the DEM setback from a septic system?",
+      "municipality": null,
+      "source_org": "RI Department of Environmental Management, OWTS program",
+      "source_url": "https://dem.ri.gov/septic",
+      "wording": "paraphrased_by_retrieval_tool"
+    },
+    {
+      "id": "X037",
+      "question": "Who should I contact about sewer availability or connecting to the local sewer?",
+      "municipality": null,
+      "source_org": "RI Department of Environmental Management, OWTS program",
+      "source_url": "https://dem.ri.gov/septic",
+      "wording": "paraphrased_by_retrieval_tool"
+    },
+    {
+      "id": "X038",
+      "question": "How much does it cost to tie into a sewer system?",
+      "municipality": null,
+      "source_org": "RI Department of Environmental Management, OWTS program",
+      "source_url": "https://dem.ri.gov/septic",
+      "wording": "paraphrased_by_retrieval_tool"
+    },
+    {
+      "id": "X039",
+      "question": "What can I do if my property has no permits at all and I need to sell or locate the septic tank or leachfield?",
+      "municipality": null,
+      "source_org": "RI Department of Environmental Management, OWTS program",
+      "source_url": "https://dem.ri.gov/septic",
+      "wording": "paraphrased_by_retrieval_tool"
+    },
+    {
+      "id": "X040",
+      "question": "How can I get a copy of the septic records for my property?",
+      "municipality": null,
+      "source_org": "RI Department of Environmental Management, OWTS program",
+      "source_url": "https://dem.ri.gov/septic",
+      "wording": "paraphrased_by_retrieval_tool"
+    },
+    {
+      "id": "X041",
+      "question": "How do I know if my septic system is failing, and what do I do if it has failed?",
+      "municipality": null,
+      "source_org": "RI Department of Environmental Management, OWTS program",
+      "source_url": "https://dem.ri.gov/septic",
+      "wording": "paraphrased_by_retrieval_tool"
+    },
+    {
+      "id": "X042",
+      "question": "Do all cesspools in Rhode Island need to be replaced?",
+      "municipality": null,
+      "source_org": "RI Department of Environmental Management, OWTS program",
+      "source_url": "https://dem.ri.gov/septic",
+      "wording": "paraphrased_by_retrieval_tool"
+    },
+    {
+      "id": "X043",
+      "question": "If I want to sell my house, do I have to replace my cesspool?",
+      "municipality": null,
+      "source_org": "RI Department of Environmental Management, OWTS program",
+      "source_url": "https://dem.ri.gov/septic",
+      "wording": "paraphrased_by_retrieval_tool"
+    },
+    {
+      "id": "X044",
+      "question": "If my neighborhood is planned to be sewered, do I need to replace my cesspool?",
+      "municipality": null,
+      "source_org": "RI Department of Environmental Management, OWTS program",
+      "source_url": "https://dem.ri.gov/septic",
+      "wording": "paraphrased_by_retrieval_tool"
+    },
+    {
+      "id": "X045",
+      "question": "When is a building permit required in Portsmouth?",
+      "municipality": "Portsmouth",
+      "source_org": "Town of Portsmouth, Building Inspection",
+      "source_url": "https://www.portsmouthri.gov/m/faq?cat=22",
+      "wording": "verbatim"
+    },
+    {
+      "id": "X046",
+      "question": "How do I get a building permit for my construction project?",
+      "municipality": "Portsmouth",
+      "source_org": "Town of Portsmouth, Building Inspection",
+      "source_url": "https://www.portsmouthri.gov/m/faq?cat=22",
+      "wording": "verbatim"
+    },
+    {
+      "id": "X047",
+      "question": "Can a homeowner do work on their own house?",
+      "municipality": "Portsmouth",
+      "source_org": "Town of Portsmouth, Building Inspection",
+      "source_url": "https://www.portsmouthri.gov/m/faq?cat=22",
+      "wording": "verbatim"
+    },
+    {
+      "id": "X048",
+      "question": "Do contractors need to be licensed?",
+      "municipality": "Portsmouth",
+      "source_org": "Town of Portsmouth, Building Inspection",
+      "source_url": "https://www.portsmouthri.gov/m/faq?cat=22",
+      "wording": "verbatim"
+    },
+    {
+      "id": "X049",
+      "question": "What building permit fees are required?",
+      "municipality": "Portsmouth",
+      "source_org": "Town of Portsmouth, Building Inspection",
+      "source_url": "https://www.portsmouthri.gov/m/faq?cat=22",
+      "wording": "verbatim"
+    },
+    {
+      "id": "X050",
+      "question": "Are there any additional fees for new construction?",
+      "municipality": "Portsmouth",
+      "source_org": "Town of Portsmouth, Building Inspection",
+      "source_url": "https://www.portsmouthri.gov/m/faq?cat=22",
+      "wording": "verbatim"
+    },
+    {
+      "id": "X051",
+      "question": "Swimming pools - what do I need to do?",
+      "municipality": "Portsmouth",
+      "source_org": "Town of Portsmouth, Building Inspection",
+      "source_url": "https://www.portsmouthri.gov/m/faq?cat=22",
+      "wording": "verbatim"
+    },
+    {
+      "id": "X052",
+      "question": "What is the Planning Board and when does it meet?",
+      "municipality": "Smithfield",
+      "source_org": "Town of Smithfield, Planning",
+      "source_url": "https://www.smithfieldri.gov/departments/planning-economic-development/frequently-asked-questions",
+      "wording": "verbatim"
+    },
+    {
+      "id": "X053",
+      "question": "Do I need a pre-application meeting?",
+      "municipality": "Smithfield",
+      "source_org": "Town of Smithfield, Planning",
+      "source_url": "https://www.smithfieldri.gov/departments/planning-economic-development/frequently-asked-questions",
+      "wording": "verbatim"
+    },
+    {
+      "id": "X054",
+      "question": "How can I participate or comment on an application?",
+      "municipality": "Smithfield",
+      "source_org": "Town of Smithfield, Planning",
+      "source_url": "https://www.smithfieldri.gov/departments/planning-economic-development/frequently-asked-questions",
+      "wording": "verbatim"
+    },
+    {
+      "id": "X055",
+      "question": "How do I know my zoning and what I can build?",
+      "municipality": "Smithfield",
+      "source_org": "Town of Smithfield, Planning",
+      "source_url": "https://www.smithfieldri.gov/departments/planning-economic-development/frequently-asked-questions",
+      "wording": "verbatim"
+    },
+    {
+      "id": "X056",
+      "question": "How long does review take?",
+      "municipality": "Smithfield",
+      "source_org": "Town of Smithfield, Planning",
+      "source_url": "https://www.smithfieldri.gov/departments/planning-economic-development/frequently-asked-questions",
+      "wording": "verbatim"
+    },
+    {
+      "id": "X057",
+      "question": "What are the stages of review for a project?",
+      "municipality": "Smithfield",
+      "source_org": "Town of Smithfield, Planning",
+      "source_url": "https://www.smithfieldri.gov/departments/planning-economic-development/frequently-asked-questions",
+      "wording": "verbatim"
+    },
+    {
+      "id": "X058",
+      "question": "What does 'by-right,' 'special-use,' and 'variance' mean?",
+      "municipality": "Smithfield",
+      "source_org": "Town of Smithfield, Planning",
+      "source_url": "https://www.smithfieldri.gov/departments/planning-economic-development/frequently-asked-questions",
+      "wording": "verbatim"
+    },
+    {
+      "id": "X059",
+      "question": "What fees apply and when are bonds required?",
+      "municipality": "Smithfield",
+      "source_org": "Town of Smithfield, Planning",
+      "source_url": "https://www.smithfieldri.gov/departments/planning-economic-development/frequently-asked-questions",
+      "wording": "verbatim"
+    },
+    {
+      "id": "X060",
+      "question": "What is a Comprehensive Permit (affordable housing) application?",
+      "municipality": "Smithfield",
+      "source_org": "Town of Smithfield, Planning",
+      "source_url": "https://www.smithfieldri.gov/departments/planning-economic-development/frequently-asked-questions",
+      "wording": "verbatim"
+    },
+    {
+      "id": "X061",
+      "question": "How long will it take for the Building and Zoning Office to issue my permit?",
+      "municipality": "Smithfield",
+      "source_org": "Town of Smithfield, Building and Zoning",
+      "source_url": "https://www.smithfieldri.gov/departments/building-zoning/frequently-asked-questions",
+      "wording": "verbatim"
+    },
+    {
+      "id": "X062",
+      "question": "What inspections are required after my permit is issued?",
+      "municipality": "Smithfield",
+      "source_org": "Town of Smithfield, Building and Zoning",
+      "source_url": "https://www.smithfieldri.gov/departments/building-zoning/frequently-asked-questions",
+      "wording": "verbatim"
+    },
+    {
+      "id": "X063",
+      "question": "Does a Zoning application or appeal have any timelines or deadlines?",
+      "municipality": "Smithfield",
+      "source_org": "Town of Smithfield, Building and Zoning",
+      "source_url": "https://www.smithfieldri.gov/departments/building-zoning/frequently-asked-questions",
+      "wording": "verbatim"
+    },
+    {
+      "id": "X064",
+      "question": "What is a zoning certificate and how can I get one?",
+      "municipality": "Smithfield",
+      "source_org": "Town of Smithfield, Building and Zoning",
+      "source_url": "https://www.smithfieldri.gov/departments/building-zoning/frequently-asked-questions",
+      "wording": "verbatim"
+    },
+    {
+      "id": "X065",
+      "question": "What is a comprehensive permit application?",
+      "municipality": "Barrington",
+      "source_org": "Town of Barrington, Planning Board",
+      "source_url": "https://www.barrington.ri.gov/DocumentCenter/View/2634/Comprehensive-Permit-Applications---FAQ",
+      "wording": "verbatim"
+    },
+    {
+      "id": "X066",
+      "question": "What is low- or moderate-income [LMI] housing?",
+      "municipality": "Barrington",
+      "source_org": "Town of Barrington, Planning Board",
+      "source_url": "https://www.barrington.ri.gov/DocumentCenter/View/2634/Comprehensive-Permit-Applications---FAQ",
+      "wording": "verbatim"
+    },
+    {
+      "id": "X067",
+      "question": "What Town officials or boards make decisions with respect to comprehensive permit applications?",
+      "municipality": "Barrington",
+      "source_org": "Town of Barrington, Planning Board",
+      "source_url": "https://www.barrington.ri.gov/DocumentCenter/View/2634/Comprehensive-Permit-Applications---FAQ",
+      "wording": "verbatim"
+    },
+    {
+      "id": "X068",
+      "question": "What is the procedure for comprehensive permit applications?",
+      "municipality": "Barrington",
+      "source_org": "Town of Barrington, Planning Board",
+      "source_url": "https://www.barrington.ri.gov/DocumentCenter/View/2634/Comprehensive-Permit-Applications---FAQ",
+      "wording": "verbatim"
+    },
+    {
+      "id": "X069",
+      "question": "What are the required findings for comprehensive permit applications?",
+      "municipality": "Barrington",
+      "source_org": "Town of Barrington, Planning Board",
+      "source_url": "https://www.barrington.ri.gov/DocumentCenter/View/2634/Comprehensive-Permit-Applications---FAQ",
+      "wording": "verbatim"
+    },
+    {
+      "id": "X070",
+      "question": "Is a comprehensive permit application required to comply with the Zoning Ordinance?",
+      "municipality": "Barrington",
+      "source_org": "Town of Barrington, Planning Board",
+      "source_url": "https://www.barrington.ri.gov/DocumentCenter/View/2634/Comprehensive-Permit-Applications---FAQ",
+      "wording": "verbatim"
+    },
+    {
+      "id": "X071",
+      "question": "What is the permitted density for a comprehensive permit application?",
+      "municipality": "Barrington",
+      "source_org": "Town of Barrington, Planning Board",
+      "source_url": "https://www.barrington.ri.gov/DocumentCenter/View/2634/Comprehensive-Permit-Applications---FAQ",
+      "wording": "verbatim"
+    },
+    {
+      "id": "X072",
+      "question": "What happens if the Planning Board decision is appealed?",
+      "municipality": "Barrington",
+      "source_org": "Town of Barrington, Planning Board",
+      "source_url": "https://www.barrington.ri.gov/DocumentCenter/View/2634/Comprehensive-Permit-Applications---FAQ",
+      "wording": "verbatim"
+    },
+    {
+      "id": "X073",
+      "question": "When do I need a permit?",
+      "municipality": "Barrington",
+      "source_org": "Town of Barrington, Building and Zoning",
+      "source_url": "https://barrington.ri.gov/m/faq?cat=17",
+      "wording": "verbatim"
+    },
+    {
+      "id": "X074",
+      "question": "How do I find out what zoning district a property is in?",
+      "municipality": "Barrington",
+      "source_org": "Town of Barrington, Building and Zoning",
+      "source_url": "https://barrington.ri.gov/m/faq?cat=17",
+      "wording": "verbatim"
+    },
+    {
+      "id": "X075",
+      "question": "Who can pull a permit?",
+      "municipality": "Barrington",
+      "source_org": "Town of Barrington, Building and Zoning",
+      "source_url": "https://barrington.ri.gov/m/faq?cat=17",
+      "wording": "verbatim"
+    },
+    {
+      "id": "X076",
+      "question": "How do I know if my property is in a flood zone?",
+      "municipality": "Barrington",
+      "source_org": "Town of Barrington, Building and Zoning",
+      "source_url": "https://barrington.ri.gov/m/faq?cat=17",
+      "wording": "verbatim"
+    },
+    {
+      "id": "X077",
+      "question": "What are ADUs?",
+      "municipality": null,
+      "source_org": "RIHousing",
+      "source_url": "https://www.rihousing.com/adu",
+      "wording": "verbatim"
+    },
+    {
+      "id": "X078",
+      "question": "What type of ADU can I build with the FHA 203(k) loan?",
+      "municipality": null,
+      "source_org": "RIHousing",
+      "source_url": "https://www.rihousing.com/adu",
+      "wording": "verbatim"
+    },
+    {
+      "id": "X079",
+      "question": "Do I need a permit?",
+      "municipality": "North Kingstown",
+      "source_org": "Town of North Kingstown, Code Enforcement",
+      "source_url": "https://northkingstownri.gov/m/faq?cat=18",
+      "wording": "paraphrased_by_retrieval_tool"
+    },
+    {
+      "id": "X080",
+      "question": "What code does North Kingstown follow?",
+      "municipality": "North Kingstown",
+      "source_org": "Town of North Kingstown, Code Enforcement",
+      "source_url": "https://northkingstownri.gov/m/faq?cat=18",
+      "wording": "paraphrased_by_retrieval_tool"
+    },
+    {
+      "id": "X081",
+      "question": "How do I apply for a permit?",
+      "municipality": "North Kingstown",
+      "source_org": "Town of North Kingstown, Code Enforcement",
+      "source_url": "https://northkingstownri.gov/m/faq?cat=18",
+      "wording": "paraphrased_by_retrieval_tool"
+    },
+    {
+      "id": "X082",
+      "question": "What are the requirements for a change of use?",
+      "municipality": "North Kingstown",
+      "source_org": "Town of North Kingstown, Code Enforcement",
+      "source_url": "https://northkingstownri.gov/m/faq?cat=18",
+      "wording": "paraphrased_by_retrieval_tool"
+    },
+    {
+      "id": "X083",
+      "question": "What is the permit review process?",
+      "municipality": "North Kingstown",
+      "source_org": "Town of North Kingstown, Code Enforcement",
+      "source_url": "https://northkingstownri.gov/m/faq?cat=18",
+      "wording": "paraphrased_by_retrieval_tool"
+    },
+    {
+      "id": "X084",
+      "question": "How long does it take to get a permit?",
+      "municipality": "North Kingstown",
+      "source_org": "Town of North Kingstown, Code Enforcement",
+      "source_url": "https://northkingstownri.gov/m/faq?cat=18",
+      "wording": "paraphrased_by_retrieval_tool"
+    },
+    {
+      "id": "X085",
+      "question": "What is the cost of a permit?",
+      "municipality": "North Kingstown",
+      "source_org": "Town of North Kingstown, Code Enforcement",
+      "source_url": "https://northkingstownri.gov/m/faq?cat=18",
+      "wording": "paraphrased_by_retrieval_tool"
+    },
+    {
+      "id": "X086",
+      "question": "Where can I find information about permitted uses, zoning, setbacks, etc.?",
+      "municipality": "North Kingstown",
+      "source_org": "Town of North Kingstown, Code Enforcement",
+      "source_url": "https://northkingstownri.gov/m/faq?cat=18",
+      "wording": "paraphrased_by_retrieval_tool"
+    },
+    {
+      "id": "X087",
+      "question": "Where can I find information about my septic system?",
+      "municipality": "North Kingstown",
+      "source_org": "Town of North Kingstown, Code Enforcement",
+      "source_url": "https://northkingstownri.gov/m/faq?cat=18",
+      "wording": "paraphrased_by_retrieval_tool"
+    },
+    {
+      "id": "X088",
+      "question": "What do I do if I cannot comply with building code requirements?",
+      "municipality": "North Kingstown",
+      "source_org": "Town of North Kingstown, Code Enforcement",
+      "source_url": "https://northkingstownri.gov/m/faq?cat=18",
+      "wording": "paraphrased_by_retrieval_tool"
+    },
+    {
+      "id": "X089",
+      "question": "How do I determine my lot setbacks and coverage.",
+      "municipality": "South Kingstown",
+      "source_org": "Town of South Kingstown, Building and Zoning",
+      "source_url": "https://www.southkingstownri.gov/Faq.aspx?TID=57",
+      "wording": "verbatim"
+    },
+    {
+      "id": "X090",
+      "question": "Am I in a Flood Zone ?",
+      "municipality": "South Kingstown",
+      "source_org": "Town of South Kingstown, Building and Zoning",
+      "source_url": "https://www.southkingstownri.gov/Faq.aspx?TID=57",
+      "wording": "verbatim"
+    },
+    {
+      "id": "X091",
+      "question": "I want to build or repair a dock?",
+      "municipality": "South Kingstown",
+      "source_org": "Town of South Kingstown, Building and Zoning",
+      "source_url": "https://www.southkingstownri.gov/Faq.aspx?TID=57",
+      "wording": "verbatim"
+    },
+    {
+      "id": "X092",
+      "question": "I want to finish my basement do I need a permit?",
+      "municipality": "South Kingstown",
+      "source_org": "Town of South Kingstown, Building and Zoning",
+      "source_url": "https://www.southkingstownri.gov/Faq.aspx?TID=57",
+      "wording": "verbatim"
+    },
+    {
+      "id": "X093",
+      "question": "I want to build an addition or a dormer do I need a permit?",
+      "municipality": "South Kingstown",
+      "source_org": "Town of South Kingstown, Building and Zoning",
+      "source_url": "https://www.southkingstownri.gov/Faq.aspx?TID=57",
+      "wording": "verbatim"
+    },
+    {
+      "id": "X094",
+      "question": "Do I need to be a registered or licensed contractor to do work on my own dwelling?",
+      "municipality": "South Kingstown",
+      "source_org": "Town of South Kingstown, Building and Zoning",
+      "source_url": "https://www.southkingstownri.gov/Faq.aspx?TID=57",
+      "wording": "verbatim"
+    },
+    {
+      "id": "X095",
+      "question": "How do I apply for Zoning Relief or a Special Use Permit",
+      "municipality": "South Kingstown",
+      "source_org": "Town of South Kingstown, Building and Zoning",
+      "source_url": "https://www.southkingstownri.gov/Faq.aspx?TID=57",
+      "wording": "verbatim"
+    },
+    {
+      "id": "X096",
+      "question": "Does the variance or special use permit expire?",
+      "municipality": "South Kingstown",
+      "source_org": "Town of South Kingstown, Building and Zoning",
+      "source_url": "https://www.southkingstownri.gov/Faq.aspx?TID=57",
+      "wording": "verbatim"
+    },
+    {
+      "id": "X097",
+      "question": "Where can I get information regarding the zoning of a particular parcel of land?",
+      "municipality": "Narragansett",
+      "source_org": "Town of Narragansett, Community Development",
+      "source_url": "https://www.narragansettri.gov/m/faq?cat=20",
+      "wording": "verbatim"
+    },
+    {
+      "id": "X098",
+      "question": "How long does it take to get through the Site Review process?",
+      "municipality": "Narragansett",
+      "source_org": "Town of Narragansett, Community Development",
+      "source_url": "https://www.narragansettri.gov/m/faq?cat=20",
+      "wording": "verbatim"
+    },
+    {
+      "id": "X099",
+      "question": "What is a letter of certification?",
+      "municipality": "Narragansett",
+      "source_org": "Town of Narragansett, Community Development",
+      "source_url": "https://www.narragansettri.gov/m/faq?cat=20",
+      "wording": "verbatim"
+    },
+    {
+      "id": "X100",
+      "question": "Can someone represent me at the Planning Board and or Zoning Board meetings?",
+      "municipality": "Narragansett",
+      "source_org": "Town of Narragansett, Community Development",
+      "source_url": "https://www.narragansettri.gov/m/faq?cat=20",
+      "wording": "verbatim"
+    },
+    {
+      "id": "X101",
+      "question": "Do I have to compose a letter explaining my proposal to my abutting neighbors?",
+      "municipality": "Narragansett",
+      "source_org": "Town of Narragansett, Community Development",
+      "source_url": "https://www.narragansettri.gov/m/faq?cat=20",
+      "wording": "verbatim"
+    },
+    {
+      "id": "X102",
+      "question": "At what point do I notify my abutters?",
+      "municipality": "Narragansett",
+      "source_org": "Town of Narragansett, Community Development",
+      "source_url": "https://www.narragansettri.gov/m/faq?cat=20",
+      "wording": "verbatim"
+    },
+    {
+      "id": "X103",
+      "question": "Is my vacant lot 'buildable'?",
+      "municipality": "Narragansett",
+      "source_org": "Town of Narragansett, Community Development",
+      "source_url": "https://www.narragansettri.gov/m/faq?cat=20",
+      "wording": "verbatim"
+    },
+    {
+      "id": "X104",
+      "question": "I am installing solar to my property, do I need a permit?",
+      "municipality": "Westerly",
+      "source_org": "Town of Westerly, Building and Zoning",
+      "source_url": "https://www.westerlyri.gov/FAQ.aspx?QID=182",
+      "wording": "verbatim"
+    },
+    {
+      "id": "X105",
+      "question": "I want to install a home generator, do I need a permit?",
+      "municipality": "Westerly",
+      "source_org": "Town of Westerly, Building and Zoning",
+      "source_url": "https://www.westerlyri.gov/FAQ.aspx?QID=182",
+      "wording": "verbatim"
+    }
+  ]
+}

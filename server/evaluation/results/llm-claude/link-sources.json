@@ -1,0 +1,465 @@
+{
+  "generated_at": "2026-12-24T14:29:38.359Z",
+  "link_check_run_at": "2026-12-24T14:29:36.828Z",
+  "model": "claude-sonnet-5-5",
+  "definitions": {
+    "broken": "404 or 410, or the host name does not exist or refuses connections (from link-check.json)",
+    "wrong_page": "loaded, but a numbered page (/<number>/<name>) redirected to an unrelated page (see the heuristic in the script header)",
+    "bad": "broken or wrong_page",
+    "kb": "the URL is held in the knowledge base (an official source or an agency website)"
+  },
+  "knowledge_base_sources": [
+    {
+      "id": 1,
+      "title": "Cumberland Land Development & Subdivision Review Regulations / Development Review",
+      "url": "https://www.cumberlandri.org/180/Planning-Community-Development",
+      "checked": true,
+      "verdict": "redirected_to_an_unrelated_page",
+      "status": 200,
+      "final_url": "https://www.cumberlandri.gov/DocumentCenter/View/176/Town-Directory-PDF",
+      "error": null
+    },
+    {
+      "id": 2,
+      "title": "RIGL Title 45, Chapter 45-23 — Land Development and Subdivision Review Enabling Act",
+      "url": "http://webserver.rilegislature.gov/Statutes/TITLE45/45-23/INDEX.htm",
+      "checked": true,
+      "verdict": "ok",
+      "status": 200,
+      "final_url": "https://webserver.rilegislature.gov/Statutes/TITLE45/45-23/INDEX.htm",
+      "error": null
+    },
+    {
+      "id": 3,
+      "title": "Cumberland Building Permit Applications",
+      "url": "https://www.cumberlandri.org/168/Building-Zoning",
+      "checked": true,
+      "verdict": "redirected_to_an_unrelated_page",
+      "status": 200,
+      "final_url": "https://www.cumberlandri.gov/168/Historic-District-Commission",
+      "error": null
+    },
+    {
+      "id": 4,
+      "title": "Rhode Island Fire Safety Code — Plan Review",
+      "url": "https://firemarshal.ri.gov",
+      "checked": true,
+      "verdict": "broken",
+      "status": null,
+      "final_url": null,
+      "error": "TypeError fetch failed ENOTFOUND getaddrinfo ENOTFOUND firemarshal.ri.gov"
+    },
+    {
+      "id": 5,
+      "title": "Cumberland Sewer Connection / Sewer Use",
+      "url": "https://www.cumberlandri.org/205/Public-Works",
+      "checked": true,
+      "verdict": "redirected_to_an_unrelated_page",
+      "status": 200,
+      "final_url": "https://www.cumberlandri.gov/205/Citizen-Complaint",
+      "error": null
+    },
+    {
+      "id": 6,
+      "title": "Cumberland Water Service — New Connections",
+      "url": "https://www.cumberlandri.org/221/Water-Department",
+      "checked": true,
+      "verdict": "redirected_to_an_unrelated_page",
+      "status": 200,
+      "final_url": "https://www.cumberlandri.gov/DocumentCenter/View/361/Public-Safety-PDF",
+      "error": null
+    },
+    {
+      "id": 7,
+      "title": "RIDEM Onsite Wastewater Treatment Systems (OWTS) Program",
+      "url": "https://dem.ri.gov/environmental-protection-bureau/water-resources/permitting/onsite-wastewater-treatment",
+      "checked": true,
+      "verdict": "broken",
+      "status": 404,
+      "final_url": "https://dem.ri.gov/environmental-protection-bureau/water-resources/permitting/onsite-wastewater-treatment",
+      "error": null
+    },
+    {
+      "id": 8,
+      "title": "RIDEM Stormwater Permitting (RIPDES Construction General Permit)",
+      "url": "https://dem.ri.gov/environmental-protection-bureau/water-resources/permitting/stormwater",
+      "checked": true,
+      "verdict": "broken",
+      "status": 404,
+      "final_url": "https://dem.ri.gov/environmental-protection-bureau/water-resources/permitting/stormwater",
+      "error": null
+    },
+    {
+      "id": 9,
+      "title": "Rhode Island State Building Code (SBC-1)",
+      "url": "https://sbcc.ri.gov",
+      "checked": true,
+      "verdict": "broken",
+      "status": null,
+      "final_url": null,
+      "error": "TypeError fetch failed ENOTFOUND getaddrinfo ENOTFOUND sbcc.ri.gov"
+    },
+    {
+      "id": 10,
+      "title": "Address Assignment for New Units",
+      "url": "https://www.ri911.ri.gov",
+      "checked": true,
+      "verdict": "ok",
+      "status": 200,
+      "final_url": "https://ri911.ri.gov/",
+      "error": null
+    },
+    {
+      "id": 11,
+      "title": "Rhode Island Zoning Atlas",
+      "url": "https://experience.arcgis.com/experience/e9b8450970b643ee9dd71188ce59e766/",
+      "checked": true,
+      "verdict": "ok",
+      "status": 200,
+      "final_url": "https://experience.arcgis.com/experience/e9b8450970b643ee9dd71188ce59e766/",
+      "error": null
+    },
+    {
+      "id": 12,
+      "title": "RI Land Use Reforms 2022–2026 (Technical Paper 173)",
+      "url": "https://planning.ri.gov/planning-areas/land-use",
+      "checked": true,
+      "verdict": "ok",
+      "status": 200,
+      "final_url": "https://planning.ri.gov/planning-areas/land-use",
+      "error": null
+    },
+    {
+      "id": 13,
+      "title": "RIHousing Developer Funding Programs",
+      "url": "https://www.rihousing.com/developers/",
+      "checked": true,
+      "verdict": "ok",
+      "status": 200,
+      "final_url": "https://www.rihousing.com/partners/builders-developers/developers-handbook/",
+      "error": null
+    }
+  ],
+  "knowledge_base_agency_websites": [
+    {
+      "agency": "Town of Cumberland",
+      "url": "https://www.cumberlandri.org/180/Planning-Community-Development",
+      "checked": true,
+      "verdict": "redirected_to_an_unrelated_page",
+      "status": 200,
+      "final_url": "https://www.cumberlandri.gov/DocumentCenter/View/176/Town-Directory-PDF",
+      "error": null
+    },
+    {
+      "agency": "Town of Cumberland",
+      "url": "https://www.cumberlandri.org/168/Building-Zoning",
+      "checked": true,
+      "verdict": "redirected_to_an_unrelated_page",
+      "status": 200,
+      "final_url": "https://www.cumberlandri.gov/168/Historic-District-Commission",
+      "error": null
+    },
+    {
+      "agency": "Cumberland Fire District",
+      "url": "https://www.cumberlandfire.org",
+      "checked": false,
+      "note": "not linked in any answer, so not checked"
+    },
+    {
+      "agency": "Town of Cumberland",
+      "url": "https://www.cumberlandri.org/205/Public-Works",
+      "checked": true,
+      "verdict": "redirected_to_an_unrelated_page",
+      "status": 200,
+      "final_url": "https://www.cumberlandri.gov/205/Citizen-Complaint",
+      "error": null
+    },
+    {
+      "agency": "Cumberland Water Department",
+      "url": "https://www.cumberlandri.org/221/Water-Department",
+      "checked": true,
+      "verdict": "redirected_to_an_unrelated_page",
+      "status": 200,
+      "final_url": "https://www.cumberlandri.gov/DocumentCenter/View/361/Public-Safety-PDF",
+      "error": null
+    },
+    {
+      "agency": "RI Department of Environmental Management (RIDEM)",
+      "url": "https://dem.ri.gov",
+      "checked": false,
+      "note": "not linked in any answer, so not checked"
+    },
+    {
+      "agency": "RI State Building Code Commission",
+      "url": "https://sbcc.ri.gov",
+      "checked": true,
+      "verdict": "broken",
+      "status": null,
+      "final_url": null,
+      "error": "TypeError fetch failed ENOTFOUND getaddrinfo ENOTFOUND sbcc.ri.gov"
+    },
+    {
+      "agency": "RI State Fire Marshal",
+      "url": "https://firemarshal.ri.gov",
+      "checked": true,
+      "verdict": "broken",
+      "status": null,
+      "final_url": null,
+      "error": "TypeError fetch failed ENOTFOUND getaddrinfo ENOTFOUND firemarshal.ri.gov"
+    },
+    {
+      "agency": "RI E 9-1-1 / Local Addressing Authority",
+      "url": "https://www.ri911.ri.gov",
+      "checked": true,
+      "verdict": "ok",
+      "status": 200,
+      "final_url": "https://ri911.ri.gov/",
+      "error": null
+    },
+    {
+      "agency": "Rhode Island General Assembly",
+      "url": "http://webserver.rilegislature.gov",
+      "checked": false,
+      "note": "not linked in any answer, so not checked"
+    },
+    {
+      "agency": "RI Division of Statewide Planning",
+      "url": "https://planning.ri.gov",
+      "checked": false,
+      "note": "not linked in any answer, so not checked"
+    },
+    {
+      "agency": "RIHousing",
+      "url": "https://www.rihousing.com/developers/",
+      "checked": true,
+      "verdict": "ok",
+      "status": 200,
+      "final_url": "https://www.rihousing.com/partners/builders-developers/developers-handbook/",
+      "error": null
+    }
+  ],
+  "per_arm": {
+    "model_only": {
+      "broken_kb": {
+        "k": 0,
+        "n": 315,
+        "rate": 0,
+        "ci95": [
+          0,
+          0.012
+        ]
+      },
+      "broken_other": {
+        "k": 0,
+        "n": 315,
+        "rate": 0,
+        "ci95": [
+          0,
+          0.012
+        ]
+      },
+      "wrong_page": {
+        "k": 0,
+        "n": 315,
+        "rate": 0,
+        "ci95": [
+          0,
+          0.012
+        ]
+      },
+      "bad_kb": {
+        "k": 0,
+        "n": 315,
+        "rate": 0,
+        "ci95": [
+          0,
+          0.012
+        ]
+      },
+      "bad_other": {
+        "k": 0,
+        "n": 315,
+        "rate": 0,
+        "ci95": [
+          0,
+          0.012
+        ]
+      },
+      "bad_any": {
+        "k": 0,
+        "n": 315,
+        "rate": 0,
+        "ci95": [
+          0,
+          0.012
+        ]
+      }
+    },
+    "rag": {
+      "broken_kb": {
+        "k": 244,
+        "n": 315,
+        "rate": 0.775,
+        "ci95": [
+          0.725,
+          0.817
+        ]
+      },
+      "broken_other": {
+        "k": 0,
+        "n": 315,
+        "rate": 0,
+        "ci95": [
+          0,
+          0.012
+        ]
+      },
+      "wrong_page": {
+        "k": 35,
+        "n": 315,
+        "rate": 0.111,
+        "ci95": [
+          0.081,
+          0.151
+        ]
+      },
+      "bad_kb": {
+        "k": 257,
+        "n": 315,
+        "rate": 0.816,
+        "ci95": [
+          0.769,
+          0.855
+        ]
+      },
+      "bad_other": {
+        "k": 1,
+        "n": 315,
+        "rate": 0.003,
+        "ci95": [
+          0.001,
+          0.018
+        ]
+      },
+      "bad_any": {
+        "k": 258,
+        "n": 315,
+        "rate": 0.819,
+        "ci95": [
+          0.773,
+          0.858
+        ]
+      }
+    },
+    "full": {
+      "broken_kb": {
+        "k": 198,
+        "n": 315,
+        "rate": 0.629,
+        "ci95": [
+          0.574,
+          0.68
+        ]
+      },
+      "broken_other": {
+        "k": 0,
+        "n": 315,
+        "rate": 0,
+        "ci95": [
+          0,
+          0.012
+        ]
+      },
+      "wrong_page": {
+        "k": 38,
+        "n": 315,
+        "rate": 0.121,
+        "ci95": [
+          0.089,
+          0.161
+        ]
+      },
+      "bad_kb": {
+        "k": 218,
+        "n": 315,
+        "rate": 0.692,
+        "ci95": [
+          0.639,
+          0.74
+        ]
+      },
+      "bad_other": {
+        "k": 0,
+        "n": 315,
+        "rate": 0,
+        "ci95": [
+          0,
+          0.012
+        ]
+      },
+      "bad_any": {
+        "k": 218,
+        "n": 315,
+        "rate": 0.692,
+        "ci95": [
+          0.639,
+          0.74
+        ]
+      }
+    }
+  },
+  "paired_run1": {
+    "bad_other:rag_vs_model_only": {
+      "b": 1,
+      "c": 0,
+      "p_exact_mcnemar": 1
+    },
+    "bad_other:full_vs_model_only": {
+      "b": 0,
+      "c": 0,
+      "p_exact_mcnemar": 1
+    },
+    "bad_other:full_vs_rag": {
+      "b": 0,
+      "c": 1,
+      "p_exact_mcnemar": 1
+    },
+    "bad_any:rag_vs_model_only": {
+      "b": 87,
+      "c": 0,
+      "p_exact_mcnemar": 0
+    },
+    "bad_any:full_vs_model_only": {
+      "b": 71,
+      "c": 0,
+      "p_exact_mcnemar": 0
+    },
+    "bad_any:full_vs_rag": {
+      "b": 2,
+      "c": 18,
+      "p_exact_mcnemar": 0.0004
+    }
+  },
+  "redirected_to_an_unrelated_page": [
+    {
+      "url": "https://www.cumberlandri.org/168/Building-Zoning",
+      "final_url": "https://www.cumberlandri.gov/168/Historic-District-Commission"
+    },
+    {
+      "url": "https://www.cumberlandri.org/168/Planning-Community-Development",
+      "final_url": "https://www.cumberlandri.gov/168/Historic-District-Commission"
+    },
+    {
+      "url": "https://www.cumberlandri.org/180/Planning-Community-Development",
+      "final_url": "https://www.cumberlandri.gov/DocumentCenter/View/176/Town-Directory-PDF"
+    },
+    {
+      "url": "https://www.cumberlandri.org/205/Public-Works",
+      "final_url": "https://www.cumberlandri.gov/205/Citizen-Complaint"
+    },
+    {
+      "url": "https://www.cumberlandri.org/221/Water-Department",
+      "final_url": "https://www.cumberlandri.gov/DocumentCenter/View/361/Public-Safety-PDF"
+    }
+  ]
+}

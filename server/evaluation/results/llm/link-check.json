@@ -1,0 +1,3530 @@
+{
+  "checked_at": "2026-12-23T21:01:26.783Z",
+  "model": "gpt-4.1",
+  "timeout_ms": 15000,
+  "note": "broken = 404/410 or host unreachable; unknown (blocked, server error, other) is not counted as broken. Rates over all runs; paired tests on run 1.",
+  "distinct_links": {
+    "total": 491,
+    "ok": 210,
+    "broken": 244,
+    "unknown": 37
+  },
+  "per_arm": {
+    "model_only": {
+      "answers": 315,
+      "answers_with_a_link": 167,
+      "answers_with_a_broken_link": {
+        "k": 85,
+        "n": 315,
+        "rate": 0.27,
+        "ci95": [
+          0.224,
+          0.321
+        ]
+      },
+      "answers_whose_links_all_work": 62,
+      "distinct_links": {
+        "total": 202,
+        "ok": 77,
+        "broken": 105,
+        "unknown": 20
+      }
+    },
+    "rag": {
+      "answers": 315,
+      "answers_with_a_link": 306,
+      "answers_with_a_broken_link": {
+        "k": 171,
+        "n": 315,
+        "rate": 0.543,
+        "ci95": [
+          0.488,
+          0.597
+        ]
+      },
+      "answers_whose_links_all_work": 130,
+      "distinct_links": {
+        "total": 156,
+        "ok": 86,
+        "broken": 61,
+        "unknown": 9
+      }
+    },
+    "full": {
+      "answers": 315,
+      "answers_with_a_link": 309,
+      "answers_with_a_broken_link": {
+        "k": 170,
+        "n": 315,
+        "rate": 0.54,
+        "ci95": [
+          0.484,
+          0.594
+        ]
+      },
+      "answers_whose_links_all_work": 131,
+      "distinct_links": {
+        "total": 206,
+        "ok": 99,
+        "broken": 94,
+        "unknown": 13
+      }
+    }
+  },
+  "paired_run1": {
+    "rag_vs_model_only": {
+      "b": 38,
+      "c": 6,
+      "p_exact_mcnemar": 0
+    },
+    "full_vs_model_only": {
+      "b": 36,
+      "c": 4,
+      "p_exact_mcnemar": 0
+    },
+    "full_vs_rag": {
+      "b": 11,
+      "c": 11,
+      "p_exact_mcnemar": 1
+    }
+  },
+  "links": [
+    {
+      "url": "http://dem.ri.gov/septic",
+      "verdict": "ok",
+      "status": 200,
+      "final_url": "https://dem.ri.gov/environmental-protection-bureau/water-resources/permitting/septic-onsite-wastewater-treatment-owts",
+      "error": null
+    },
+    {
+      "url": "http://webserver.rilegislature.gov/Statutes/TITLE45/45-23/45-23-62.HTM",
+      "verdict": "ok",
+      "status": 200,
+      "final_url": "https://webserver.rilegislature.gov/Statutes/TITLE45/45-23/45-23-62.HTM",
+      "error": null
+    },
+    {
+      "url": "http://webserver.rilegislature.gov/Statutes/TITLE45/45-23/INDEX.htm",
+      "verdict": "ok",
+      "status": 200,
+      "final_url": "https://webserver.rilegislature.gov/Statutes/TITLE45/45-23/INDEX.htm",
+      "error": null
+    },
+    {
+      "url": "http://webserver.rilegislature.gov/Statutes/TITLE45/45-24/",
+      "verdict": "ok",
+      "status": 200,
+      "final_url": "https://webserver.rilegislature.gov/Statutes/TITLE45/45-24/",
+      "error": null
+    },
+    {
+      "url": "http://webserver.rilegislature.gov/Statutes/TITLE45/45-24/45-24-41.HTM",
+      "verdict": "ok",
+      "status": 200,
+      "final_url": "https://webserver.rilegislature.gov/Statutes/TITLE45/45-24/45-24-41.HTM",
+      "error": null
+    },
+    {
+      "url": "http://webserver.rilegislature.gov/Statutes/TITLE45/45-24/45-24-42.HTM",
+      "verdict": "ok",
+      "status": 200,
+      "final_url": "https://webserver.rilegislature.gov/Statutes/TITLE45/45-24/45-24-42.HTM",
+      "error": null
+    },
+    {
+      "url": "http://webserver.rilegislature.gov/Statutes/TITLE45/45-24/45-24-54.HTM",
+      "verdict": "ok",
+      "status": 200,
+      "final_url": "https://webserver.rilegislature.gov/Statutes/TITLE45/45-24/45-24-54.HTM",
+      "error": null
+    },
+    {
+      "url": "http://webserver.rilegislature.gov/Statutes/TITLE45/45-24/45-24-74.HTM",
+      "verdict": "ok",
+      "status": 200,
+      "final_url": "https://webserver.rilegislature.gov/Statutes/TITLE45/45-24/45-24-74.HTM",
+      "error": null
+    },
+    {
+      "url": "http://webserver.rilegislature.gov/Statutes/TITLE45/45-24/54.HTM",
+      "verdict": "broken",
+      "status": 404,
+      "final_url": "https://webserver.rilegislature.gov/Statutes/TITLE45/45-24/54.HTM",
+      "error": null
+    },
+    {
+      "url": "http://webserver.rilegislature.gov/Statutes/TITLE45/45-24/INDEX.htm",
+      "verdict": "ok",
+      "status": 200,
+      "final_url": "https://webserver.rilegislature.gov/Statutes/TITLE45/45-24/INDEX.htm",
+      "error": null
+    },
+    {
+      "url": "http://webserver.rilin.state.ri.us/Statutes/TITLE45/45-53/45-53-3.HTM",
+      "verdict": "ok",
+      "status": 200,
+      "final_url": "https://webserver.rilegislature.gov/Statutes/",
+      "error": null
+    },
+    {
+      "url": "http://www.barrington.ri.gov/167/Planning",
+      "verdict": "ok",
+      "status": 200,
+      "final_url": "https://www.barrington.ri.gov/167/Town-Manager",
+      "error": null
+    },
+    {
+      "url": "http://www.crmc.ri.gov/",
+      "verdict": "ok",
+      "status": 200,
+      "final_url": "https://www.crmc.ri.gov/",
+      "error": null
+    },
+    {
+      "url": "http://www.dem.ri.gov",
+      "verdict": "ok",
+      "status": 200,
+      "final_url": "https://dem.ri.gov/",
+      "error": null
+    },
+    {
+      "url": "http://www.dem.ri.gov/programs/benviron/water/",
+      "verdict": "broken",
+      "status": 404,
+      "final_url": "https://dem.ri.gov/programs/benviron/water/",
+      "error": null
+    },
+    {
+      "url": "http://www.dem.ri.gov/programs/water/owts/index.php",
+      "verdict": "ok",
+      "status": 200,
+      "final_url": "https://dem.ri.gov/environmental-protection-bureau/water-resources/permitting/septic-onsite-wastewater-treatment-owts",
+      "error": null
+    },
+    {
+      "url": "http://www.dem.ri.gov/programs/water/owts/privatecertlinks.php",
+      "verdict": "broken",
+      "status": 404,
+      "final_url": "https://dem.ri.gov/programs/water/owts/privatecertlinks.php",
+      "error": null
+    },
+    {
+      "url": "http://www.dem.ri.gov/programs/water/permits/",
+      "verdict": "unknown",
+      "status": 429,
+      "final_url": "https://www.dem.ri.gov/programs/water/permits/",
+      "error": null
+    },
+    {
+      "url": "https://barringtonri.mapgeo.io/",
+      "verdict": "broken",
+      "status": 404,
+      "final_url": "https://barringtonri.mapgeo.io/",
+      "error": null
+    },
+    {
+      "url": "https://clerkshq.com/Content/Barrington-ri/books/code/barrzoning.htm",
+      "verdict": "broken",
+      "status": 404,
+      "final_url": "https://clerkshq.com/Content/Barrington-ri/books/code/barrzoning.htm",
+      "error": null
+    },
+    {
+      "url": "https://codelibrary.amlegal.com/codes/providence/latest/providence_ri/0-0-0-25782",
+      "verdict": "unknown",
+      "status": 403,
+      "final_url": "https://codelibrary.amlegal.com/codes/providence/latest/providence_ri/0-0-0-25782",
+      "error": null
+    },
+    {
+      "url": "https://commerceri.com/financing/community-septic-system-loan-program-csslp/",
+      "verdict": "broken",
+      "status": 404,
+      "final_url": "https://commerceri.com/financing/community-septic-system-loan-program-csslp/",
+      "error": null
+    },
+    {
+      "url": "https://crb.ri.gov",
+      "verdict": "ok",
+      "status": 200,
+      "final_url": "https://crb.ri.gov/",
+      "error": null
+    },
+    {
+      "url": "https://dbr.ri.gov/boards-and-commissions/contractors-registration-and-licensing-board/frequently-asked-questions",
+      "verdict": "broken",
+      "status": 404,
+      "final_url": "https://dbr.ri.gov/boards-and-commissions/contractors-registration-and-licensing-board/frequently-asked-questions",
+      "error": null
+    },
+    {
+      "url": "https://dem.ri.gov/",
+      "verdict": "ok",
+      "status": 200,
+      "final_url": "https://dem.ri.gov/",
+      "error": null
+    },
+    {
+      "url": "https://dem.ri.gov/about-us/contact-us",
+      "verdict": "broken",
+      "status": 404,
+      "final_url": "https://dem.ri.gov/about-us/contact-us",
+      "error": null
+    },
+    {
+      "url": "https://dem.ri.gov/environmental-protection-bureau/water-resources",
+      "verdict": "unknown",
+      "status": 429,
+      "final_url": "https://dem.ri.gov/environmental-protection-bureau/water-resources",
+      "error": null
+    },
+    {
+      "url": "https://dem.ri.gov/environmental-protection-bureau/water-resources/freshwater-wetlands",
+      "verdict": "unknown",
+      "status": 429,
+      "final_url": "https://dem.ri.gov/environmental-protection-bureau/water-resources/freshwater-wetlands",
+      "error": null
+    },
+    {
+      "url": "https://dem.ri.gov/environmental-protection-bureau/water-resources/individual-sewage-disposal-systems",
+      "verdict": "broken",
+      "status": 404,
+      "final_url": "https://dem.ri.gov/environmental-protection-bureau/water-resources/individual-sewage-disposal-systems",
+      "error": null
+    },
+    {
+      "url": "https://dem.ri.gov/environmental-protection-bureau/water-resources/onsite-wastewater-treatment-systems-owts",
+      "verdict": "broken",
+      "status": 404,
+      "final_url": "https://dem.ri.gov/environmental-protection-bureau/water-resources/onsite-wastewater-treatment-systems-owts",
+      "error": null
+    },
+    {
+      "url": "https://dem.ri.gov/environmental-protection-bureau/water-resources/onsite-wastewater-treatment-systems/cesspools-faq",
+      "verdict": "broken",
+      "status": 404,
+      "final_url": "https://dem.ri.gov/environmental-protection-bureau/water-resources/onsite-wastewater-treatment-systems/cesspools-faq",
+      "error": null
+    },
+    {
+      "url": "https://dem.ri.gov/environmental-protection-bureau/water-resources/owts",
+      "verdict": "broken",
+      "status": 404,
+      "final_url": "https://dem.ri.gov/environmental-protection-bureau/water-resources/owts",
+      "error": null
+    },
+    {
+      "url": "https://dem.ri.gov/environmental-protection-bureau/water-resources/owts-individual-septic-systems",
+      "verdict": "broken",
+      "status": 404,
+      "final_url": "https://dem.ri.gov/environmental-protection-bureau/water-resources/owts-individual-septic-systems",
+      "error": null
+    },
+    {
+      "url": "https://dem.ri.gov/environmental-protection-bureau/water-resources/owts-onsite-wastewater-treatment-systems",
+      "verdict": "broken",
+      "status": 404,
+      "final_url": "https://dem.ri.gov/environmental-protection-bureau/water-resources/owts-onsite-wastewater-treatment-systems",
+      "error": null
+    },
+    {
+      "url": "https://dem.ri.gov/environmental-protection-bureau/water-resources/owts-septic-systems",
+      "verdict": "broken",
+      "status": 404,
+      "final_url": "https://dem.ri.gov/environmental-protection-bureau/water-resources/owts-septic-systems",
+      "error": null
+    },
+    {
+      "url": "https://dem.ri.gov/environmental-protection-bureau/water-resources/owts/owts-professional-licensing",
+      "verdict": "broken",
+      "status": 404,
+      "final_url": "https://dem.ri.gov/environmental-protection-bureau/water-resources/owts/owts-professional-licensing",
+      "error": null
+    },
+    {
+      "url": "https://dem.ri.gov/environmental-protection-bureau/water-resources/permitting",
+      "verdict": "ok",
+      "status": 200,
+      "final_url": "https://dem.ri.gov/environmental-protection-bureau/water-resources/permitting",
+      "error": null
+    },
+    {
+      "url": "https://dem.ri.gov/environmental-protection-bureau/water-resources/permitting/onsite-wastewater-treatment",
+      "verdict": "broken",
+      "status": 404,
+      "final_url": "https://dem.ri.gov/environmental-protection-bureau/water-resources/permitting/onsite-wastewater-treatment",
+      "error": null
+    },
+    {
+      "url": "https://dem.ri.gov/environmental-protection-bureau/water-resources/permitting/ripdes",
+      "verdict": "ok",
+      "status": 200,
+      "final_url": "https://dem.ri.gov/environmental-protection-bureau/water-resources/permitting/ripdes",
+      "error": null
+    },
+    {
+      "url": "https://dem.ri.gov/environmental-protection-bureau/water-resources/permitting/ripdes-stormwater-program",
+      "verdict": "broken",
+      "status": 404,
+      "final_url": "https://dem.ri.gov/environmental-protection-bureau/water-resources/permitting/ripdes-stormwater-program",
+      "error": null
+    },
+    {
+      "url": "https://dem.ri.gov/environmental-protection-bureau/water-resources/permitting/stormwater",
+      "verdict": "broken",
+      "status": 404,
+      "final_url": "https://dem.ri.gov/environmental-protection-bureau/water-resources/permitting/stormwater",
+      "error": null
+    },
+    {
+      "url": "https://dem.ri.gov/environmental-protection-bureau/water-resources/ripdes/ripdes-construction-stormwater-general-permitting",
+      "verdict": "broken",
+      "status": 404,
+      "final_url": "https://dem.ri.gov/environmental-protection-bureau/water-resources/ripdes/ripdes-construction-stormwater-general-permitting",
+      "error": null
+    },
+    {
+      "url": "https://dem.ri.gov/environmental-protection-bureau/water-resources/septic-systems-owts",
+      "verdict": "broken",
+      "status": 404,
+      "final_url": "https://dem.ri.gov/environmental-protection-bureau/water-resources/septic-systems-owts",
+      "error": null
+    },
+    {
+      "url": "https://dem.ri.gov/environmental-protection-bureau/water-resources/water-permitting/permits-forms/apply-general-permit",
+      "verdict": "unknown",
+      "status": 429,
+      "final_url": "https://dem.ri.gov/environmental-protection-bureau/water-resources/water-permitting/permits-forms/apply-general-permit",
+      "error": null
+    },
+    {
+      "url": "https://dem.ri.gov/environmental-protection-permitting",
+      "verdict": "broken",
+      "status": 404,
+      "final_url": "https://dem.ri.gov/environmental-protection-permitting",
+      "error": null
+    },
+    {
+      "url": "https://dem.ri.gov/environmental-protection-permitting/onsite-wastewater-treatment-systems",
+      "verdict": "broken",
+      "status": 404,
+      "final_url": "https://dem.ri.gov/environmental-protection-permitting/onsite-wastewater-treatment-systems",
+      "error": null
+    },
+    {
+      "url": "https://dem.ri.gov/environmental-protection/board-health/onsite-wastewater/onsite-wastewater-treatment-systems",
+      "verdict": "broken",
+      "status": 404,
+      "final_url": "https://dem.ri.gov/environmental-protection/board-health/onsite-wastewater/onsite-wastewater-treatment-systems",
+      "error": null
+    },
+    {
+      "url": "https://dem.ri.gov/environmental-protection/groundwater-wetlands/owts-individual-septic-systems-water/cesspools",
+      "verdict": "broken",
+      "status": 404,
+      "final_url": "https://dem.ri.gov/environmental-protection/groundwater-wetlands/owts-individual-septic-systems-water/cesspools",
+      "error": null
+    },
+    {
+      "url": "https://dem.ri.gov/environmental-protection/land-water/onsite-wastewater-treatment-systems",
+      "verdict": "broken",
+      "status": 404,
+      "final_url": "https://dem.ri.gov/environmental-protection/land-water/onsite-wastewater-treatment-systems",
+      "error": null
+    },
+    {
+      "url": "https://dem.ri.gov/environmental-protection/land-water/permits-licenses/onsite-wastewater",
+      "verdict": "broken",
+      "status": 404,
+      "final_url": "https://dem.ri.gov/environmental-protection/land-water/permits-licenses/onsite-wastewater",
+      "error": null
+    },
+    {
+      "url": "https://dem.ri.gov/environmental-protection/landwater/septic-systems",
+      "verdict": "broken",
+      "status": 404,
+      "final_url": "https://dem.ri.gov/environmental-protection/landwater/septic-systems",
+      "error": null
+    },
+    {
+      "url": "https://dem.ri.gov/environmental-protection/permits/permit-search",
+      "verdict": "broken",
+      "status": 404,
+      "final_url": "https://dem.ri.gov/environmental-protection/permits/permit-search",
+      "error": null
+    },
+    {
+      "url": "https://dem.ri.gov/environmental-protection/permitting/business-sectors/onsite-wastewater-treatment-systems/cesspools-phase-out",
+      "verdict": "broken",
+      "status": 404,
+      "final_url": "https://dem.ri.gov/environmental-protection/permitting/business-sectors/onsite-wastewater-treatment-systems/cesspools-phase-out",
+      "error": null
+    },
+    {
+      "url": "https://dem.ri.gov/environmental-protection/permitting/environmental-permitting-resources/permitting-owts",
+      "verdict": "broken",
+      "status": 404,
+      "final_url": "https://dem.ri.gov/environmental-protection/permitting/environmental-permitting-resources/permitting-owts",
+      "error": null
+    },
+    {
+      "url": "https://dem.ri.gov/environmental-protection/permitting/onsite-wastewater-treatment-systems",
+      "verdict": "broken",
+      "status": 404,
+      "final_url": "https://dem.ri.gov/environmental-protection/permitting/onsite-wastewater-treatment-systems",
+      "error": null
+    },
+    {
+      "url": "https://dem.ri.gov/environmental-protection/water-quality/onsite-wastewater-treatment-systems/cesspools",
+      "verdict": "broken",
+      "status": 404,
+      "final_url": "https://dem.ri.gov/environmental-protection/water-quality/onsite-wastewater-treatment-systems/cesspools",
+      "error": null
+    },
+    {
+      "url": "https://dem.ri.gov/environmental-protection/water-resources/individual-sewage-disposal-systems-isds",
+      "verdict": "broken",
+      "status": 404,
+      "final_url": "https://dem.ri.gov/environmental-protection/water-resources/individual-sewage-disposal-systems-isds",
+      "error": null
+    },
+    {
+      "url": "https://dem.ri.gov/environmental-protection/water-resources/onsite-wastewater-treatment-systems",
+      "verdict": "broken",
+      "status": 404,
+      "final_url": "https://dem.ri.gov/environmental-protection/water-resources/onsite-wastewater-treatment-systems",
+      "error": null
+    },
+    {
+      "url": "https://dem.ri.gov/environmental-protection/water-resources/onsite-wastewater-treatment-systems/registrants",
+      "verdict": "broken",
+      "status": 404,
+      "final_url": "https://dem.ri.gov/environmental-protection/water-resources/onsite-wastewater-treatment-systems/registrants",
+      "error": null
+    },
+    {
+      "url": "https://dem.ri.gov/environmental-protection/water/owts-septic-systems",
+      "verdict": "broken",
+      "status": 404,
+      "final_url": "https://dem.ri.gov/environmental-protection/water/owts-septic-systems",
+      "error": null
+    },
+    {
+      "url": "https://dem.ri.gov/environmental-protection/water/owts-septic-systems/licensed-owts-designers-installers",
+      "verdict": "broken",
+      "status": 404,
+      "final_url": "https://dem.ri.gov/environmental-protection/water/owts-septic-systems/licensed-owts-designers-installers",
+      "error": null
+    },
+    {
+      "url": "https://dem.ri.gov/sites/g/files/xkgbur861/files/2022-08/OWTS-Homeowners-Guide.pdf",
+      "verdict": "broken",
+      "status": 404,
+      "final_url": "https://dem.ri.gov/sites/g/files/xkgbur861/files/2022-08/OWTS-Homeowners-Guide.pdf",
+      "error": null
+    },
+    {
+      "url": "https://dem.ri.gov/sites/g/files/xkgbur861/files/programs/bpoladm/library/pdf/faq_45-53.pdf",
+      "verdict": "broken",
+      "status": 404,
+      "final_url": "https://dem.ri.gov/sites/g/files/xkgbur861/files/programs/bpoladm/library/pdf/faq_45-53.pdf",
+      "error": null
+    },
+    {
+      "url": "https://dlt.ri.gov/licensing",
+      "verdict": "broken",
+      "status": 404,
+      "final_url": "https://dlt.ri.gov/licensing",
+      "error": null
+    },
+    {
+      "url": "https://dlt.ri.gov/professional-licensing/boards/electricians/ri-state-electrical-code",
+      "verdict": "broken",
+      "status": 404,
+      "final_url": "https://dlt.ri.gov/professional-licensing/boards/electricians/ri-state-electrical-code",
+      "error": null
+    },
+    {
+      "url": "https://ecode360.com/NO3439",
+      "verdict": "broken",
+      "status": 404,
+      "final_url": "https://ecode360.com/NO3439",
+      "error": null
+    },
+    {
+      "url": "https://experience.arcgis.com/experience/e9b8450970b643ee9dd71188ce59e766/",
+      "verdict": "ok",
+      "status": 200,
+      "final_url": "https://experience.arcgis.com/experience/e9b8450970b643ee9dd71188ce59e766/",
+      "error": null
+    },
+    {
+      "url": "https://firemarshal.ri.gov",
+      "verdict": "broken",
+      "status": null,
+      "final_url": null,
+      "error": "TypeError fetch failed ENOTFOUND getaddrinfo ENOTFOUND firemarshal.ri.gov"
+    },
+    {
+      "url": "https://gis.southkingstownri.com/",
+      "verdict": "unknown",
+      "status": null,
+      "final_url": null,
+      "error": "TypeError fetch failed ECONNRESET read ECONNRESET"
+    },
+    {
+      "url": "https://library.municode.com/ri/narragansett/codes/code_of_ordinances",
+      "verdict": "unknown",
+      "status": 403,
+      "final_url": "https://library.municode.com/ri/narragansett/codes/code_of_ordinances",
+      "error": null
+    },
+    {
+      "url": "https://library.municode.com/ri/providence/codes/code_of_ordinances",
+      "verdict": "unknown",
+      "status": 403,
+      "final_url": "https://library.municode.com/ri/providence/codes/code_of_ordinances",
+      "error": null
+    },
+    {
+      "url": "https://library.municode.com/ri/smithfield/codes/code_of_ordinances",
+      "verdict": "unknown",
+      "status": 403,
+      "final_url": "https://library.municode.com/ri/smithfield/codes/code_of_ordinances",
+      "error": null
+    },
+    {
+      "url": "https://msc.fema.gov/",
+      "verdict": "ok",
+      "status": 200,
+      "final_url": "https://msc.fema.gov/portal/home",
+      "error": null
+    },
+    {
+      "url": "https://msc.fema.gov/portal/home",
+      "verdict": "unknown",
+      "status": null,
+      "final_url": null,
+      "error": "TypeError fetch failed ECONNRESET read ECONNRESET"
+    },
+    {
+      "url": "https://narragansettri.gov/264/Planning-Department",
+      "verdict": "broken",
+      "status": 404,
+      "final_url": "https://narragansettri.gov/264/Planning-Department",
+      "error": null
+    },
+    {
+      "url": "https://narragansettri.mapgeo.io/",
+      "verdict": "ok",
+      "status": 200,
+      "final_url": "https://narragansettri.mapgeo.io/",
+      "error": null
+    },
+    {
+      "url": "https://northkingstown.mapgeo.io/",
+      "verdict": "broken",
+      "status": 404,
+      "final_url": "https://northkingstown.mapgeo.io/",
+      "error": null
+    },
+    {
+      "url": "https://northkingstownri.mapgeo.io/",
+      "verdict": "broken",
+      "status": 404,
+      "final_url": "https://northkingstownri.mapgeo.io/",
+      "error": null
+    },
+    {
+      "url": "https://northkingstownri.viewpointcloud.com/",
+      "verdict": "ok",
+      "status": 200,
+      "final_url": "https://northkingstownri.portal.opengov.com/",
+      "error": null
+    },
+    {
+      "url": "https://ohcd.ri.gov/",
+      "verdict": "ok",
+      "status": 200,
+      "final_url": "https://housing.ri.gov/",
+      "error": null
+    },
+    {
+      "url": "https://ohcd.ri.gov/developers/low-and-moderate-income-housing-act",
+      "verdict": "ok",
+      "status": 200,
+      "final_url": "https://housing.ri.gov/",
+      "error": null
+    },
+    {
+      "url": "https://planning.ri.gov/planning-areas/land-use",
+      "verdict": "ok",
+      "status": 200,
+      "final_url": "https://planning.ri.gov/planning-areas/land-use",
+      "error": null
+    },
+    {
+      "url": "https://portsmouthri.com",
+      "verdict": "ok",
+      "status": 200,
+      "final_url": "https://www.portsmouthri.gov/",
+      "error": null
+    },
+    {
+      "url": "https://portsmouthri.com/148/Building-Official",
+      "verdict": "ok",
+      "status": 200,
+      "final_url": "https://www.portsmouthri.gov/148/Enterprise-Zone",
+      "error": null
+    },
+    {
+      "url": "https://portsmouthri.gov/",
+      "verdict": "ok",
+      "status": 200,
+      "final_url": "https://portsmouthri.gov/",
+      "error": null
+    },
+    {
+      "url": "https://provplan.org/",
+      "verdict": "unknown",
+      "status": 403,
+      "final_url": "https://www.chipbrown.net/",
+      "error": null
+    },
+    {
+      "url": "https://provport.providenceri.gov/citizenaccess/",
+      "verdict": "broken",
+      "status": null,
+      "final_url": null,
+      "error": "TypeError fetch failed ENOTFOUND getaddrinfo ENOTFOUND provport.providenceri.gov"
+    },
+    {
+      "url": "https://provportal.providenceri.gov/",
+      "verdict": "broken",
+      "status": null,
+      "final_url": null,
+      "error": "TypeError fetch failed ENOTFOUND getaddrinfo ENOTFOUND provportal.providenceri.gov"
+    },
+    {
+      "url": "https://provportaldocs.providenceri.gov/",
+      "verdict": "broken",
+      "status": null,
+      "final_url": null,
+      "error": "TypeError fetch failed ENOTFOUND getaddrinfo ENOTFOUND provportaldocs.providenceri.gov"
+    },
+    {
+      "url": "https://provportals.force.com/Permits/s/",
+      "verdict": "broken",
+      "status": null,
+      "final_url": null,
+      "error": "TypeError fetch failed ENOTFOUND getaddrinfo ENOTFOUND provportals.force.com"
+    },
+    {
+      "url": "https://ribcc.ri.gov/",
+      "verdict": "ok",
+      "status": 200,
+      "final_url": "https://ribcc.ri.gov/",
+      "error": null
+    },
+    {
+      "url": "https://ridem.online/septicsearch/",
+      "verdict": "broken",
+      "status": null,
+      "final_url": null,
+      "error": "TypeError fetch failed ENOTFOUND getaddrinfo ENOTFOUND ridem.online"
+    },
+    {
+      "url": "https://rigislive.maps.arcgis.com/",
+      "verdict": "ok",
+      "status": 200,
+      "final_url": "https://rigislive.maps.arcgis.com/home/index.html",
+      "error": null
+    },
+    {
+      "url": "https://rio.wrri.ri.cmu.edu/rowts/",
+      "verdict": "broken",
+      "status": null,
+      "final_url": null,
+      "error": "TypeError fetch failed ENOTFOUND getaddrinfo ENOTFOUND rio.wrri.ri.cmu.edu"
+    },
+    {
+      "url": "https://rules.sos.ri.gov/regulations/part/250-150-10-6",
+      "verdict": "ok",
+      "status": 200,
+      "final_url": "https://rules.sos.ri.gov/regulations/part/250-150-10-6",
+      "error": null
+    },
+    {
+      "url": "https://sbcc.ri.gov",
+      "verdict": "broken",
+      "status": null,
+      "final_url": null,
+      "error": "TypeError fetch failed ENOTFOUND getaddrinfo ENOTFOUND sbcc.ri.gov"
+    },
+    {
+      "url": "https://smithfieldfire.com/",
+      "verdict": "ok",
+      "status": 200,
+      "final_url": "https://www.smithfieldri.gov/departments/fire-department",
+      "error": null
+    },
+    {
+      "url": "https://smithfieldri.com/",
+      "verdict": "ok",
+      "status": 200,
+      "final_url": "https://www.smithfieldri.gov/",
+      "error": null
+    },
+    {
+      "url": "https://smithfieldri.com/building-and-zoning/",
+      "verdict": "unknown",
+      "status": 403,
+      "final_url": "https://www.smithfieldri.gov/building-and-zoning/",
+      "error": null
+    },
+    {
+      "url": "https://smithfieldri.com/building-inspection/",
+      "verdict": "unknown",
+      "status": 403,
+      "final_url": "https://www.smithfieldri.gov/building-inspection/",
+      "error": null
+    },
+    {
+      "url": "https://smithfieldri.com/building-official/",
+      "verdict": "unknown",
+      "status": 403,
+      "final_url": "https://www.smithfieldri.gov/building-official/",
+      "error": null
+    },
+    {
+      "url": "https://smithfieldri.com/building-zoning/",
+      "verdict": "unknown",
+      "status": 403,
+      "final_url": "https://www.smithfieldri.gov/building-zoning/",
+      "error": null
+    },
+    {
+      "url": "https://smithfieldri.com/planning/",
+      "verdict": "ok",
+      "status": 200,
+      "final_url": "https://www.smithfieldri.gov/departments/planning-economic-development",
+      "error": null
+    },
+    {
+      "url": "https://smithfieldri.maps.arcgis.com/",
+      "verdict": "ok",
+      "status": 200,
+      "final_url": "https://smithfieldri.maps.arcgis.com/home/index.html",
+      "error": null
+    },
+    {
+      "url": "https://southkingstown.mapgeo.io/",
+      "verdict": "broken",
+      "status": 404,
+      "final_url": "https://southkingstown.mapgeo.io/",
+      "error": null
+    },
+    {
+      "url": "https://webserver.rilegislature.gov/Statutes/TITLE45/45-24/45-24-54.HTM",
+      "verdict": "ok",
+      "status": 200,
+      "final_url": "https://webserver.rilegislature.gov/Statutes/TITLE45/45-24/45-24-54.HTM",
+      "error": null
+    },
+    {
+      "url": "https://webserver.rilegislature.gov/Statutes/TITLE45/45-53",
+      "verdict": "ok",
+      "status": 200,
+      "final_url": "https://webserver.rilegislature.gov/Statutes/TITLE45/45-53/",
+      "error": null
+    },
+    {
+      "url": "https://webserver.rilegislature.gov/Statutes/TITLE45/45-53/45-53-4.HTM",
+      "verdict": "ok",
+      "status": 200,
+      "final_url": "https://webserver.rilegislature.gov/Statutes/TITLE45/45-53/45-53-4.HTM",
+      "error": null
+    },
+    {
+      "url": "https://webserver.rilegislature.gov/Statutes/TITLE45/45-53/INDEX.HTM",
+      "verdict": "ok",
+      "status": 200,
+      "final_url": "https://webserver.rilegislature.gov/Statutes/TITLE45/45-53/INDEX.HTM",
+      "error": null
+    },
+    {
+      "url": "https://webserver.rilin.state.ri.us/Statutes/TITLE45/45-24/45-24-54.HTM",
+      "verdict": "unknown",
+      "status": null,
+      "final_url": null,
+      "error": "TypeError fetch failed ERR_TLS_CERT_ALTNAME_INVALID Hostname/IP does not match certificate's altnames: Host: webserver.rilin.state.ri.us. is not in the cert's altnames: DNS:*.rilegislature.gov, DNS:ri"
+    },
+    {
+      "url": "https://westerlyri.gov/",
+      "verdict": "ok",
+      "status": 200,
+      "final_url": "https://westerlyri.gov/",
+      "error": null
+    },
+    {
+      "url": "https://westerlyri.gov/133/Building-Officia",
+      "verdict": "broken",
+      "status": 404,
+      "final_url": "https://westerlyri.gov/133/Building-Officia",
+      "error": null
+    },
+    {
+      "url": "https://westerlyri.gov/149/Building",
+      "verdict": "ok",
+      "status": 200,
+      "final_url": "https://westerlyri.gov/149/Departments",
+      "error": null
+    },
+    {
+      "url": "https://westerlyri.gov/157/Building-Zoning",
+      "verdict": "ok",
+      "status": 200,
+      "final_url": "https://westerlyri.gov/157/Engineering",
+      "error": null
+    },
+    {
+      "url": "https://westerlyri.gov/172/Building-Zoning",
+      "verdict": "ok",
+      "status": 200,
+      "final_url": "https://westerlyri.gov/172/Back-Taxes",
+      "error": null
+    },
+    {
+      "url": "https://westerlyri.gov/174/Building-Official",
+      "verdict": "ok",
+      "status": 200,
+      "final_url": "https://westerlyri.gov/174/Unpaid-Motor-Vehicle-Taxes-At-Time-Of-Re",
+      "error": null
+    },
+    {
+      "url": "https://westerlyri.gov/174/Building-Zoning",
+      "verdict": "ok",
+      "status": 200,
+      "final_url": "https://westerlyri.gov/174/Unpaid-Motor-Vehicle-Taxes-At-Time-Of-Re",
+      "error": null
+    },
+    {
+      "url": "https://westerlyri.gov/180/Building-Zoning",
+      "verdict": "ok",
+      "status": 200,
+      "final_url": "https://westerlyri.gov/180/Town-Manager",
+      "error": null
+    },
+    {
+      "url": "https://www.arcgis.com/apps/webappviewer/index.html?id=0112950f9b5547e4a967f74a1e4c6019—provide",
+      "verdict": "ok",
+      "status": 200,
+      "final_url": "https://www.arcgis.com/apps/webappviewer/index.html?id=0112950f9b5547e4a967f74a1e4c6019%E2%80%94provide",
+      "error": null
+    },
+    {
+      "url": "https://www.barrington.ri.gov/",
+      "verdict": "ok",
+      "status": 200,
+      "final_url": "https://www.barrington.ri.gov/",
+      "error": null
+    },
+    {
+      "url": "https://www.barrington.ri.gov/139/Planning-Community-Development",
+      "verdict": "ok",
+      "status": 200,
+      "final_url": "https://www.barrington.ri.gov/RequestTracker.aspx",
+      "error": null
+    },
+    {
+      "url": "https://www.barrington.ri.gov/150/Planning-Resilience",
+      "verdict": "broken",
+      "status": 404,
+      "final_url": "https://www.barrington.ri.gov/150/Planning-Resilience",
+      "error": null
+    },
+    {
+      "url": "https://www.barrington.ri.gov/155/Building-Official",
+      "verdict": "broken",
+      "status": 404,
+      "final_url": "https://www.barrington.ri.gov/155/Building-Official",
+      "error": null
+    },
+    {
+      "url": "https://www.barrington.ri.gov/159/Planning-Economic-Development",
+      "verdict": "ok",
+      "status": 200,
+      "final_url": "https://barringtonlibrary.org/",
+      "error": null
+    },
+    {
+      "url": "https://www.barrington.ri.gov/160/Planning",
+      "verdict": "ok",
+      "status": 200,
+      "final_url": "https://www.barrington.ri.gov/160/Department-of-Public-Works-DPW",
+      "error": null
+    },
+    {
+      "url": "https://www.barrington.ri.gov/163/Planning-Department",
+      "verdict": "ok",
+      "status": 200,
+      "final_url": "https://www.barrington.ri.gov/163/Finance-Department",
+      "error": null
+    },
+    {
+      "url": "https://www.barrington.ri.gov/165/Planning-Department",
+      "verdict": "ok",
+      "status": 200,
+      "final_url": "https://www.barrington.ri.gov/165/Tax-Assessor",
+      "error": null
+    },
+    {
+      "url": "https://www.barrington.ri.gov/167/Building",
+      "verdict": "ok",
+      "status": 200,
+      "final_url": "https://www.barrington.ri.gov/167/Town-Manager",
+      "error": null
+    },
+    {
+      "url": "https://www.barrington.ri.gov/169/Planning",
+      "verdict": "ok",
+      "status": 200,
+      "final_url": "https://www.barrington.ri.gov/169/Assessing-Board-of-Review",
+      "error": null
+    },
+    {
+      "url": "https://www.barrington.ri.gov/169/Planning-Department",
+      "verdict": "ok",
+      "status": 200,
+      "final_url": "https://www.barrington.ri.gov/169/Assessing-Board-of-Review",
+      "error": null
+    },
+    {
+      "url": "https://www.barrington.ri.gov/170/Planning",
+      "verdict": "ok",
+      "status": 200,
+      "final_url": "https://www.barrington.ri.gov/170/Board-of-Canvassers-Elections",
+      "error": null
+    },
+    {
+      "url": "https://www.barrington.ri.gov/174/Planning-and-Resilience",
+      "verdict": "ok",
+      "status": 200,
+      "final_url": "https://www.barrington.ri.gov/174/Conservation-Commission",
+      "error": null
+    },
+    {
+      "url": "https://www.barrington.ri.gov/179/Property-Assessment-Database",
+      "verdict": "ok",
+      "status": 200,
+      "final_url": "https://www.barrington.ri.gov/179/Library-Board-of-Trustees",
+      "error": null
+    },
+    {
+      "url": "https://www.barrington.ri.gov/181/Planning-Economic-Development",
+      "verdict": "ok",
+      "status": 200,
+      "final_url": "https://www.barrington.ri.gov/181/Parks-and-Recreation-Commission",
+      "error": null
+    },
+    {
+      "url": "https://www.barrington.ri.gov/183/Planning-Department",
+      "verdict": "ok",
+      "status": 200,
+      "final_url": "https://www.barrington.ri.gov/183/Resilience-and-Energy-Committee",
+      "error": null
+    },
+    {
+      "url": "https://www.barrington.ri.gov/188/Planning-Department",
+      "verdict": "ok",
+      "status": 200,
+      "final_url": "https://www.barrington.ri.gov/188/Zoning-Board-of-ReviewAppeals",
+      "error": null
+    },
+    {
+      "url": "https://www.barrington.ri.gov/191/Planning",
+      "verdict": "ok",
+      "status": 200,
+      "final_url": "https://www.barrington.ri.gov/191/Opportunities",
+      "error": null
+    },
+    {
+      "url": "https://www.barrington.ri.gov/191/Planning-Economic-Development",
+      "verdict": "ok",
+      "status": 200,
+      "final_url": "https://www.barrington.ri.gov/191/Opportunities",
+      "error": null
+    },
+    {
+      "url": "https://www.barrington.ri.gov/198/Building-Official",
+      "verdict": "broken",
+      "status": 404,
+      "final_url": "https://www.barrington.ri.gov/198/Building-Official",
+      "error": null
+    },
+    {
+      "url": "https://www.barrington.ri.gov/199/Planning-Building",
+      "verdict": "broken",
+      "status": 404,
+      "final_url": "https://www.barrington.ri.gov/199/Planning-Building",
+      "error": null
+    },
+    {
+      "url": "https://www.barrington.ri.gov/206/Planning-Department",
+      "verdict": "ok",
+      "status": 200,
+      "final_url": "https://www.barrington.ri.gov/206/Studies-Management-Plans-Town-Projects",
+      "error": null
+    },
+    {
+      "url": "https://www.barrington.ri.gov/208/Planning-Department",
+      "verdict": "ok",
+      "status": 200,
+      "final_url": "https://www.barrington.ri.gov/208/Resilience",
+      "error": null
+    },
+    {
+      "url": "https://www.barrington.ri.gov/210/Planning-Department",
+      "verdict": "broken",
+      "status": 404,
+      "final_url": "https://www.barrington.ri.gov/210/Planning-Department",
+      "error": null
+    },
+    {
+      "url": "https://www.barrington.ri.gov/220/Planning-Board",
+      "verdict": "broken",
+      "status": 404,
+      "final_url": "https://www.barrington.ri.gov/220/Planning-Board",
+      "error": null
+    },
+    {
+      "url": "https://www.barrington.ri.gov/221/Planning",
+      "verdict": "broken",
+      "status": 404,
+      "final_url": "https://www.barrington.ri.gov/221/Planning",
+      "error": null
+    },
+    {
+      "url": "https://www.barrington.ri.gov/222/Building-Zoning",
+      "verdict": "broken",
+      "status": 404,
+      "final_url": "https://www.barrington.ri.gov/222/Building-Zoning",
+      "error": null
+    },
+    {
+      "url": "https://www.barrington.ri.gov/233/Planning-Department",
+      "verdict": "broken",
+      "status": 404,
+      "final_url": "https://www.barrington.ri.gov/233/Planning-Department",
+      "error": null
+    },
+    {
+      "url": "https://www.barrington.ri.gov/243/Planning-Department",
+      "verdict": "ok",
+      "status": 200,
+      "final_url": "https://www.barrington.ri.gov/Bids.aspx",
+      "error": null
+    },
+    {
+      "url": "https://www.barrington.ri.gov/246/Building-Official",
+      "verdict": "ok",
+      "status": 200,
+      "final_url": "https://www.barrington.ri.gov/246/Additional-Services-and-Resources",
+      "error": null
+    },
+    {
+      "url": "https://www.barrington.ri.gov/246/Planning-Board",
+      "verdict": "ok",
+      "status": 200,
+      "final_url": "https://www.barrington.ri.gov/246/Additional-Services-and-Resources",
+      "error": null
+    },
+    {
+      "url": "https://www.barrington.ri.gov/255/Planning",
+      "verdict": "ok",
+      "status": 200,
+      "final_url": "https://www.barrington.ri.gov/255/Frequently-Asked-Questions",
+      "error": null
+    },
+    {
+      "url": "https://www.barrington.ri.gov/255/Planning-Department",
+      "verdict": "ok",
+      "status": 200,
+      "final_url": "https://www.barrington.ri.gov/255/Frequently-Asked-Questions",
+      "error": null
+    },
+    {
+      "url": "https://www.barrington.ri.gov/262/Planning-Building-Zoning",
+      "verdict": "broken",
+      "status": 404,
+      "final_url": "https://www.barrington.ri.gov/262/Planning-Building-Zoning",
+      "error": null
+    },
+    {
+      "url": "https://www.barrington.ri.gov/286/Planning-Department",
+      "verdict": "broken",
+      "status": 404,
+      "final_url": "https://www.barrington.ri.gov/286/Planning-Department",
+      "error": null
+    },
+    {
+      "url": "https://www.barrington.ri.gov/289/Planning-Board",
+      "verdict": "broken",
+      "status": 404,
+      "final_url": "https://www.barrington.ri.gov/289/Planning-Board",
+      "error": null
+    },
+    {
+      "url": "https://www.barrington.ri.gov/303/Planning-Department",
+      "verdict": "ok",
+      "status": 200,
+      "final_url": "https://www.barrington.ri.gov/303/Organizations",
+      "error": null
+    },
+    {
+      "url": "https://www.barrington.ri.gov/340/Comprehensive-Permits",
+      "verdict": "ok",
+      "status": 200,
+      "final_url": "https://www.barrington.ri.gov/m/directory/department?did=20",
+      "error": null
+    },
+    {
+      "url": "https://www.barrington.ri.gov/departments/building-zoning",
+      "verdict": "broken",
+      "status": 404,
+      "final_url": "https://www.barrington.ri.gov/departments/building-zoning",
+      "error": null
+    },
+    {
+      "url": "https://www.barrington.ri.gov/departments/building.php",
+      "verdict": "broken",
+      "status": 404,
+      "final_url": "https://www.barrington.ri.gov/departments/building.php",
+      "error": null
+    },
+    {
+      "url": "https://www.barrington.ri.gov/departments/planning___zoning_department/zoning_information.php",
+      "verdict": "broken",
+      "status": 404,
+      "final_url": "https://www.barrington.ri.gov/departments/planning___zoning_department/zoning_information.php",
+      "error": null
+    },
+    {
+      "url": "https://www.barrington.ri.gov/departments/planning.php",
+      "verdict": "broken",
+      "status": 404,
+      "final_url": "https://www.barrington.ri.gov/departments/planning.php",
+      "error": null
+    },
+    {
+      "url": "https://www.barrington.ri.gov/departments/planning/",
+      "verdict": "broken",
+      "status": 404,
+      "final_url": "https://www.barrington.ri.gov/departments/planning/",
+      "error": null
+    },
+    {
+      "url": "https://www.barrington.ri.gov/DocumentCenter/View/138/Zoning-Map-PDF",
+      "verdict": "ok",
+      "status": 200,
+      "final_url": "https://www.barrington.ri.gov/DocumentCenter/View/138/Building-Board-of-Review-Request-for-Relief-Application-PDF?bidId=",
+      "error": null
+    },
+    {
+      "url": "https://www.barrington.ri.gov/DocumentCenter/View/2445/Comprehensive-Permit-Application---Fillable-PDF",
+      "verdict": "broken",
+      "status": 404,
+      "final_url": "https://www.barrington.ri.gov/DocumentCenter/View/2445/Comprehensive-Permit-Application---Fillable-PDF",
+      "error": null
+    },
+    {
+      "url": "https://www.barrington.ri.gov/DocumentCenter/View/3278/5-2-Zoning-Ordinance-Updated-December-5-2022",
+      "verdict": "broken",
+      "status": 404,
+      "final_url": "https://www.barrington.ri.gov/DocumentCenter/View/3278/5-2-Zoning-Ordinance-Updated-December-5-2022",
+      "error": null
+    },
+    {
+      "url": "https://www.barrington.ri.gov/planning",
+      "verdict": "broken",
+      "status": 404,
+      "final_url": "https://www.barrington.ri.gov/planning",
+      "error": null
+    },
+    {
+      "url": "https://www.barrington.ri.gov/town-departments/building.php",
+      "verdict": "broken",
+      "status": 404,
+      "final_url": "https://www.barrington.ri.gov/town-departments/building.php",
+      "error": null
+    },
+    {
+      "url": "https://www.crb.ri.gov/",
+      "verdict": "ok",
+      "status": 200,
+      "final_url": "https://crb.ri.gov/",
+      "error": null
+    },
+    {
+      "url": "https://www.crmc.ri.gov",
+      "verdict": "ok",
+      "status": 200,
+      "final_url": "https://www.crmc.ri.gov/",
+      "error": null
+    },
+    {
+      "url": "https://www.crmc.ri.gov/applicationforms.html",
+      "verdict": "broken",
+      "status": 404,
+      "final_url": "https://www.crmc.ri.gov/applicationforms.html",
+      "error": null
+    },
+    {
+      "url": "https://www.crmc.ri.gov/applications.html",
+      "verdict": "broken",
+      "status": 404,
+      "final_url": "https://www.crmc.ri.gov/applications.html",
+      "error": null
+    },
+    {
+      "url": "https://www.crmc.ri.gov/permits.html",
+      "verdict": "broken",
+      "status": 404,
+      "final_url": "https://www.crmc.ri.gov/permits.html",
+      "error": null
+    },
+    {
+      "url": "https://www.cumberlandri.org/",
+      "verdict": "ok",
+      "status": 200,
+      "final_url": "https://www.cumberlandri.gov/",
+      "error": null
+    },
+    {
+      "url": "https://www.cumberlandri.org/168/Building-Zoning",
+      "verdict": "ok",
+      "status": 200,
+      "final_url": "https://www.cumberlandri.gov/168/Historic-District-Commission",
+      "error": null
+    },
+    {
+      "url": "https://www.cumberlandri.org/180/Planning-Community-Development",
+      "verdict": "ok",
+      "status": 200,
+      "final_url": "https://www.cumberlandri.gov/DocumentCenter/View/176/Town-Directory-PDF",
+      "error": null
+    },
+    {
+      "url": "https://www.cumberlandri.org/205/Public-Works",
+      "verdict": "ok",
+      "status": 200,
+      "final_url": "https://www.cumberlandri.gov/205/Citizen-Complaint",
+      "error": null
+    },
+    {
+      "url": "https://www.cumberlandri.org/building-inspector",
+      "verdict": "broken",
+      "status": 404,
+      "final_url": "https://www.cumberlandri.gov/building-inspector",
+      "error": null
+    },
+    {
+      "url": "https://www.cumberlandri.org/buildingdepartment",
+      "verdict": "broken",
+      "status": 404,
+      "final_url": "https://www.cumberlandri.gov/buildingdepartment",
+      "error": null
+    },
+    {
+      "url": "https://www.cumberlandri.org/planning",
+      "verdict": "broken",
+      "status": 404,
+      "final_url": "https://www.cumberlandri.gov/planning",
+      "error": null
+    },
+    {
+      "url": "https://www.cumberlandri.org/planning-board",
+      "verdict": "broken",
+      "status": 404,
+      "final_url": "https://www.cumberlandri.gov/planning-board",
+      "error": null
+    },
+    {
+      "url": "https://www.cumberlandri.org/planning-department",
+      "verdict": "broken",
+      "status": 404,
+      "final_url": "https://www.cumberlandri.gov/planning-department",
+      "error": null
+    },
+    {
+      "url": "https://www.cumberlandri.org/public-works",
+      "verdict": "broken",
+      "status": 404,
+      "final_url": "https://www.cumberlandri.gov/public-works",
+      "error": null
+    },
+    {
+      "url": "https://www.mapgeo.com/barringtonri",
+      "verdict": "unknown",
+      "status": null,
+      "final_url": null,
+      "error": "TypeError fetch failed ERR_SSL_SSLV3_ALERT_HANDSHAKE_FAILURE 0030FD0400700000:error:0A000410:SSL routines:ssl3_read_bytes:sslv3 alert handshake failure:../deps/openssl/openssl/ssl/record/rec_layer_s3."
+    },
+    {
+      "url": "https://www.narrabay.com/about-us/providence-surface-water-district/",
+      "verdict": "broken",
+      "status": 404,
+      "final_url": "https://www.narrabay.com/about-us/providence-surface-water-district/",
+      "error": null
+    },
+    {
+      "url": "https://www.narragansettbaycommission.com/",
+      "verdict": "broken",
+      "status": null,
+      "final_url": null,
+      "error": "TypeError fetch failed ENOTFOUND getaddrinfo ENOTFOUND www.narragansettbaycommission.com"
+    },
+    {
+      "url": "https://www.narragansettri.gov/",
+      "verdict": "ok",
+      "status": 200,
+      "final_url": "https://www.narragansettri.gov/",
+      "error": null
+    },
+    {
+      "url": "https://www.narragansettri.gov/1043/Zoning-Board-of-Review",
+      "verdict": "broken",
+      "status": 404,
+      "final_url": "https://www.narragansettri.gov/1043/Zoning-Board-of-Review",
+      "error": null
+    },
+    {
+      "url": "https://www.narragansettri.gov/146/Planning-Department",
+      "verdict": "broken",
+      "status": 404,
+      "final_url": "https://www.narragansettri.gov/146/Planning-Department",
+      "error": null
+    },
+    {
+      "url": "https://www.narragansettri.gov/149/Building-Official",
+      "verdict": "broken",
+      "status": 404,
+      "final_url": "https://www.narragansettri.gov/149/Building-Official",
+      "error": null
+    },
+    {
+      "url": "https://www.narragansettri.gov/156/Planning-Department",
+      "verdict": "broken",
+      "status": 404,
+      "final_url": "https://www.narragansettri.gov/156/Planning-Department",
+      "error": null
+    },
+    {
+      "url": "https://www.narragansettri.gov/157/Building-Official",
+      "verdict": "ok",
+      "status": 200,
+      "final_url": "https://www.narragansettri.gov/723/Police-Department",
+      "error": null
+    },
+    {
+      "url": "https://www.narragansettri.gov/158/Community-Development",
+      "verdict": "ok",
+      "status": 200,
+      "final_url": "https://www.narragansettri.gov/158/Chiefs-Page",
+      "error": null
+    },
+    {
+      "url": "https://www.narragansettri.gov/160/Building-Official",
+      "verdict": "ok",
+      "status": 200,
+      "final_url": "https://www.narragansettri.gov/160/Divisions",
+      "error": null
+    },
+    {
+      "url": "https://www.narragansettri.gov/160/Community-Development",
+      "verdict": "ok",
+      "status": 200,
+      "final_url": "https://www.narragansettri.gov/160/Divisions",
+      "error": null
+    },
+    {
+      "url": "https://www.narragansettri.gov/160/Planning-Community-Development",
+      "verdict": "ok",
+      "status": 200,
+      "final_url": "https://www.narragansettri.gov/160/Divisions",
+      "error": null
+    },
+    {
+      "url": "https://www.narragansettri.gov/162/Building-Official",
+      "verdict": "broken",
+      "status": 404,
+      "final_url": "https://www.narragansettri.gov/162/Building-Official",
+      "error": null
+    },
+    {
+      "url": "https://www.narragansettri.gov/163/Building-Inspection",
+      "verdict": "broken",
+      "status": 404,
+      "final_url": "https://www.narragansettri.gov/163/Building-Inspection",
+      "error": null
+    },
+    {
+      "url": "https://www.narragansettri.gov/165/Planning-Department",
+      "verdict": "ok",
+      "status": 200,
+      "final_url": "https://www.narragansettri.gov/165/Services",
+      "error": null
+    },
+    {
+      "url": "https://www.narragansettri.gov/166/Building-Inspection",
+      "verdict": "ok",
+      "status": 200,
+      "final_url": "https://www.narragansettri.gov/166/Public-Works",
+      "error": null
+    },
+    {
+      "url": "https://www.narragansettri.gov/166/Community-Development",
+      "verdict": "ok",
+      "status": 200,
+      "final_url": "https://www.narragansettri.gov/166/Public-Works",
+      "error": null
+    },
+    {
+      "url": "https://www.narragansettri.gov/166/Community-Development-Planning",
+      "verdict": "ok",
+      "status": 200,
+      "final_url": "https://www.narragansettri.gov/166/Public-Works",
+      "error": null
+    },
+    {
+      "url": "https://www.narragansettri.gov/168/Building-Inspection",
+      "verdict": "broken",
+      "status": 404,
+      "final_url": "https://www.narragansettri.gov/168/Building-Inspection",
+      "error": null
+    },
+    {
+      "url": "https://www.narragansettri.gov/168/Planning-Department",
+      "verdict": "broken",
+      "status": 404,
+      "final_url": "https://www.narragansettri.gov/168/Planning-Department",
+      "error": null
+    },
+    {
+      "url": "https://www.narragansettri.gov/174/Planning-Department",
+      "verdict": "broken",
+      "status": 404,
+      "final_url": "https://www.narragansettri.gov/174/Planning-Department",
+      "error": null
+    },
+    {
+      "url": "https://www.narragansettri.gov/175/Building-Official",
+      "verdict": "broken",
+      "status": 404,
+      "final_url": "https://www.narragansettri.gov/175/Building-Official",
+      "error": null
+    },
+    {
+      "url": "https://www.narragansettri.gov/175/Zoning-Board-of-Review",
+      "verdict": "broken",
+      "status": 404,
+      "final_url": "https://www.narragansettri.gov/175/Zoning-Board-of-Review",
+      "error": null
+    },
+    {
+      "url": "https://www.narragansettri.gov/177/Building-Inspection",
+      "verdict": "broken",
+      "status": 404,
+      "final_url": "https://www.narragansettri.gov/177/Building-Inspection",
+      "error": null
+    },
+    {
+      "url": "https://www.narragansettri.gov/177/Planning-Department",
+      "verdict": "broken",
+      "status": 404,
+      "final_url": "https://www.narragansettri.gov/177/Planning-Department",
+      "error": null
+    },
+    {
+      "url": "https://www.narragansettri.gov/179/Planning-Department",
+      "verdict": "unknown",
+      "status": 403,
+      "final_url": "https://library.municode.com/ri/narragansett/codes/code_of_ordinances",
+      "error": null
+    },
+    {
+      "url": "https://www.narragansettri.gov/183/Planning-Department",
+      "verdict": "ok",
+      "status": 200,
+      "final_url": "https://www.narragansettri.gov/Jobs.aspx",
+      "error": null
+    },
+    {
+      "url": "https://www.narragansettri.gov/183/Zoning-Information",
+      "verdict": "ok",
+      "status": 200,
+      "final_url": "https://www.narragansettri.gov/Jobs.aspx",
+      "error": null
+    },
+    {
+      "url": "https://www.narragansettri.gov/186/Community-Development",
+      "verdict": "ok",
+      "status": 200,
+      "final_url": "https://www.narragansettri.gov/186/New-Resident-Information",
+      "error": null
+    },
+    {
+      "url": "https://www.narragansettri.gov/186/Planning-Community-Development",
+      "verdict": "ok",
+      "status": 200,
+      "final_url": "https://www.narragansettri.gov/186/New-Resident-Information",
+      "error": null
+    },
+    {
+      "url": "https://www.narragansettri.gov/191/GIS-Maps-Zoning",
+      "verdict": "ok",
+      "status": 200,
+      "final_url": "https://www.narragansettri.gov/RequestTracker.aspx",
+      "error": null
+    },
+    {
+      "url": "https://www.narragansettri.gov/203/Planning-Department",
+      "verdict": "ok",
+      "status": 200,
+      "final_url": "https://www.narragansettri.gov/186/New-Resident-Information",
+      "error": null
+    },
+    {
+      "url": "https://www.narragansettri.gov/208/Planning-Board",
+      "verdict": "broken",
+      "status": 404,
+      "final_url": "https://www.narragansettri.gov/208/Planning-Board",
+      "error": null
+    },
+    {
+      "url": "https://www.narragansettri.gov/215/Planning-Department",
+      "verdict": "broken",
+      "status": 404,
+      "final_url": "https://www.narragansettri.gov/215/Planning-Department",
+      "error": null
+    },
+    {
+      "url": "https://www.narragansettri.gov/217/Community-Development",
+      "verdict": "broken",
+      "status": 404,
+      "final_url": "https://www.narragansettri.gov/217/Community-Development",
+      "error": null
+    },
+    {
+      "url": "https://www.narragansettri.gov/225/Planning-Department",
+      "verdict": "broken",
+      "status": 404,
+      "final_url": "https://www.narragansettri.gov/225/Planning-Department",
+      "error": null
+    },
+    {
+      "url": "https://www.narragansettri.gov/229/Community-Development",
+      "verdict": "broken",
+      "status": 404,
+      "final_url": "https://www.narragansettri.gov/229/Community-Development",
+      "error": null
+    },
+    {
+      "url": "https://www.narragansettri.gov/232/Planning-Department",
+      "verdict": "broken",
+      "status": 404,
+      "final_url": "https://www.narragansettri.gov/232/Planning-Department",
+      "error": null
+    },
+    {
+      "url": "https://www.narragansettri.gov/238/Zoning-Division",
+      "verdict": "broken",
+      "status": 404,
+      "final_url": "https://www.narragansettri.gov/238/Zoning-Division",
+      "error": null
+    },
+    {
+      "url": "https://www.narragansettri.gov/245/Community-Development",
+      "verdict": "broken",
+      "status": 404,
+      "final_url": "https://www.narragansettri.gov/245/Community-Development",
+      "error": null
+    },
+    {
+      "url": "https://www.narragansettri.gov/246/Building-Fire-Inspection-Division",
+      "verdict": "broken",
+      "status": 404,
+      "final_url": "https://www.narragansettri.gov/246/Building-Fire-Inspection-Division",
+      "error": null
+    },
+    {
+      "url": "https://www.narragansettri.gov/270/Planning-Department",
+      "verdict": "broken",
+      "status": 404,
+      "final_url": "https://www.narragansettri.gov/270/Planning-Department",
+      "error": null
+    },
+    {
+      "url": "https://www.narragansettri.gov/271/Building-Official",
+      "verdict": "broken",
+      "status": 404,
+      "final_url": "https://www.narragansettri.gov/271/Building-Official",
+      "error": null
+    },
+    {
+      "url": "https://www.narragansettri.gov/336/Building-Official",
+      "verdict": "ok",
+      "status": 200,
+      "final_url": "https://www.narragansettri.gov/336/Community-Center",
+      "error": null
+    },
+    {
+      "url": "https://www.narragansettri.gov/346/Planning-Department",
+      "verdict": "ok",
+      "status": 200,
+      "final_url": "https://www.narragansettri.gov/346/Parking-Information",
+      "error": null
+    },
+    {
+      "url": "https://www.narragansettri.gov/399/Zoning",
+      "verdict": "broken",
+      "status": 404,
+      "final_url": "https://www.narragansettri.gov/399/Zoning",
+      "error": null
+    },
+    {
+      "url": "https://www.narragansettri.gov/84/Planning-Department",
+      "verdict": "broken",
+      "status": 404,
+      "final_url": "https://www.narragansettri.gov/84/Planning-Department",
+      "error": null
+    },
+    {
+      "url": "https://www.narragansettri.gov/85/Building-Official",
+      "verdict": "ok",
+      "status": 200,
+      "final_url": "https://www.narragansettri.gov/85/Codes-Ordinances",
+      "error": null
+    },
+    {
+      "url": "https://www.narragansettri.gov/Directory.aspx",
+      "verdict": "ok",
+      "status": 200,
+      "final_url": "https://www.narragansettri.gov/m/directory",
+      "error": null
+    },
+    {
+      "url": "https://www.narragansettri.gov/Directory.aspx?DID=25",
+      "verdict": "broken",
+      "status": 404,
+      "final_url": "https://www.narragansettri.gov/404.aspx?nid=-404&badlink=/m/directory/department?did=25",
+      "error": null
+    },
+    {
+      "url": "https://www.northkingstown.gov/220/Planning-Department",
+      "verdict": "broken",
+      "status": null,
+      "final_url": null,
+      "error": "TypeError fetch failed ENOTFOUND getaddrinfo ENOTFOUND www.northkingstown.gov"
+    },
+    {
+      "url": "https://www.northkingstown.org",
+      "verdict": "ok",
+      "status": 200,
+      "final_url": "https://www.northkingstownri.gov/",
+      "error": null
+    },
+    {
+      "url": "https://www.northkingstown.org/149/Building-Official",
+      "verdict": "ok",
+      "status": 200,
+      "final_url": "https://www.northkingstownri.gov/149/Assessors",
+      "error": null
+    },
+    {
+      "url": "https://www.northkingstown.org/154/Fire-Department",
+      "verdict": "ok",
+      "status": 200,
+      "final_url": "https://www.northkingstownri.gov/154/Code-Enforcement",
+      "error": null
+    },
+    {
+      "url": "https://www.northkingstown.org/157/Building-Inspection",
+      "verdict": "broken",
+      "status": 404,
+      "final_url": "https://www.northkingstownri.gov/157/Building-Inspection",
+      "error": null
+    },
+    {
+      "url": "https://www.northkingstown.org/159/Building-Inspection",
+      "verdict": "broken",
+      "status": 404,
+      "final_url": "https://www.northkingstownri.gov/159/Building-Inspection",
+      "error": null
+    },
+    {
+      "url": "https://www.northkingstown.org/160/Building-Official",
+      "verdict": "broken",
+      "status": 404,
+      "final_url": "https://www.northkingstownri.gov/160/Building-Official",
+      "error": null
+    },
+    {
+      "url": "https://www.northkingstown.org/163/Building-Inspection",
+      "verdict": "broken",
+      "status": 404,
+      "final_url": "https://www.northkingstownri.gov/163/Building-Inspection",
+      "error": null
+    },
+    {
+      "url": "https://www.northkingstown.org/165/Building-Inspection",
+      "verdict": "broken",
+      "status": 404,
+      "final_url": "https://www.northkingstownri.gov/165/Building-Inspection",
+      "error": null
+    },
+    {
+      "url": "https://www.northkingstown.org/167/Building-Official",
+      "verdict": "broken",
+      "status": 404,
+      "final_url": "https://www.northkingstownri.gov/167/Building-Official",
+      "error": null
+    },
+    {
+      "url": "https://www.northkingstown.org/167/Building-Permits",
+      "verdict": "broken",
+      "status": 404,
+      "final_url": "https://www.northkingstownri.gov/167/Building-Permits",
+      "error": null
+    },
+    {
+      "url": "https://www.northkingstown.org/169/Building-Inspection",
+      "verdict": "ok",
+      "status": 200,
+      "final_url": "https://www.northkingstownri.gov/1151/Fire-Department",
+      "error": null
+    },
+    {
+      "url": "https://www.northkingstown.org/170/Building-Inspection",
+      "verdict": "broken",
+      "status": 404,
+      "final_url": "https://www.northkingstownri.gov/170/Building-Inspection",
+      "error": null
+    },
+    {
+      "url": "https://www.northkingstown.org/174/Building-Inspection",
+      "verdict": "broken",
+      "status": 404,
+      "final_url": "https://www.northkingstownri.gov/174/Building-Inspection",
+      "error": null
+    },
+    {
+      "url": "https://www.northkingstown.org/174/Fire-Department",
+      "verdict": "broken",
+      "status": 404,
+      "final_url": "https://www.northkingstownri.gov/174/Fire-Department",
+      "error": null
+    },
+    {
+      "url": "https://www.northkingstown.org/177/Building-Official",
+      "verdict": "broken",
+      "status": 404,
+      "final_url": "https://www.northkingstownri.gov/177/Building-Official",
+      "error": null
+    },
+    {
+      "url": "https://www.northkingstown.org/180/Building-Official",
+      "verdict": "ok",
+      "status": 200,
+      "final_url": "https://www.northkingstownri.gov/180/Smoke-Detector-Requirements",
+      "error": null
+    },
+    {
+      "url": "https://www.northkingstown.org/184/Planning-Department",
+      "verdict": "broken",
+      "status": 404,
+      "final_url": "https://www.northkingstownri.gov/184/Planning-Department",
+      "error": null
+    },
+    {
+      "url": "https://www.northkingstown.org/185/Building-Inspections",
+      "verdict": "ok",
+      "status": 200,
+      "final_url": "https://www.northkingstownri.gov/185/Information-Technology",
+      "error": null
+    },
+    {
+      "url": "https://www.northkingstown.org/185/Building-Zoning",
+      "verdict": "ok",
+      "status": 200,
+      "final_url": "https://www.northkingstownri.gov/185/Information-Technology",
+      "error": null
+    },
+    {
+      "url": "https://www.northkingstown.org/186/Planning-Department",
+      "verdict": "ok",
+      "status": 200,
+      "final_url": "https://www.northkingstownri.gov/186/Boards-Commissions",
+      "error": null
+    },
+    {
+      "url": "https://www.northkingstown.org/188/Building-Offical",
+      "verdict": "broken",
+      "status": 404,
+      "final_url": "https://www.northkingstownri.gov/188/Building-Offical",
+      "error": null
+    },
+    {
+      "url": "https://www.northkingstown.org/190/Planning-Department",
+      "verdict": "ok",
+      "status": 200,
+      "final_url": "https://www.northkingstownri.gov/190/Planning",
+      "error": null
+    },
+    {
+      "url": "https://www.northkingstown.org/191/Planning-Department",
+      "verdict": "ok",
+      "status": 200,
+      "final_url": "https://www.northkingstownri.gov/191/Applications",
+      "error": null
+    },
+    {
+      "url": "https://www.northkingstown.org/192/Planning-Department",
+      "verdict": "broken",
+      "status": 404,
+      "final_url": "https://www.northkingstownri.gov/192/Planning-Department",
+      "error": null
+    },
+    {
+      "url": "https://www.northkingstown.org/194/Building-Official",
+      "verdict": "ok",
+      "status": 200,
+      "final_url": "https://www.northkingstownri.gov/194/Comprehensive-Plan",
+      "error": null
+    },
+    {
+      "url": "https://www.northkingstown.org/194/Planning-Department",
+      "verdict": "ok",
+      "status": 200,
+      "final_url": "https://www.northkingstownri.gov/194/Comprehensive-Plan",
+      "error": null
+    },
+    {
+      "url": "https://www.northkingstown.org/195/Building-Inspection",
+      "verdict": "broken",
+      "status": 404,
+      "final_url": "https://www.northkingstownri.gov/195/Building-Inspection",
+      "error": null
+    },
+    {
+      "url": "https://www.northkingstown.org/195/Planning-Department",
+      "verdict": "broken",
+      "status": 404,
+      "final_url": "https://www.northkingstownri.gov/195/Planning-Department",
+      "error": null
+    },
+    {
+      "url": "https://www.northkingstown.org/196/Building-Inspection",
+      "verdict": "ok",
+      "status": 200,
+      "final_url": "https://www.northkingstownri.gov/196/Draft-Comprehensive-Plan-Re-Write",
+      "error": null
+    },
+    {
+      "url": "https://www.northkingstown.org/197/Planning-Department",
+      "verdict": "broken",
+      "status": 404,
+      "final_url": "https://www.northkingstownri.gov/197/Planning-Department",
+      "error": null
+    },
+    {
+      "url": "https://www.northkingstown.org/199/Planning-Department",
+      "verdict": "ok",
+      "status": 200,
+      "final_url": "https://www.facebook.com/NorthKingstownPlan",
+      "error": null
+    },
+    {
+      "url": "https://www.northkingstown.org/206/Applications-Forms",
+      "verdict": "broken",
+      "status": 404,
+      "final_url": "https://www.northkingstownri.gov/206/Applications-Forms",
+      "error": null
+    },
+    {
+      "url": "https://www.northkingstown.org/206/Building-Inspection",
+      "verdict": "broken",
+      "status": 404,
+      "final_url": "https://www.northkingstownri.gov/206/Building-Inspection",
+      "error": null
+    },
+    {
+      "url": "https://www.northkingstown.org/232/Planning-Department",
+      "verdict": "broken",
+      "status": 404,
+      "final_url": "https://www.northkingstownri.gov/232/Planning-Department",
+      "error": null
+    },
+    {
+      "url": "https://www.northkingstown.org/234/Planning-Department",
+      "verdict": "broken",
+      "status": 404,
+      "final_url": "https://www.northkingstownri.gov/234/Planning-Department",
+      "error": null
+    },
+    {
+      "url": "https://www.northkingstown.org/235/Building-Official",
+      "verdict": "broken",
+      "status": 404,
+      "final_url": "https://www.northkingstownri.gov/235/Building-Official",
+      "error": null
+    },
+    {
+      "url": "https://www.northkingstown.org/239/Building-Inspection",
+      "verdict": "broken",
+      "status": 404,
+      "final_url": "https://www.northkingstownri.gov/239/Building-Inspection",
+      "error": null
+    },
+    {
+      "url": "https://www.northkingstown.org/262/Building-Official",
+      "verdict": "broken",
+      "status": 404,
+      "final_url": "https://www.northkingstownri.gov/262/Building-Official",
+      "error": null
+    },
+    {
+      "url": "https://www.northkingstown.org/290/Building-Inspection",
+      "verdict": "ok",
+      "status": 200,
+      "final_url": "https://www.northkingstownri.gov/290/Charitable-Gaming-Forms",
+      "error": null
+    },
+    {
+      "url": "https://www.northkingstown.org/300/Planning-Department",
+      "verdict": "ok",
+      "status": 200,
+      "final_url": "https://www.northkingstownri.gov/300/Mental-Health-Clinician",
+      "error": null
+    },
+    {
+      "url": "https://www.northkingstown.org/302/Building-Inspection",
+      "verdict": "ok",
+      "status": 200,
+      "final_url": "https://www.northkingstownri.gov/302/Police-Log",
+      "error": null
+    },
+    {
+      "url": "https://www.northkingstown.org/DocumentCenter/View/140/Permit-Fee-Schedule-PDF",
+      "verdict": "broken",
+      "status": 404,
+      "final_url": "https://www.northkingstownri.gov/DocumentCenter/View/140/Permit-Fee-Schedule-PDF",
+      "error": null
+    },
+    {
+      "url": "https://www.northkingstown.org/DocumentCenter/View/198/Zoning-Ordinance-PDF",
+      "verdict": "broken",
+      "status": 404,
+      "final_url": "https://www.northkingstownri.gov/DocumentCenter/View/198/Zoning-Ordinance-PDF",
+      "error": null
+    },
+    {
+      "url": "https://www.northkingstown.org/DocumentCenter/View/423/address-application-form",
+      "verdict": "ok",
+      "status": 200,
+      "final_url": "https://www.northkingstownri.gov/DocumentCenter/View/423/Current-zoning-map-PDF?bidId=",
+      "error": null
+    },
+    {
+      "url": "https://www.northkingstown.org/DocumentCenter/View/44/Zoning-Map-PDF?bidId=",
+      "verdict": "broken",
+      "status": 404,
+      "final_url": "https://www.northkingstownri.gov/DocumentCenter/View/44/Zoning-Map-PDF?bidId=",
+      "error": null
+    },
+    {
+      "url": "https://www.northkingstown.org/DocumentCenter/View/495/Planning-Department-Application-Packet-PDF?bidId=",
+      "verdict": "ok",
+      "status": 200,
+      "final_url": "https://www.northkingstownri.gov/DocumentCenter/View/495/North-Kingstown-History-16?bidId=",
+      "error": null
+    },
+    {
+      "url": "https://www.northkingstown.org/DocumentCenter/View/63/Zoning-Ordinance-PDF",
+      "verdict": "broken",
+      "status": 404,
+      "final_url": "https://www.northkingstownri.gov/DocumentCenter/View/63/Zoning-Ordinance-PDF",
+      "error": null
+    },
+    {
+      "url": "https://www.northkingstownri.gov/125/Building-Official",
+      "verdict": "ok",
+      "status": 200,
+      "final_url": "https://www.northkingstownri.gov/125/Disclaimer",
+      "error": null
+    },
+    {
+      "url": "https://www.northkingstownri.gov/158/Building-Official",
+      "verdict": "broken",
+      "status": 404,
+      "final_url": "https://www.northkingstownri.gov/158/Building-Official",
+      "error": null
+    },
+    {
+      "url": "https://www.northkingstownri.gov/159/Building-Inspection",
+      "verdict": "broken",
+      "status": 404,
+      "final_url": "https://www.northkingstownri.gov/159/Building-Inspection",
+      "error": null
+    },
+    {
+      "url": "https://www.northkingstownri.gov/164/Building-Inspection",
+      "verdict": "broken",
+      "status": 404,
+      "final_url": "https://www.northkingstownri.gov/164/Building-Inspection",
+      "error": null
+    },
+    {
+      "url": "https://www.northkingstownri.gov/168/Building-Inspection",
+      "verdict": "broken",
+      "status": 404,
+      "final_url": "https://www.northkingstownri.gov/168/Building-Inspection",
+      "error": null
+    },
+    {
+      "url": "https://www.northkingstownri.gov/168/Planning-Department",
+      "verdict": "broken",
+      "status": 404,
+      "final_url": "https://www.northkingstownri.gov/168/Planning-Department",
+      "error": null
+    },
+    {
+      "url": "https://www.northkingstownri.gov/170/Building-Inspection-Permitting",
+      "verdict": "broken",
+      "status": 404,
+      "final_url": "https://www.northkingstownri.gov/170/Building-Inspection-Permitting",
+      "error": null
+    },
+    {
+      "url": "https://www.northkingstownri.gov/171/GIS-Maps",
+      "verdict": "broken",
+      "status": 404,
+      "final_url": "https://www.northkingstownri.gov/171/GIS-Maps",
+      "error": null
+    },
+    {
+      "url": "https://www.northkingstownri.gov/173/Building-Inspection",
+      "verdict": "broken",
+      "status": 404,
+      "final_url": "https://www.northkingstownri.gov/173/Building-Inspection",
+      "error": null
+    },
+    {
+      "url": "https://www.northkingstownri.gov/173/Fire-Department",
+      "verdict": "broken",
+      "status": 404,
+      "final_url": "https://www.northkingstownri.gov/173/Fire-Department",
+      "error": null
+    },
+    {
+      "url": "https://www.northkingstownri.gov/174/Building-Inspection",
+      "verdict": "broken",
+      "status": 404,
+      "final_url": "https://www.northkingstownri.gov/174/Building-Inspection",
+      "error": null
+    },
+    {
+      "url": "https://www.northkingstownri.gov/174/Water-Department",
+      "verdict": "broken",
+      "status": 404,
+      "final_url": "https://www.northkingstownri.gov/174/Water-Department",
+      "error": null
+    },
+    {
+      "url": "https://www.northkingstownri.gov/175/Fire-Department",
+      "verdict": "broken",
+      "status": 404,
+      "final_url": "https://www.northkingstownri.gov/175/Fire-Department",
+      "error": null
+    },
+    {
+      "url": "https://www.northkingstownri.gov/177/Building-Zoning",
+      "verdict": "broken",
+      "status": 404,
+      "final_url": "https://www.northkingstownri.gov/177/Building-Zoning",
+      "error": null
+    },
+    {
+      "url": "https://www.northkingstownri.gov/179/Water-Department",
+      "verdict": "broken",
+      "status": 404,
+      "final_url": "https://www.northkingstownri.gov/179/Water-Department",
+      "error": null
+    },
+    {
+      "url": "https://www.northkingstownri.gov/180/Planning-Department",
+      "verdict": "ok",
+      "status": 200,
+      "final_url": "https://www.northkingstownri.gov/180/Smoke-Detector-Requirements",
+      "error": null
+    },
+    {
+      "url": "https://www.northkingstownri.gov/181/Planning",
+      "verdict": "broken",
+      "status": 404,
+      "final_url": "https://www.northkingstownri.gov/181/Planning",
+      "error": null
+    },
+    {
+      "url": "https://www.northkingstownri.gov/184/Building-Inspection",
+      "verdict": "broken",
+      "status": 404,
+      "final_url": "https://www.northkingstownri.gov/184/Building-Inspection",
+      "error": null
+    },
+    {
+      "url": "https://www.northkingstownri.gov/189/Building-Official",
+      "verdict": "ok",
+      "status": 200,
+      "final_url": "https://www.northkingstownri.gov/189/NKIT-Operations",
+      "error": null
+    },
+    {
+      "url": "https://www.northkingstownri.gov/190/Building-Inspection",
+      "verdict": "ok",
+      "status": 200,
+      "final_url": "https://www.northkingstownri.gov/190/Planning",
+      "error": null
+    },
+    {
+      "url": "https://www.northkingstownri.gov/190/Planning-Department",
+      "verdict": "ok",
+      "status": 200,
+      "final_url": "https://www.northkingstownri.gov/190/Planning",
+      "error": null
+    },
+    {
+      "url": "https://www.northkingstownri.gov/193/Planning-Department",
+      "verdict": "broken",
+      "status": 404,
+      "final_url": "https://www.northkingstownri.gov/193/Planning-Department",
+      "error": null
+    },
+    {
+      "url": "https://www.northkingstownri.gov/196/Inspection-Department",
+      "verdict": "ok",
+      "status": 200,
+      "final_url": "https://www.northkingstownri.gov/196/Draft-Comprehensive-Plan-Re-Write",
+      "error": null
+    },
+    {
+      "url": "https://www.northkingstownri.gov/212/Building-Zoning",
+      "verdict": "ok",
+      "status": 200,
+      "final_url": "https://www.northkingstownri.gov/212/Flooding-Flood-Insurance-and-Community-R",
+      "error": null
+    },
+    {
+      "url": "https://www.northkingstownri.gov/231/Building-Inspection",
+      "verdict": "broken",
+      "status": 404,
+      "final_url": "https://www.northkingstownri.gov/231/Building-Inspection",
+      "error": null
+    },
+    {
+      "url": "https://www.northkingstownri.gov/278/Planning-Department",
+      "verdict": "broken",
+      "status": 404,
+      "final_url": "https://www.northkingstownri.gov/278/Planning-Department",
+      "error": null
+    },
+    {
+      "url": "https://www.northkingstownri.gov/301/Building-Inspection",
+      "verdict": "ok",
+      "status": 200,
+      "final_url": "https://www.northkingstownri.gov/301/Our-Mission",
+      "error": null
+    },
+    {
+      "url": "https://www.northkingstownri.gov/315/Planning-Department",
+      "verdict": "broken",
+      "status": 404,
+      "final_url": "https://www.northkingstownri.gov/315/Planning-Department",
+      "error": null
+    },
+    {
+      "url": "https://www.northkingstownri.gov/373/Sewer-Department",
+      "verdict": "ok",
+      "status": 200,
+      "final_url": "https://www.northkingstownri.gov/373/Home-Emergency-Contact",
+      "error": null
+    },
+    {
+      "url": "https://www.northkingstownri.gov/752/Apply-for-a-Permit",
+      "verdict": "ok",
+      "status": 200,
+      "final_url": "https://www.northkingstownri.gov/752/Instruction",
+      "error": null
+    },
+    {
+      "url": "https://www.northkingstownri.gov/DocumentCenter/View/1617/Fee-Schedule-PDF-",
+      "verdict": "broken",
+      "status": 404,
+      "final_url": "https://www.northkingstownri.gov/DocumentCenter/View/1617/Fee-Schedule-PDF-",
+      "error": null
+    },
+    {
+      "url": "https://www.northkingstownri.gov/DocumentCenter/View/85/Zoning-Ordinance-PDF",
+      "verdict": "broken",
+      "status": 404,
+      "final_url": "https://www.northkingstownri.gov/DocumentCenter/View/85/Zoning-Ordinance-PDF",
+      "error": null
+    },
+    {
+      "url": "https://www.portsmouthri.com",
+      "verdict": "ok",
+      "status": 200,
+      "final_url": "https://www.portsmouthri.gov/",
+      "error": null
+    },
+    {
+      "url": "https://www.portsmouthri.com/149/Building-Inspection",
+      "verdict": "broken",
+      "status": 404,
+      "final_url": "https://www.portsmouthri.gov/149/Building-Inspection",
+      "error": null
+    },
+    {
+      "url": "https://www.portsmouthri.com/154/Building-Official",
+      "verdict": "ok",
+      "status": 200,
+      "final_url": "https://www.portsmouthri.gov/154/Town-Clerk",
+      "error": null
+    },
+    {
+      "url": "https://www.portsmouthri.com/155/Permits-Forms",
+      "verdict": "ok",
+      "status": 200,
+      "final_url": "https://www.portsmouthri.gov/155/Probate-Court",
+      "error": null
+    },
+    {
+      "url": "https://www.portsmouthri.com/159/Building-Inspection",
+      "verdict": "ok",
+      "status": 200,
+      "final_url": "https://www.portsmouthri.gov/159/Birth-Records",
+      "error": null
+    },
+    {
+      "url": "https://www.portsmouthri.com/160/Building-Inspection-Zoning",
+      "verdict": "ok",
+      "status": 200,
+      "final_url": "https://www.portsmouthri.gov/160/Death-Records",
+      "error": null
+    },
+    {
+      "url": "https://www.portsmouthri.com/167/Building-Inspection",
+      "verdict": "broken",
+      "status": 404,
+      "final_url": "https://www.portsmouthri.gov/167/Building-Inspection",
+      "error": null
+    },
+    {
+      "url": "https://www.portsmouthri.com/170/Building-Inspection",
+      "verdict": "ok",
+      "status": 200,
+      "final_url": "https://www.portsmouthri.gov/170/Public-Parks-Playgrounds",
+      "error": null
+    },
+    {
+      "url": "https://www.portsmouthri.com/186/Building-Inspector",
+      "verdict": "broken",
+      "status": 404,
+      "final_url": "https://www.portsmouthri.gov/186/Building-Inspector",
+      "error": null
+    },
+    {
+      "url": "https://www.portsmouthri.com/195/Building-Inspection",
+      "verdict": "broken",
+      "status": 404,
+      "final_url": "https://www.portsmouthri.gov/195/Building-Inspection",
+      "error": null
+    },
+    {
+      "url": "https://www.portsmouthri.com/206/Planning",
+      "verdict": "ok",
+      "status": 200,
+      "final_url": "https://www.portsmouthri.gov/206/Hospitality-Representative",
+      "error": null
+    },
+    {
+      "url": "https://www.portsmouthri.gov",
+      "verdict": "ok",
+      "status": 200,
+      "final_url": "https://www.portsmouthri.gov/",
+      "error": null
+    },
+    {
+      "url": "https://www.portsmouthri.gov/144/Building-Inspection",
+      "verdict": "ok",
+      "status": 200,
+      "final_url": "https://www.portsmouthri.gov/144/Finance-Department",
+      "error": null
+    },
+    {
+      "url": "https://www.portsmouthri.gov/145/Fire-Department",
+      "verdict": "ok",
+      "status": 200,
+      "final_url": "https://www.portsmouthri.gov/145/Finance-Department-Operations",
+      "error": null
+    },
+    {
+      "url": "https://www.portsmouthri.gov/148/Building-Inspection",
+      "verdict": "ok",
+      "status": 200,
+      "final_url": "https://www.portsmouthri.gov/148/Enterprise-Zone",
+      "error": null
+    },
+    {
+      "url": "https://www.portsmouthri.gov/149/Building-Inspection",
+      "verdict": "broken",
+      "status": 404,
+      "final_url": "https://www.portsmouthri.gov/149/Building-Inspection",
+      "error": null
+    },
+    {
+      "url": "https://www.portsmouthri.gov/149/Building-Inspection-Code-Enforcement",
+      "verdict": "broken",
+      "status": 404,
+      "final_url": "https://www.portsmouthri.gov/149/Building-Inspection-Code-Enforcement",
+      "error": null
+    },
+    {
+      "url": "https://www.portsmouthri.gov/154/Building-Inspection",
+      "verdict": "ok",
+      "status": 200,
+      "final_url": "https://www.portsmouthri.gov/154/Town-Clerk",
+      "error": null
+    },
+    {
+      "url": "https://www.portsmouthri.gov/154/Building-Inspection-Zoning",
+      "verdict": "ok",
+      "status": 200,
+      "final_url": "https://www.portsmouthri.gov/154/Town-Clerk",
+      "error": null
+    },
+    {
+      "url": "https://www.portsmouthri.gov/154/Building-Official",
+      "verdict": "ok",
+      "status": 200,
+      "final_url": "https://www.portsmouthri.gov/154/Town-Clerk",
+      "error": null
+    },
+    {
+      "url": "https://www.portsmouthri.gov/155/Building-Inspection",
+      "verdict": "ok",
+      "status": 200,
+      "final_url": "https://www.portsmouthri.gov/155/Probate-Court",
+      "error": null
+    },
+    {
+      "url": "https://www.portsmouthri.gov/157/Building-Inspection",
+      "verdict": "broken",
+      "status": 404,
+      "final_url": "https://www.portsmouthri.gov/157/Building-Inspection",
+      "error": null
+    },
+    {
+      "url": "https://www.portsmouthri.gov/159/Building-Inspection",
+      "verdict": "ok",
+      "status": 200,
+      "final_url": "https://www.portsmouthri.gov/159/Birth-Records",
+      "error": null
+    },
+    {
+      "url": "https://www.portsmouthri.gov/160/Building-Inspection",
+      "verdict": "ok",
+      "status": 200,
+      "final_url": "https://www.portsmouthri.gov/160/Death-Records",
+      "error": null
+    },
+    {
+      "url": "https://www.portsmouthri.gov/163/Building-Inspection",
+      "verdict": "ok",
+      "status": 200,
+      "final_url": "https://www.portsmouthri.gov/163/Dog-Licenses",
+      "error": null
+    },
+    {
+      "url": "https://www.portsmouthri.gov/165/Building-Inspection",
+      "verdict": "ok",
+      "status": 200,
+      "final_url": "https://www.portsmouthri.gov/165/Tax-Assessment-Collections",
+      "error": null
+    },
+    {
+      "url": "https://www.portsmouthri.gov/166/Planning-Department",
+      "verdict": "broken",
+      "status": 404,
+      "final_url": "https://www.portsmouthri.gov/166/Planning-Department",
+      "error": null
+    },
+    {
+      "url": "https://www.portsmouthri.gov/169/Building-Inspection",
+      "verdict": "ok",
+      "status": 200,
+      "final_url": "https://www.portsmouthri.gov/169/More-Water-Activities",
+      "error": null
+    },
+    {
+      "url": "https://www.portsmouthri.gov/170/Building-Inspection",
+      "verdict": "ok",
+      "status": 200,
+      "final_url": "https://www.portsmouthri.gov/170/Public-Parks-Playgrounds",
+      "error": null
+    },
+    {
+      "url": "https://www.portsmouthri.gov/170/Building-Official",
+      "verdict": "ok",
+      "status": 200,
+      "final_url": "https://www.portsmouthri.gov/170/Public-Parks-Playgrounds",
+      "error": null
+    },
+    {
+      "url": "https://www.portsmouthri.gov/171/Building-Inspection",
+      "verdict": "ok",
+      "status": 200,
+      "final_url": "https://www.portsmouthri.gov/171/Other-Recreational-Facilities",
+      "error": null
+    },
+    {
+      "url": "https://www.portsmouthri.gov/174/Building-Inspection-Office",
+      "verdict": "ok",
+      "status": 200,
+      "final_url": "https://www.portsmouthri.gov/174/Melville-Park-Committee",
+      "error": null
+    },
+    {
+      "url": "https://www.portsmouthri.gov/179/Fire-Department",
+      "verdict": "ok",
+      "status": 200,
+      "final_url": "https://www.portsmouthri.gov/179/Construction-Demolition-CDABC-Debris-Pol",
+      "error": null
+    },
+    {
+      "url": "https://www.portsmouthri.gov/184/Planning",
+      "verdict": "ok",
+      "status": 200,
+      "final_url": "https://www.portsmouthri.gov/184/Portsmouth-Police-Department",
+      "error": null
+    },
+    {
+      "url": "https://www.portsmouthri.gov/187/Planning",
+      "verdict": "ok",
+      "status": 200,
+      "final_url": "https://www.portsmouthri.gov/187/Harbormaster",
+      "error": null
+    },
+    {
+      "url": "https://www.portsmouthri.gov/190/Building-Inspection",
+      "verdict": "broken",
+      "status": 404,
+      "final_url": "https://www.portsmouthri.gov/190/Building-Inspection",
+      "error": null
+    },
+    {
+      "url": "https://www.portsmouthri.gov/191/Building-Official",
+      "verdict": "ok",
+      "status": 200,
+      "final_url": "https://www.portsmouthri.gov/191/Zoning-Information",
+      "error": null
+    },
+    {
+      "url": "https://www.portsmouthri.gov/197/Planning",
+      "verdict": "ok",
+      "status": 200,
+      "final_url": "https://www.portsmouthri.gov/197/Conservation-Commission",
+      "error": null
+    },
+    {
+      "url": "https://www.portsmouthri.gov/218/Building-Inspection",
+      "verdict": "ok",
+      "status": 200,
+      "final_url": "https://www.portsmouthri.gov/218/Prudence-Island-Water-District",
+      "error": null
+    },
+    {
+      "url": "https://www.portsmouthri.gov/283/Building-Inspection",
+      "verdict": "ok",
+      "status": 200,
+      "final_url": "https://www.portsmouthri.gov/162/Marriage-Records",
+      "error": null
+    },
+    {
+      "url": "https://www.portsmouthri.gov/DocumentCenter/View/402/Building-Department-Fee-Schedule-PDF?bidId=",
+      "verdict": "ok",
+      "status": 200,
+      "final_url": "https://www.portsmouthri.gov/DocumentCenter/View/402/13-Checklist-Final-Application-Major-and-Minor?bidId=",
+      "error": null
+    },
+    {
+      "url": "https://www.providenceri.gov/bdp/building-services/",
+      "verdict": "broken",
+      "status": 404,
+      "final_url": "https://www.providenceri.gov/bdp/building-services/",
+      "error": null
+    },
+    {
+      "url": "https://www.providenceri.gov/building-inspection/",
+      "verdict": "broken",
+      "status": 404,
+      "final_url": "https://www.providenceri.gov/building-inspection/",
+      "error": null
+    },
+    {
+      "url": "https://www.providenceri.gov/building-inspections/",
+      "verdict": "broken",
+      "status": 404,
+      "final_url": "https://www.providenceri.gov/building-inspections/",
+      "error": null
+    },
+    {
+      "url": "https://www.providenceri.gov/dpw/inspection-and-standards/",
+      "verdict": "broken",
+      "status": 404,
+      "final_url": "https://www.providenceri.gov/dpw/inspection-and-standards/",
+      "error": null
+    },
+    {
+      "url": "https://www.providenceri.gov/dpw/inspections/",
+      "verdict": "broken",
+      "status": 404,
+      "final_url": "https://www.providenceri.gov/dpw/inspections/",
+      "error": null
+    },
+    {
+      "url": "https://www.providenceri.gov/e-permitting/",
+      "verdict": "broken",
+      "status": 404,
+      "final_url": "https://www.providenceri.gov/e-permitting/",
+      "error": null
+    },
+    {
+      "url": "https://www.providenceri.gov/fire-department/",
+      "verdict": "ok",
+      "status": 200,
+      "final_url": "https://pfd.providenceri.gov/",
+      "error": null
+    },
+    {
+      "url": "https://www.providenceri.gov/fire-prevention/",
+      "verdict": "unknown",
+      "status": 403,
+      "final_url": "https://www.providenceri.gov/fire-prevention/",
+      "error": null
+    },
+    {
+      "url": "https://www.providenceri.gov/fire/",
+      "verdict": "broken",
+      "status": 404,
+      "final_url": "https://pfd.providenceri.gov/fire-academy-application/",
+      "error": null
+    },
+    {
+      "url": "https://www.providenceri.gov/fire/fire-prevention/",
+      "verdict": "ok",
+      "status": 200,
+      "final_url": "https://pfd.providenceri.gov/fire-prevention-bureau/",
+      "error": null
+    },
+    {
+      "url": "https://www.providenceri.gov/inspection-and-standards/",
+      "verdict": "broken",
+      "status": 404,
+      "final_url": "https://www.providenceri.gov/inspection-and-standards/",
+      "error": null
+    },
+    {
+      "url": "https://www.providenceri.gov/inspection-and-standards/permits/",
+      "verdict": "broken",
+      "status": 404,
+      "final_url": "https://www.providenceri.gov/inspection-and-standards/permits/",
+      "error": null
+    },
+    {
+      "url": "https://www.providenceri.gov/inspection-development/",
+      "verdict": "broken",
+      "status": 404,
+      "final_url": "https://www.providenceri.gov/inspection-development/",
+      "error": null
+    },
+    {
+      "url": "https://www.providenceri.gov/inspection-development/building-permits/",
+      "verdict": "unknown",
+      "status": 403,
+      "final_url": "https://www.providenceri.gov/inspection-development/building-permits/",
+      "error": null
+    },
+    {
+      "url": "https://www.providenceri.gov/inspection-permitting/",
+      "verdict": "broken",
+      "status": 404,
+      "final_url": "https://www.providenceri.gov/inspection-permitting/",
+      "error": null
+    },
+    {
+      "url": "https://www.providenceri.gov/inspection-standards/",
+      "verdict": "ok",
+      "status": 200,
+      "final_url": "https://www.providenceri.gov/inspection-standards/",
+      "error": null
+    },
+    {
+      "url": "https://www.providenceri.gov/inspection-standards/building-board-of-review/",
+      "verdict": "ok",
+      "status": 200,
+      "final_url": "https://www.providenceri.gov/inspection/building-board-of-review-past-meetings/",
+      "error": null
+    },
+    {
+      "url": "https://www.providenceri.gov/inspection-standards/building-permits/",
+      "verdict": "broken",
+      "status": 404,
+      "final_url": "https://www.providenceri.gov/inspection-standards/building-permits/",
+      "error": null
+    },
+    {
+      "url": "https://www.providenceri.gov/inspection-standards/contact/",
+      "verdict": "ok",
+      "status": 200,
+      "final_url": "https://www.providenceri.gov/contact/",
+      "error": null
+    },
+    {
+      "url": "https://www.providenceri.gov/inspection-standards/e-permitting/",
+      "verdict": "broken",
+      "status": 404,
+      "final_url": "https://www.providenceri.gov/inspection-standards/e-permitting/",
+      "error": null
+    },
+    {
+      "url": "https://www.providenceri.gov/inspection-standards/forms-documents/",
+      "verdict": "broken",
+      "status": 404,
+      "final_url": "https://www.providenceri.gov/inspection-standards/forms-documents/",
+      "error": null
+    },
+    {
+      "url": "https://www.providenceri.gov/inspection-standards/permits/",
+      "verdict": "broken",
+      "status": 404,
+      "final_url": "https://www.providenceri.gov/inspection-standards/permits/",
+      "error": null
+    },
+    {
+      "url": "https://www.providenceri.gov/inspection/",
+      "verdict": "ok",
+      "status": 200,
+      "final_url": "https://www.providenceri.gov/inspection-standards/",
+      "error": null
+    },
+    {
+      "url": "https://www.providenceri.gov/inspection/permits/",
+      "verdict": "broken",
+      "status": 404,
+      "final_url": "https://www.providenceri.gov/inspection/permits/",
+      "error": null
+    },
+    {
+      "url": "https://www.providenceri.gov/inspections/",
+      "verdict": "broken",
+      "status": 404,
+      "final_url": "https://www.providenceri.gov/inspections/",
+      "error": null
+    },
+    {
+      "url": "https://www.providenceri.gov/planning-boards-comissions/#zoning-board-of-review",
+      "verdict": "broken",
+      "status": 404,
+      "final_url": "https://www.providenceri.gov/planning-boards-comissions/",
+      "error": null
+    },
+    {
+      "url": "https://www.providenceri.gov/planning/",
+      "verdict": "ok",
+      "status": 200,
+      "final_url": "https://www.providenceri.gov/planning/",
+      "error": null
+    },
+    {
+      "url": "https://www.providenceri.gov/planning/adus/",
+      "verdict": "broken",
+      "status": 404,
+      "final_url": "https://www.providenceri.gov/planning/adus/",
+      "error": null
+    },
+    {
+      "url": "https://www.providenceri.gov/planning/boards/zoning/",
+      "verdict": "ok",
+      "status": 200,
+      "final_url": "https://www.providenceri.gov/planning/zoning/",
+      "error": null
+    },
+    {
+      "url": "https://www.providenceri.gov/planning/building-inspection-and-enforcement/",
+      "verdict": "broken",
+      "status": 404,
+      "final_url": "https://www.providenceri.gov/planning/building-inspection-and-enforcement/",
+      "error": null
+    },
+    {
+      "url": "https://www.providenceri.gov/planning/building-inspections/",
+      "verdict": "broken",
+      "status": 404,
+      "final_url": "https://www.providenceri.gov/planning/building-inspections/",
+      "error": null
+    },
+    {
+      "url": "https://www.providenceri.gov/planning/contact",
+      "verdict": "ok",
+      "status": 200,
+      "final_url": "https://www.providenceri.gov/planning/",
+      "error": null
+    },
+    {
+      "url": "https://www.providenceri.gov/planning/development-review/",
+      "verdict": "broken",
+      "status": 404,
+      "final_url": "https://www.providenceri.gov/planning/development-review/",
+      "error": null
+    },
+    {
+      "url": "https://www.providenceri.gov/planning/forms/",
+      "verdict": "broken",
+      "status": 404,
+      "final_url": "https://www.providenceri.gov/planning/forms/",
+      "error": null
+    },
+    {
+      "url": "https://www.providenceri.gov/planning/zoning-board-review/",
+      "verdict": "broken",
+      "status": 404,
+      "final_url": "https://www.providenceri.gov/planning/zoning-board-review/",
+      "error": null
+    },
+    {
+      "url": "https://www.providenceri.gov/planning/zoning-ordinance/",
+      "verdict": "broken",
+      "status": 404,
+      "final_url": "https://www.providenceri.gov/planning/zoning-ordinance/",
+      "error": null
+    },
+    {
+      "url": "https://www.providenceri.gov/planning/zoning/",
+      "verdict": "ok",
+      "status": 200,
+      "final_url": "https://www.providenceri.gov/planning/zoning/",
+      "error": null
+    },
+    {
+      "url": "https://www.providenceri.gov/publicworks/",
+      "verdict": "unknown",
+      "status": 403,
+      "final_url": "https://www.providenceri.gov/publicworks/",
+      "error": null
+    },
+    {
+      "url": "https://www.provwater.com/",
+      "verdict": "ok",
+      "status": 200,
+      "final_url": "https://www.provwater.com/",
+      "error": null
+    },
+    {
+      "url": "https://www.rd.usda.gov/programs-services/single-family-housing-repair-loans-grants/ri",
+      "verdict": "ok",
+      "status": 200,
+      "final_url": "https://www.rd.usda.gov/programs-services/single-family-housing-programs/single-family-housing-repair-loans-grants-0",
+      "error": null
+    },
+    {
+      "url": "https://www.rhodeisland.permitium.com/",
+      "verdict": "broken",
+      "status": null,
+      "final_url": null,
+      "error": "TypeError fetch failed ENOTFOUND getaddrinfo ENOTFOUND www.rhodeisland.permitium.com"
+    },
+    {
+      "url": "https://www.ri.gov/DEM/owts/",
+      "verdict": "ok",
+      "status": 200,
+      "final_url": "https://www.ri.gov/DEM/owts/",
+      "error": null
+    },
+    {
+      "url": "https://www.ri911.ri.gov",
+      "verdict": "unknown",
+      "status": 429,
+      "final_url": "https://ri911.ri.gov/",
+      "error": null
+    },
+    {
+      "url": "https://www.riema.ri.gov/",
+      "verdict": "ok",
+      "status": 200,
+      "final_url": "https://riema.ri.gov/",
+      "error": null
+    },
+    {
+      "url": "https://www.riema.ri.gov/planning-mitigation/maps-data-tools/floodplain-mapping-tool",
+      "verdict": "unknown",
+      "status": 429,
+      "final_url": "https://riema.ri.gov/planning-mitigation/maps-data-tools/floodplain-mapping-tool",
+      "error": null
+    },
+    {
+      "url": "https://www.riema.ri.gov/prepare-manage/maps/floodplain-mapping/index.php",
+      "verdict": "broken",
+      "status": 404,
+      "final_url": "https://riema.ri.gov/prepare-manage/maps/floodplain-mapping/index.php",
+      "error": null
+    },
+    {
+      "url": "https://www.riema.ri.gov/prevention-mitigation/floodplain-management",
+      "verdict": "unknown",
+      "status": 429,
+      "final_url": "https://riema.ri.gov/prevention-mitigation/floodplain-management",
+      "error": null
+    },
+    {
+      "url": "https://www.rihousing.com",
+      "verdict": "ok",
+      "status": 200,
+      "final_url": "https://www.rihousing.com/",
+      "error": null
+    },
+    {
+      "url": "https://www.rihousing.com/affordable-housing-development/",
+      "verdict": "broken",
+      "status": 404,
+      "final_url": "https://www.rihousing.com/affordable-housing-development/",
+      "error": null
+    },
+    {
+      "url": "https://www.rihousing.com/contact/",
+      "verdict": "ok",
+      "status": 200,
+      "final_url": "https://www.rihousing.com/contact-us/",
+      "error": null
+    },
+    {
+      "url": "https://www.rihousing.com/developers/",
+      "verdict": "ok",
+      "status": 200,
+      "final_url": "https://www.rihousing.com/partners/builders-developers/developers-handbook/",
+      "error": null
+    },
+    {
+      "url": "https://www.rihousing.com/home-help/",
+      "verdict": "broken",
+      "status": 404,
+      "final_url": "https://www.rihousing.com/home-help/",
+      "error": null
+    },
+    {
+      "url": "https://www.rihousing.com/homeowner/home-improvement-loans/",
+      "verdict": "broken",
+      "status": 404,
+      "final_url": "https://www.rihousing.com/homeowner/home-improvement-loans/",
+      "error": null
+    },
+    {
+      "url": "https://www.rihousing.com/homeowners/home-improvement-repair/",
+      "verdict": "broken",
+      "status": 404,
+      "final_url": "https://www.rihousing.com/homeowners/home-improvement-repair/",
+      "error": null
+    },
+    {
+      "url": "https://www.rihousing.com/lmi-inventory/",
+      "verdict": "broken",
+      "status": 404,
+      "final_url": "https://www.rihousing.com/lmi-inventory/",
+      "error": null
+    },
+    {
+      "url": "https://www.rihousing.com/loans/septic-system-repair-loans/",
+      "verdict": "broken",
+      "status": 404,
+      "final_url": "https://www.rihousing.com/loans/septic-system-repair-loans/",
+      "error": null
+    },
+    {
+      "url": "https://www.rihousing.com/repair",
+      "verdict": "broken",
+      "status": 404,
+      "final_url": "https://www.rihousing.com/repair",
+      "error": null
+    },
+    {
+      "url": "https://www.rihousing.com/septic/",
+      "verdict": "ok",
+      "status": 200,
+      "final_url": "https://www.rihousing.com/homeowners/community-lending-programs/septic-sewer/",
+      "error": null
+    },
+    {
+      "url": "https://www.riib.org/septic",
+      "verdict": "broken",
+      "status": 404,
+      "final_url": "https://www.riib.org/septic",
+      "error": null
+    },
+    {
+      "url": "https://www.rilegislature.gov/Statutes/TITLE45/45-53/45-53-4.HTM",
+      "verdict": "broken",
+      "status": 404,
+      "final_url": "https://www.rilegislature.gov/Statutes/TITLE45/45-53/45-53-4.HTM",
+      "error": null
+    },
+    {
+      "url": "https://www.smithfieldfire.com/",
+      "verdict": "ok",
+      "status": 200,
+      "final_url": "https://www.smithfieldri.gov/departments/fire-department",
+      "error": null
+    },
+    {
+      "url": "https://www.smithfieldri.com",
+      "verdict": "ok",
+      "status": 200,
+      "final_url": "https://www.smithfieldri.gov/",
+      "error": null
+    },
+    {
+      "url": "https://www.smithfieldri.com/bldg/",
+      "verdict": "unknown",
+      "status": 403,
+      "final_url": "https://www.smithfieldri.gov/bldg/",
+      "error": null
+    },
+    {
+      "url": "https://www.smithfieldri.com/building-office/",
+      "verdict": "unknown",
+      "status": 403,
+      "final_url": "https://www.smithfieldri.gov/building-office/",
+      "error": null
+    },
+    {
+      "url": "https://www.smithfieldri.com/building-permits-forms/",
+      "verdict": "unknown",
+      "status": 403,
+      "final_url": "https://www.smithfieldri.gov/building-permits-forms/",
+      "error": null
+    },
+    {
+      "url": "https://www.smithfieldri.com/building-permits/",
+      "verdict": "unknown",
+      "status": 403,
+      "final_url": "https://www.smithfieldri.gov/building-permits/",
+      "error": null
+    },
+    {
+      "url": "https://www.smithfieldri.com/building-zoning/",
+      "verdict": "unknown",
+      "status": 403,
+      "final_url": "https://www.smithfieldri.gov/building-zoning/",
+      "error": null
+    },
+    {
+      "url": "https://www.smithfieldri.com/building/",
+      "verdict": "ok",
+      "status": 200,
+      "final_url": "https://www.smithfieldri.gov/departments/building-zoning",
+      "error": null
+    },
+    {
+      "url": "https://www.smithfieldri.com/buildingzoning/",
+      "verdict": "unknown",
+      "status": 403,
+      "final_url": "https://www.smithfieldri.gov/buildingzoning/",
+      "error": null
+    },
+    {
+      "url": "https://www.smithfieldri.com/bz/",
+      "verdict": "unknown",
+      "status": 403,
+      "final_url": "https://www.smithfieldri.gov/bz/",
+      "error": null
+    },
+    {
+      "url": "https://www.smithfieldri.com/plan/",
+      "verdict": "unknown",
+      "status": 403,
+      "final_url": "https://www.smithfieldri.gov/plan/",
+      "error": null
+    },
+    {
+      "url": "https://www.smithfieldri.com/planning/",
+      "verdict": "ok",
+      "status": 200,
+      "final_url": "https://www.smithfieldri.gov/departments/planning-economic-development",
+      "error": null
+    },
+    {
+      "url": "https://www.smithfieldri.com/planning/planning-board/",
+      "verdict": "unknown",
+      "status": 403,
+      "final_url": "https://www.smithfieldri.gov/planning/planning-board/",
+      "error": null
+    },
+    {
+      "url": "https://www.smithfieldri.com/planning/planning-maps/",
+      "verdict": "unknown",
+      "status": 403,
+      "final_url": "https://www.smithfieldri.gov/planning/planning-maps/",
+      "error": null
+    },
+    {
+      "url": "https://www.smithfieldri.com/planning/zoning-ordinance/",
+      "verdict": "unknown",
+      "status": 403,
+      "final_url": "https://www.smithfieldri.gov/planning/zoning-ordinance/",
+      "error": null
+    },
+    {
+      "url": "https://www.smithfieldri.com/zoning-board-of-review/",
+      "verdict": "unknown",
+      "status": 403,
+      "final_url": "https://www.smithfieldri.gov/zoning-board-of-review/",
+      "error": null
+    },
+    {
+      "url": "https://www.smithfieldri.com/zoning/",
+      "verdict": "ok",
+      "status": 200,
+      "final_url": "https://www.smithfieldri.gov/departments/building-zoning",
+      "error": null
+    },
+    {
+      "url": "https://www.smithfieldri.gov/",
+      "verdict": "ok",
+      "status": 200,
+      "final_url": "https://www.smithfieldri.gov/",
+      "error": null
+    },
+    {
+      "url": "https://www.smithfieldri.gov/building-zoning/",
+      "verdict": "unknown",
+      "status": 403,
+      "final_url": "https://www.smithfieldri.gov/building-zoning/",
+      "error": null
+    },
+    {
+      "url": "https://www.smithfieldri.gov/building/",
+      "verdict": "ok",
+      "status": 200,
+      "final_url": "https://www.smithfieldri.gov/departments/building-zoning",
+      "error": null
+    },
+    {
+      "url": "https://www.smithfieldri.gov/planning",
+      "verdict": "ok",
+      "status": 200,
+      "final_url": "https://www.smithfieldri.gov/departments/planning-economic-development",
+      "error": null
+    },
+    {
+      "url": "https://www.southkingstownri.com/",
+      "verdict": "ok",
+      "status": 200,
+      "final_url": "https://www.southkingstownri.gov/",
+      "error": null
+    },
+    {
+      "url": "https://www.southkingstownri.com/116/Building-Inspection",
+      "verdict": "broken",
+      "status": 404,
+      "final_url": "https://www.southkingstownri.gov/116/Building-Inspection",
+      "error": null
+    },
+    {
+      "url": "https://www.southkingstownri.com/138/Building-Zoning",
+      "verdict": "ok",
+      "status": 200,
+      "final_url": "https://www.southkingstownri.gov/Facilities",
+      "error": null
+    },
+    {
+      "url": "https://www.southkingstownri.com/160/Building-Official",
+      "verdict": "ok",
+      "status": 200,
+      "final_url": "https://www.southkingstownri.gov/160/Purchasing-Risk-Management",
+      "error": null
+    },
+    {
+      "url": "https://www.southkingstownri.com/160/Planning-Department",
+      "verdict": "ok",
+      "status": 200,
+      "final_url": "https://www.southkingstownri.gov/160/Purchasing-Risk-Management",
+      "error": null
+    },
+    {
+      "url": "https://www.southkingstownri.com/161/Building-Zoning",
+      "verdict": "ok",
+      "status": 200,
+      "final_url": "https://www.southkingstownri.gov/161/Tax-Utility-Collection",
+      "error": null
+    },
+    {
+      "url": "https://www.southkingstownri.com/164/Building-Inspection-Zoning",
+      "verdict": "broken",
+      "status": 404,
+      "final_url": "https://www.southkingstownri.gov/164/Building-Inspection-Zoning",
+      "error": null
+    },
+    {
+      "url": "https://www.southkingstownri.com/164/Building-Zoning",
+      "verdict": "broken",
+      "status": 404,
+      "final_url": "https://www.southkingstownri.gov/164/Building-Zoning",
+      "error": null
+    },
+    {
+      "url": "https://www.southkingstownri.com/165/Zoning-Board-of-Review",
+      "verdict": "broken",
+      "status": 404,
+      "final_url": "https://www.southkingstownri.gov/165/Zoning-Board-of-Review",
+      "error": null
+    },
+    {
+      "url": "https://www.southkingstownri.com/166/Building-Zoning",
+      "verdict": "broken",
+      "status": 404,
+      "final_url": "https://www.southkingstownri.gov/166/Building-Zoning",
+      "error": null
+    },
+    {
+      "url": "https://www.southkingstownri.com/167/Building-Inspection",
+      "verdict": "ok",
+      "status": 200,
+      "final_url": "https://www.southkingstownri.gov/167/Due-Dates-Grace-Periods-and-Penalties",
+      "error": null
+    },
+    {
+      "url": "https://www.southkingstownri.com/169/Building-Zoning",
+      "verdict": "broken",
+      "status": 404,
+      "final_url": "https://www.southkingstownri.gov/169/Building-Zoning",
+      "error": null
+    },
+    {
+      "url": "https://www.southkingstownri.com/172/Building-Zoning",
+      "verdict": "broken",
+      "status": 404,
+      "final_url": "https://www.southkingstownri.gov/172/Building-Zoning",
+      "error": null
+    },
+    {
+      "url": "https://www.southkingstownri.com/176/Building-Official",
+      "verdict": "ok",
+      "status": 200,
+      "final_url": "https://www.southkingstownri.gov/176/Delinquent-Collection-Procedures",
+      "error": null
+    },
+    {
+      "url": "https://www.southkingstownri.com/176/Building-Zoning",
+      "verdict": "ok",
+      "status": 200,
+      "final_url": "https://www.southkingstownri.gov/176/Delinquent-Collection-Procedures",
+      "error": null
+    },
+    {
+      "url": "https://www.southkingstownri.com/178/Planning-Department",
+      "verdict": "broken",
+      "status": 404,
+      "final_url": "https://www.southkingstownri.gov/178/Planning-Department",
+      "error": null
+    },
+    {
+      "url": "https://www.southkingstownri.com/180/Building-Zoning",
+      "verdict": "broken",
+      "status": 404,
+      "final_url": "https://www.southkingstownri.gov/180/Building-Zoning",
+      "error": null
+    },
+    {
+      "url": "https://www.southkingstownri.com/180/Building-Zoning-Inspections",
+      "verdict": "broken",
+      "status": 404,
+      "final_url": "https://www.southkingstownri.gov/180/Building-Zoning-Inspections",
+      "error": null
+    },
+    {
+      "url": "https://www.southkingstownri.com/180/Planning-Department",
+      "verdict": "broken",
+      "status": 404,
+      "final_url": "https://www.southkingstownri.gov/180/Planning-Department",
+      "error": null
+    },
+    {
+      "url": "https://www.southkingstownri.com/180/Zoning",
+      "verdict": "broken",
+      "status": 404,
+      "final_url": "https://www.southkingstownri.gov/180/Zoning",
+      "error": null
+    },
+    {
+      "url": "https://www.southkingstownri.com/181/Building-Zoning",
+      "verdict": "ok",
+      "status": 200,
+      "final_url": "https://www.southkingstownri.gov/181/Municipal-Lien-Certificate-Procedures",
+      "error": null
+    },
+    {
+      "url": "https://www.southkingstownri.com/184/Building-Zoning-Official",
+      "verdict": "broken",
+      "status": 404,
+      "final_url": "https://www.southkingstownri.gov/184/Building-Zoning-Official",
+      "error": null
+    },
+    {
+      "url": "https://www.southkingstownri.com/185/Building-Zoning",
+      "verdict": "broken",
+      "status": 404,
+      "final_url": "https://www.southkingstownri.gov/185/Building-Zoning",
+      "error": null
+    },
+    {
+      "url": "https://www.southkingstownri.com/185/Planning-Department",
+      "verdict": "broken",
+      "status": 404,
+      "final_url": "https://www.southkingstownri.gov/185/Planning-Department",
+      "error": null
+    },
+    {
+      "url": "https://www.southkingstownri.com/186/Planning-Department",
+      "verdict": "broken",
+      "status": 404,
+      "final_url": "https://www.southkingstownri.gov/186/Planning-Department",
+      "error": null
+    },
+    {
+      "url": "https://www.southkingstownri.com/187/Building-Zoning",
+      "verdict": "broken",
+      "status": 404,
+      "final_url": "https://www.southkingstownri.gov/187/Building-Zoning",
+      "error": null
+    },
+    {
+      "url": "https://www.southkingstownri.com/189/Planning-Department",
+      "verdict": "broken",
+      "status": 404,
+      "final_url": "https://www.southkingstownri.gov/189/Planning-Department",
+      "error": null
+    },
+    {
+      "url": "https://www.southkingstownri.com/190/Zoning-Board-of-Review",
+      "verdict": "broken",
+      "status": 404,
+      "final_url": "https://www.southkingstownri.gov/190/Zoning-Board-of-Review",
+      "error": null
+    },
+    {
+      "url": "https://www.southkingstownri.com/194/Planning-Department",
+      "verdict": "broken",
+      "status": 404,
+      "final_url": "https://www.southkingstownri.gov/194/Planning-Department",
+      "error": null
+    },
+    {
+      "url": "https://www.southkingstownri.com/195/Building-Zoning",
+      "verdict": "broken",
+      "status": 404,
+      "final_url": "https://www.southkingstownri.gov/195/Building-Zoning",
+      "error": null
+    },
+    {
+      "url": "https://www.southkingstownri.com/195/Planning-Department",
+      "verdict": "broken",
+      "status": 404,
+      "final_url": "https://www.southkingstownri.gov/195/Planning-Department",
+      "error": null
+    },
+    {
+      "url": "https://www.southkingstownri.com/201/Building-Zoning",
+      "verdict": "broken",
+      "status": 404,
+      "final_url": "https://www.southkingstownri.gov/201/Building-Zoning",
+      "error": null
+    },
+    {
+      "url": "https://www.southkingstownri.com/203/Building-Zoning",
+      "verdict": "ok",
+      "status": 200,
+      "final_url": "https://www.southkingstownri.gov/203/Resources",
+      "error": null
+    },
+    {
+      "url": "https://www.southkingstownri.com/203/Planning-Department",
+      "verdict": "ok",
+      "status": 200,
+      "final_url": "https://www.southkingstownri.gov/203/Resources",
+      "error": null
+    },
+    {
+      "url": "https://www.southkingstownri.com/207/Building-Zoning",
+      "verdict": "ok",
+      "status": 200,
+      "final_url": "https://www.southkingstownri.gov/207/Schedule-of-Fees",
+      "error": null
+    },
+    {
+      "url": "https://www.southkingstownri.com/210/Building-Zoning",
+      "verdict": "ok",
+      "status": 200,
+      "final_url": "https://www.southkingstownri.gov/210/Recreation-Center",
+      "error": null
+    },
+    {
+      "url": "https://www.southkingstownri.com/223/Building-Inspection",
+      "verdict": "ok",
+      "status": 200,
+      "final_url": "https://www.southkingstownri.gov/223/Child-Supervision-Procedures",
+      "error": null
+    },
+    {
+      "url": "https://www.southkingstownri.com/283/Building-Inspection",
+      "verdict": "broken",
+      "status": 404,
+      "final_url": "https://www.southkingstownri.gov/283/Building-Inspection",
+      "error": null
+    },
+    {
+      "url": "https://www.southkingstownri.com/294/Planning-Department",
+      "verdict": "ok",
+      "status": 200,
+      "final_url": "https://www.southkingstownri.gov/294/Healthy-Places-by-Design",
+      "error": null
+    },
+    {
+      "url": "https://www.southkingstownri.com/299/Planning-Department",
+      "verdict": "ok",
+      "status": 200,
+      "final_url": "https://www.southkingstownri.gov/299/Economic-Development-Committee",
+      "error": null
+    },
+    {
+      "url": "https://www.southkingstownri.com/328/GIS-Maps",
+      "verdict": "broken",
+      "status": 404,
+      "final_url": "https://www.southkingstownri.gov/328/GIS-Maps",
+      "error": null
+    },
+    {
+      "url": "https://www.southkingstownri.com/341/Building-Division",
+      "verdict": "ok",
+      "status": 200,
+      "final_url": "https://www.southkingstownri.gov/341/Subdivision-Land-Development-Regulations",
+      "error": null
+    },
+    {
+      "url": "https://www.southkingstownri.com/533/Planning-Department",
+      "verdict": "ok",
+      "status": 200,
+      "final_url": "https://www.southkingstownri.gov/533/Water-Division",
+      "error": null
+    },
+    {
+      "url": "https://www.southkingstownri.com/Calendar.aspx?CID=27",
+      "verdict": "ok",
+      "status": 200,
+      "final_url": "https://www.southkingstownri.gov/Calendar.aspx?CID=27",
+      "error": null
+    },
+    {
+      "url": "https://www.southkingstownri.com/directory.aspx",
+      "verdict": "ok",
+      "status": 200,
+      "final_url": "https://www.southkingstownri.gov/m/directory",
+      "error": null
+    },
+    {
+      "url": "https://www.southkingstownri.com/DocumentCenter/Index/41",
+      "verdict": "ok",
+      "status": 200,
+      "final_url": "https://www.southkingstownri.gov/DocumentCenter/Index/41",
+      "error": null
+    },
+    {
+      "url": "https://www.southkingstownri.com/DocumentCenter/View/100/Zoning-Ordinance-PDF",
+      "verdict": "ok",
+      "status": 200,
+      "final_url": "https://www.southkingstownri.gov/DocumentCenter/View/100/Emergency-Evacuation-Plan?bidId=",
+      "error": null
+    },
+    {
+      "url": "https://www.southkingstownri.com/DocumentCenter/View/1270/Zoning-Board-of-Review-Application-PDF",
+      "verdict": "broken",
+      "status": 404,
+      "final_url": "https://www.southkingstownri.gov/DocumentCenter/View/1270/Zoning-Board-of-Review-Application-PDF",
+      "error": null
+    },
+    {
+      "url": "https://www.southkingstownri.com/DocumentCenter/View/1657/Zoning-Ordinance-20191223-PDF",
+      "verdict": "broken",
+      "status": 404,
+      "final_url": "https://www.southkingstownri.gov/DocumentCenter/View/1657/Zoning-Ordinance-20191223-PDF",
+      "error": null
+    },
+    {
+      "url": "https://www.southkingstownri.com/DocumentCenter/View/278/Zoning-Ordinance-PDF",
+      "verdict": "broken",
+      "status": 404,
+      "final_url": "https://www.southkingstownri.gov/DocumentCenter/View/278/Zoning-Ordinance-PDF",
+      "error": null
+    },
+    {
+      "url": "https://www.southkingstownri.com/DocumentCenter/View/289/Zoning-Ordinance-PDF",
+      "verdict": "broken",
+      "status": 404,
+      "final_url": "https://www.southkingstownri.gov/DocumentCenter/View/289/Zoning-Ordinance-PDF",
+      "error": null
+    },
+    {
+      "url": "https://www.southkingstownri.com/DocumentCenter/View/316/Zoning-Ordinance-Ch-17-PDF",
+      "verdict": "broken",
+      "status": 404,
+      "final_url": "https://www.southkingstownri.gov/DocumentCenter/View/316/Zoning-Ordinance-Ch-17-PDF",
+      "error": null
+    },
+    {
+      "url": "https://www.southkingstownri.com/DocumentCenter/View/692",
+      "verdict": "broken",
+      "status": 404,
+      "final_url": "https://www.southkingstownri.gov/DocumentCenter/View/692",
+      "error": null
+    },
+    {
+      "url": "https://www.southkingstownri.com/DocumentCenter/View/91/Zoning-Ordinance?bidId=",
+      "verdict": "broken",
+      "status": 404,
+      "final_url": "https://www.southkingstownri.gov/DocumentCenter/View/91/Zoning-Ordinance?bidId=",
+      "error": null
+    },
+    {
+      "url": "https://www.westerlyri.gov/147/Building-Zoning",
+      "verdict": "broken",
+      "status": 404,
+      "final_url": "https://www.westerlyri.gov/147/Building-Zoning",
+      "error": null
+    },
+    {
+      "url": "https://www.westerlyri.gov/191/Building",
+      "verdict": "ok",
+      "status": 200,
+      "final_url": "https://www.westerlyri.gov/FormCenter/Water-Sewer-5/Billing-Address-Change-44",
+      "error": null
+    }
+  ]
+}

@@ -1,0 +1,224 @@
+{
+  "description": "30 applicant questions written by the author after reading the 13 seeded official sources. relevant_source_ids are the seeded official_sources ids (seed order) that answer each question. Labels are the author's judgement.",
+  "questions": [
+    {
+      "id": "Q01",
+      "question": "What does the Cumberland Planning Board need for a major land development master plan?",
+      "relevant_source_ids": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": "Q02",
+      "question": "How long does the administrative officer have to certify an application complete?",
+      "relevant_source_ids": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": "Q03",
+      "question": "Do I need a building permit to convert a house into three apartments?",
+      "relevant_source_ids": [
+        3,
+        9
+      ]
+    },
+    {
+      "id": "Q04",
+      "question": "Which building code applies to new residential construction in Rhode Island?",
+      "relevant_source_ids": [
+        9,
+        3
+      ]
+    },
+    {
+      "id": "Q05",
+      "question": "Is sprinkler plan review required for a six-unit building?",
+      "relevant_source_ids": [
+        4
+      ]
+    },
+    {
+      "id": "Q06",
+      "question": "Who reviews fire alarm plans for an apartment building?",
+      "relevant_source_ids": [
+        4
+      ]
+    },
+    {
+      "id": "Q07",
+      "question": "How do I connect a new building to the town sewer?",
+      "relevant_source_ids": [
+        5
+      ]
+    },
+    {
+      "id": "Q08",
+      "question": "Is there enough sewer capacity for my project?",
+      "relevant_source_ids": [
+        5
+      ]
+    },
+    {
+      "id": "Q09",
+      "question": "How do I get a new water service connection?",
+      "relevant_source_ids": [
+        6
+      ]
+    },
+    {
+      "id": "Q10",
+      "question": "My lot has no public sewer. What septic permit do I need?",
+      "relevant_source_ids": [
+        7
+      ]
+    },
+    {
+      "id": "Q11",
+      "question": "Do I need an OWTS permit?",
+      "relevant_source_ids": [
+        7
+      ]
+    },
+    {
+      "id": "Q12",
+      "question": "Do I need a stormwater permit if construction disturbs two acres?",
+      "relevant_source_ids": [
+        8
+      ]
+    },
+    {
+      "id": "Q13",
+      "question": "What is a SWPPP and when is it required?",
+      "relevant_source_ids": [
+        8
+      ]
+    },
+    {
+      "id": "Q14",
+      "question": "How are street addresses assigned to new units?",
+      "relevant_source_ids": [
+        10
+      ]
+    },
+    {
+      "id": "Q15",
+      "question": "Is a four-unit building allowed by right in my zoning district?",
+      "relevant_source_ids": [
+        11,
+        12
+      ]
+    },
+    {
+      "id": "Q16",
+      "question": "Where can I find the zoning map for my town?",
+      "relevant_source_ids": [
+        11
+      ]
+    },
+    {
+      "id": "Q17",
+      "question": "Can I build an ADU on my lot?",
+      "relevant_source_ids": [
+        12
+      ]
+    },
+    {
+      "id": "Q18",
+      "question": "Are townhouses now allowed under state law?",
+      "relevant_source_ids": [
+        12
+      ]
+    },
+    {
+      "id": "Q19",
+      "question": "Can I convert an old office building into housing?",
+      "relevant_source_ids": [
+        12
+      ]
+    },
+    {
+      "id": "Q20",
+      "question": "What are the parking limits near transit?",
+      "relevant_source_ids": [
+        12
+      ]
+    },
+    {
+      "id": "Q21",
+      "question": "How do I apply for low-income housing tax credits?",
+      "relevant_source_ids": [
+        13
+      ]
+    },
+    {
+      "id": "Q22",
+      "question": "What funding is available for affordable rental housing?",
+      "relevant_source_ids": [
+        13
+      ]
+    },
+    {
+      "id": "Q23",
+      "question": "What is the HOME program?",
+      "relevant_source_ids": [
+        13
+      ]
+    },
+    {
+      "id": "Q24",
+      "question": "What inspections are needed before a certificate of occupancy?",
+      "relevant_source_ids": [
+        3,
+        9
+      ]
+    },
+    {
+      "id": "Q25",
+      "question": "What fees does the building department charge?",
+      "relevant_source_ids": [
+        3
+      ]
+    },
+    {
+      "id": "Q26",
+      "question": "Is there a public hearing for a major subdivision?",
+      "relevant_source_ids": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": "Q27",
+      "question": "How long does a zoning certificate take?",
+      "relevant_source_ids": [
+        11,
+        12
+      ]
+    },
+    {
+      "id": "Q28",
+      "question": "Can the planning board grant a variance during development review?",
+      "relevant_source_ids": [
+        2,
+        12
+      ]
+    },
+    {
+      "id": "Q29",
+      "question": "What is inclusionary zoning?",
+      "relevant_source_ids": [
+        12
+      ]
+    },
+    {
+      "id": "Q30",
+      "question": "Who handles E-911 addressing?",
+      "relevant_source_ids": [
+        10
+      ]
+    }
+  ]
+}

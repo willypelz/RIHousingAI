@@ -3,7 +3,7 @@ import { insert, where, all, getById, updateById, deleteWhere, now, today, index
 import { requireAuth, requireProjectAccess } from '../middleware/auth.js';
 import { audit } from '../middleware/audit.js';
 import { evaluateApplicability, type ProjectFacts } from './applicability.js';
-import { STAGE_TEMPLATES, STAGE_NAMES, CHECKLIST_TEMPLATES } from './pathwayTemplates.js';
+import { STAGE_TEMPLATES, STAGE_OVERRIDES, STAGE_NAMES, CHECKLIST_TEMPLATES } from './pathwayTemplates.js';
 
 export const pathwaysRouter = Router();
 pathwaysRouter.use(requireAuth);
@@ -55,7 +55,7 @@ export async function buildPathway(p: any): Promise<void> {
 
     // Review stages (sequential dependency chain within the approval)
     stageIds[t.code] = {};
-    const stages = STAGE_TEMPLATES[t.category] || STAGE_TEMPLATES.state;
+    const stages = STAGE_OVERRIDES[t.code] || STAGE_TEMPLATES[t.category] || STAGE_TEMPLATES.state;
     let prevStageId: number | null = null;
     for (let i = 0; i < stages.length; i++) {
       const code = stages[i];
@@ -102,13 +102,19 @@ export async function buildPathway(p: any): Promise<void> {
       await updateById('review_stages', from, { depends_on: [...new Set([...(stage?.depends_on || []), to])] });
     }
   };
-  const PLANNING = ['planning_major_land_dev', 'planning_generic'];
-  const BUILDING = ['building_permit', 'building_permit_generic'];
-  const FIRE = ['fire_plan_review', 'fire_generic'];
-  const INSPECTIONS = ['inspections_co', 'inspections_generic'];
+  const PLANNING = ['planning_major_land_dev', 'planning_generic', 'warwick_planning_major', 'warwick_planning_minor'];
+  const BUILDING = ['building_permit', 'building_permit_generic', 'warwick_building_permit'];
+  const FIRE = ['fire_plan_review', 'fire_generic', 'warwick_fire_plan_review'];
+  const INSPECTIONS = ['inspections_co', 'inspections_generic', 'warwick_inspections_co'];
   await addDep(resolve(BUILDING, 'submission'), resolve(PLANNING, 'decision'));
   await addDep(resolve(INSPECTIONS, 'inspections'), resolve(BUILDING, 'decision'));
   await addDep(resolve(FIRE, 'decision'), resolve(BUILDING, 'technical_review'));
+  // Warwick Sewer Authority Rules and Regulations s. 4.1.1(b)-(c): no building permit is issued for work
+  // that needs a sewer connection until the sewer permit is obtained, and no sewer permit is issued
+  // without proof of a building permit application.
+  const WARWICK_SEWER = ['warwick_sewer_connection'];
+  await addDep(resolve(BUILDING, 'decision'), resolve(WARWICK_SEWER, 'decision'));
+  await addDep(resolve(WARWICK_SEWER, 'decision'), resolve(BUILDING, 'submission'));
 }
 
 pathwaysRouter.post('/:projectId/pathway/generate', requireProjectAccess(), async (req, res) => {

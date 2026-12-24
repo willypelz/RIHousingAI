@@ -1,0 +1,191 @@
+{
+  "checked_at": "2026-12-24T14:29:36.828Z",
+  "model": "claude-sonnet-5-5",
+  "timeout_ms": 15000,
+  "note": "broken = 404/410 or host unreachable; unknown (blocked, server error, other) is not counted as broken. Rates over all runs; paired tests on run 1.",
+  "distinct_links": {
+    "total": 14,
+    "ok": 10,
+    "broken": 4,
+    "unknown": 0
+  },
+  "per_arm": {
+    "model_only": {
+      "answers": 315,
+      "answers_with_a_link": 0,
+      "answers_with_a_broken_link": {
+        "k": 0,
+        "n": 315,
+        "rate": 0,
+        "ci95": [
+          0,
+          0.012
+        ]
+      },
+      "answers_whose_links_all_work": 0,
+      "distinct_links": {
+        "total": 0,
+        "ok": 0,
+        "broken": 0,
+        "unknown": 0
+      }
+    },
+    "rag": {
+      "answers": 315,
+      "answers_with_a_link": 314,
+      "answers_with_a_broken_link": {
+        "k": 244,
+        "n": 315,
+        "rate": 0.775,
+        "ci95": [
+          0.725,
+          0.817
+        ]
+      },
+      "answers_whose_links_all_work": 70,
+      "distinct_links": {
+        "total": 13,
+        "ok": 9,
+        "broken": 4,
+        "unknown": 0
+      }
+    },
+    "full": {
+      "answers": 315,
+      "answers_with_a_link": 312,
+      "answers_with_a_broken_link": {
+        "k": 198,
+        "n": 315,
+        "rate": 0.629,
+        "ci95": [
+          0.574,
+          0.68
+        ]
+      },
+      "answers_whose_links_all_work": 114,
+      "distinct_links": {
+        "total": 13,
+        "ok": 9,
+        "broken": 4,
+        "unknown": 0
+      }
+    }
+  },
+  "paired_run1": {
+    "rag_vs_model_only": {
+      "b": 83,
+      "c": 0,
+      "p_exact_mcnemar": 0
+    },
+    "full_vs_model_only": {
+      "b": 64,
+      "c": 0,
+      "p_exact_mcnemar": 0
+    },
+    "full_vs_rag": {
+      "b": 1,
+      "c": 20,
+      "p_exact_mcnemar": 0
+    }
+  },
+  "links": [
+    {
+      "url": "http://webserver.rilegislature.gov/Statutes/TITLE45/45-23/INDEX.htm",
+      "verdict": "ok",
+      "status": 200,
+      "final_url": "https://webserver.rilegislature.gov/Statutes/TITLE45/45-23/INDEX.htm",
+      "error": null
+    },
+    {
+      "url": "https://dem.ri.gov/environmental-protection-bureau/water-resources/permitting/onsite-wastewater-treatment",
+      "verdict": "broken",
+      "status": 404,
+      "final_url": "https://dem.ri.gov/environmental-protection-bureau/water-resources/permitting/onsite-wastewater-treatment",
+      "error": null
+    },
+    {
+      "url": "https://dem.ri.gov/environmental-protection-bureau/water-resources/permitting/stormwater",
+      "verdict": "broken",
+      "status": 404,
+      "final_url": "https://dem.ri.gov/environmental-protection-bureau/water-resources/permitting/stormwater",
+      "error": null
+    },
+    {
+      "url": "https://experience.arcgis.com/experience/e9b8450970b643ee9dd71188ce59e766/",
+      "verdict": "ok",
+      "status": 200,
+      "final_url": "https://experience.arcgis.com/experience/e9b8450970b643ee9dd71188ce59e766/",
+      "error": null
+    },
+    {
+      "url": "https://firemarshal.ri.gov",
+      "verdict": "broken",
+      "status": null,
+      "final_url": null,
+      "error": "TypeError fetch failed ENOTFOUND getaddrinfo ENOTFOUND firemarshal.ri.gov"
+    },
+    {
+      "url": "https://planning.ri.gov/planning-areas/land-use",
+      "verdict": "ok",
+      "status": 200,
+      "final_url": "https://planning.ri.gov/planning-areas/land-use",
+      "error": null
+    },
+    {
+      "url": "https://sbcc.ri.gov",
+      "verdict": "broken",
+      "status": null,
+      "final_url": null,
+      "error": "TypeError fetch failed ENOTFOUND getaddrinfo ENOTFOUND sbcc.ri.gov"
+    },
+    {
+      "url": "https://www.cumberlandri.org/168/Building-Zoning",
+      "verdict": "ok",
+      "status": 200,
+      "final_url": "https://www.cumberlandri.gov/168/Historic-District-Commission",
+      "error": null
+    },
+    {
+      "url": "https://www.cumberlandri.org/168/Planning-Community-Development",
+      "verdict": "ok",
+      "status": 200,
+      "final_url": "https://www.cumberlandri.gov/168/Historic-District-Commission",
+      "error": null
+    },
+    {
+      "url": "https://www.cumberlandri.org/180/Planning-Community-Development",
+      "verdict": "ok",
+      "status": 200,
+      "final_url": "https://www.cumberlandri.gov/DocumentCenter/View/176/Town-Directory-PDF",
+      "error": null
+    },
+    {
+      "url": "https://www.cumberlandri.org/205/Public-Works",
+      "verdict": "ok",
+      "status": 200,
+      "final_url": "https://www.cumberlandri.gov/205/Citizen-Complaint",
+      "error": null
+    },
+    {
+      "url": "https://www.cumberlandri.org/221/Water-Department",
+      "verdict": "ok",
+      "status": 200,
+      "final_url": "https://www.cumberlandri.gov/DocumentCenter/View/361/Public-Safety-PDF",
+      "error": null
+    },
+    {
+      "url": "https://www.ri911.ri.gov",
+      "verdict": "ok",
+      "status": 200,
+      "final_url": "https://ri911.ri.gov/",
+      "error": null
+    },
+    {
+      "url": "https://www.rihousing.com/developers/",
+      "verdict": "ok",
+      "status": 200,
+      "final_url": "https://www.rihousing.com/partners/builders-developers/developers-handbook/",
+      "error": null
+    }
+  ]
+}

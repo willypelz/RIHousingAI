@@ -2,7 +2,7 @@
  *  (links checked Oct 2026). Amounts and deadlines are shown only as published descriptions —
  *  award cycles change, so anything not stated on the source page is "Check the source". */
 
-export const FUNDING_LINKS_CHECKED = '2026-10-20';
+export const FUNDING_LINKS_CHECKED = '2026-12-24';
 
 export interface FundingProgram {
   code: string;

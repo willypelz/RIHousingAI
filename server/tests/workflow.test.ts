@@ -2,7 +2,8 @@ import 'dotenv/config';
 import { describe, it, expect, beforeAll, afterAll } from 'vitest';
 import request from 'supertest';
 import { createApp } from '../src/app.js';
-import { all, where, deleteWhere, col } from '../src/db/firestore.js';
+import { all, where, deleteWhere, col, insert } from '../src/db/firestore.js';
+import { buildPathway } from '../src/modules/pathways.js';
 import { seed } from '../src/db/seed.js';
 import { retrieveSources } from '../src/ai/retrieval.js';
 
@@ -134,8 +135,55 @@ describe('workflow logic (Cumberland 10-unit project)', () => {
   }, 120_000);
 
   it('statewide sources stay retrievable outside Cumberland', async () => {
-    const warwick = (await all('municipalities')).find((m: any) => m.name === 'Warwick');
-    const found = await retrieveSources('land development subdivision review enabling act completeness', 5, warwick.id);
+    // Coventry has no verified local data, so only statewide sources can match.
+    const coventry = (await all('municipalities')).find((m: any) => m.name === 'Coventry');
+    const found = await retrieveSources('land development subdivision review enabling act completeness', 5, coventry.id);
     expect(found.some(s => s.title.includes('45-23'))).toBe(true);
   }, 30_000);
+});
+
+describe('Warwick verified local procedures', () => {
+  const made: number[] = [];
+  afterAll(async () => {
+    for (const id of made) {
+      for (const c of ['project_approvals', 'review_stages', 'checklist_items']) await deleteWhere(c, 'project_id', id);
+      await col('projects').doc(String(id)).delete();
+    }
+  }, 60_000);
+
+  const pathway = async (units: number) => {
+    const warwick = (await all('municipalities')).find((m: any) => m.name === 'Warwick');
+    const p = await insert('projects', { name: `Warwick ${units}`, address: '(test)', municipality_id: warwick.id, units,
+      construction_kind: 'new_construction', sewer_service: 'public_sewer', water_service: 'public_water', dev_type: 'multi_family', status: 'draft' });
+    made.push(p.id);
+    await buildPathway(p);
+    const types = Object.fromEntries((await all('approval_types')).map((t: any) => [t.id, t]));
+    const pas = await where('project_approvals', 'project_id', p.id);
+    const stages = await where('review_stages', 'project_id', p.id);
+    const byCode = Object.fromEntries(pas.map((pa: any) => [types[pa.approval_type_id].code, pa]));
+    const stageOf = (code: string, stage: string) => stages.find((s: any) => s.project_approval_id === byCode[code]?.id && s.code === stage);
+    return { warwick, types, pas, byCode, stageOf };
+  };
+
+  it('uses Warwick types only, with minor review below ten units and major from ten', async () => {
+    const eight = await pathway(8);
+    expect(eight.byCode.warwick_planning_minor.applicability).toBe('applicable');
+    expect(eight.byCode.warwick_planning_major.applicability).toBe('not_applicable');
+    expect(eight.pas.every((pa: any) => [null, eight.warwick.id].includes(eight.types[pa.approval_type_id].municipality_id ?? null))).toBe(true);
+    expect(eight.pas.some((pa: any) => eight.types[pa.approval_type_id].is_generic)).toBe(false);
+    expect(eight.stageOf('warwick_planning_minor', 'hearing')).toBeUndefined();
+    const twelve = await pathway(12);
+    expect(twelve.byCode.warwick_planning_major.applicability).toBe('applicable');
+    expect(twelve.byCode.warwick_planning_minor.applicability).toBe('not_applicable');
+    expect(twelve.stageOf('warwick_planning_major', 'hearing')).toBeTruthy();
+  }, 120_000);
+
+  it('orders the sewer permit before the building permit decision', async () => {
+    const { stageOf } = await pathway(12);
+    const buildingDecision = stageOf('warwick_building_permit', 'decision');
+    const sewerDecision = stageOf('warwick_sewer_connection', 'decision');
+    const buildingSubmission = stageOf('warwick_building_permit', 'submission');
+    expect(buildingDecision.depends_on).toContain(sewerDecision.id);
+    expect(sewerDecision.depends_on).toContain(buildingSubmission.id);
+  }, 120_000);
 });
