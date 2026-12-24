@@ -57,7 +57,7 @@ To enable the AI features (assistant answers, AI completeness pass, AI response 
 
 Firestore credentials are read from `FIREBASE_SERVICE_ACCOUNT_B64` (the key JSON, base64-encoded) or `GOOGLE_APPLICATION_CREDENTIALS` (a path to the key file), with `FIREBASE_PROJECT_ID` (default `rihousingai-25382`). Keep the key file outside the repository. In production, set `JWT_SECRET` to a long random value; the server refuses to start with a missing or placeholder secret.
 
-The seed script skips a database that already has data. To repair a database seeded before commit b02cb19 (statewide source attribution and verification dates), run `npx tsx scripts/fix-source-provenance.ts` to preview and add `--apply` to write.
+The seed script skips a database that already has data. To repair a database seeded before commit b02cb19 (statewide source attribution and verification dates), run `npx tsx scripts/fix-source-provenance.ts` to preview and add `--apply` to write. To update a database seeded before the source-address fix of 24 December 2026 (seven knowledge-base sources whose links had stopped working, plus agency websites and two phone numbers), run `npx tsx scripts/update-source-urls.ts` the same way.
 
 ## Tests
 

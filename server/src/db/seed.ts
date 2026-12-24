@@ -19,7 +19,7 @@ export async function seed() {
     const m = await insert('municipalities', {
       name, state: 'RI',
       coverage_status: name === 'Cumberland' ? 'partial' : 'planned',
-      website: name === 'Cumberland' ? 'https://www.cumberlandri.org' : null,
+      website: name === 'Cumberland' ? 'https://www.cumberlandri.gov' : null,
     });
     if (name === 'Cumberland') cumberlandId = m.id;
   }
@@ -33,15 +33,15 @@ export async function seed() {
     return a.id as number;
   };
 
-  const planningId = await agency('municipal', 'Town of Cumberland', 'Planning & Community Development', '(401) 728-2400', null, '45 Broad Street, Cumberland, RI 02864', 'https://www.cumberlandri.org/180/Planning-Community-Development');
-  const buildingId = await agency('municipal', 'Town of Cumberland', 'Building & Zoning Office (Building Official)', '(401) 728-2400', null, '45 Broad Street, Cumberland, RI 02864', 'https://www.cumberlandri.org/168/Building-Zoning');
-  const fireId = await agency('municipal', 'Cumberland Fire District', 'Fire Marshal / Life Safety', null, null, 'Cumberland, RI', 'https://www.cumberlandfire.org');
-  const dpwId = await agency('municipal', 'Town of Cumberland', 'Department of Public Works (Sewer)', '(401) 728-2400', null, '45 Broad Street, Cumberland, RI 02864', 'https://www.cumberlandri.org/205/Public-Works');
-  const waterId = await agency('utility', 'Cumberland Water Department', null, '(401) 658-0666', null, 'Cumberland, RI', 'https://www.cumberlandri.org/221/Water-Department');
+  const planningId = await agency('municipal', 'Town of Cumberland', 'Planning & Community Development', '(401) 728-2400', null, '45 Broad Street, Cumberland, RI 02864', 'https://www.cumberlandri.gov/196/Planning-Community-Development');
+  const buildingId = await agency('municipal', 'Town of Cumberland', 'Building & Zoning Office (Building Official)', '(401) 728-2400', null, '45 Broad Street, Cumberland, RI 02864', 'https://www.cumberlandri.gov/186/Building-Zoning');
+  const fireId = await agency('municipal', 'Cumberland Fire District', 'Fire Marshal / Life Safety', '(401) 658-0544', null, '3502 Mendon Road, Cumberland, RI', 'https://cumberlandfire.org/');
+  const dpwId = await agency('municipal', 'Town of Cumberland', 'Department of Public Works (Sewer)', '(401) 728-2400', null, '45 Broad Street, Cumberland, RI 02864', 'https://www.cumberlandri.gov/235/Public-Works');
+  const waterId = await agency('utility', 'Cumberland Water Department', null, '(401) 658-0666', null, '98 Nate Whipple Highway, Cumberland, RI', 'https://www.cumberlandri.gov/246/Water');
   const ridemId = await agency('state', 'RI Department of Environmental Management (RIDEM)', 'Office of Water Resources', '(401) 222-4700', null, '235 Promenade Street, Providence, RI 02908', 'https://dem.ri.gov', false);
-  const sbcId = await agency('state', 'RI State Building Code Commission', null, '(401) 889-5550', null, '560 Jefferson Blvd, Warwick, RI 02886', 'https://sbcc.ri.gov', false);
-  const fmId = await agency('state', 'RI State Fire Marshal', 'Division of Fire Safety', '(401) 889-5551', null, '560 Jefferson Blvd, Warwick, RI 02886', 'https://firemarshal.ri.gov', false);
-  const e911Id = await agency('state', 'RI E 9-1-1 / Local Addressing Authority', null, null, null, null, 'https://www.ri911.ri.gov', false);
+  const sbcId = await agency('state', 'RI State Building Code Commission', 'State Building Office, Department of Business Regulation', '(401) 921-1590', null, '560 Jefferson Blvd, Warwick, RI 02886', 'https://ribcc.ri.gov/', false);
+  const fmId = await agency('state', 'RI State Fire Marshal', 'Office of the State Fire Marshal, Department of Business Regulation', '(401) 889-5555', null, '560 Jefferson Blvd, Warwick, RI 02886', 'https://fire-marshal.ri.gov/', false);
+  const e911Id = await agency('state', 'RI E 9-1-1 / Local Addressing Authority', null, null, null, null, 'https://ri911.ri.gov/', false);
   // State statutes are statewide: they must not hang off a municipal agency, or the
   // municipality filter in retrieval hides them from every other town.
   const legislatureId = await agency('state', 'Rhode Island General Assembly', 'General Laws', null, null, null, 'http://webserver.rilegislature.gov', false);
@@ -65,7 +65,7 @@ export async function seed() {
   const sPlanning = await source(planningId,
     'Town of Cumberland Planning & Community Development',
     'Cumberland Land Development & Subdivision Review Regulations / Development Review',
-    'https://www.cumberlandri.org/180/Planning-Community-Development',
+    'https://www.cumberlandri.gov/196/Planning-Community-Development',
     'Development review for land development projects in Cumberland, administered by the Planning Department and Planning Board under RIGL 45-23 (Development Review Act).',
     `Residential land development projects in Cumberland are reviewed under the Town's Land Development and Subdivision Review Regulations, adopted pursuant to the RI Land Development and Subdivision Review Enabling Act (RIGL 45-23) as amended by the 2023-2024 land use reforms.
 Major land development projects (such as multi-unit residential developments) generally follow: Pre-application concept review (optional/recommended), Master Plan (for major projects), Preliminary Plan, and Final Plan stages, with administrative officer certification of completeness at each stage.
@@ -87,7 +87,7 @@ Contact the Planning Department at (401) 728-2400 to confirm current submission 
   const sBuilding = await source(buildingId,
     'Town of Cumberland Building & Zoning Office',
     'Cumberland Building Permit Applications',
-    'https://www.cumberlandri.org/168/Building-Zoning',
+    'https://www.cumberlandri.gov/186/Building-Zoning',
     'Building permits for new construction, additions and conversions, issued by the Cumberland Building Official under the RI State Building Code.',
     `Building permits in Cumberland are issued by the Building Official. New residential construction requires a building permit application with construction plans; projects of this scale (multi-unit) require plans stamped by a RI-registered architect or professional engineer.
 A building permit for a new land development project is generally issued only after required planning approvals have been granted (prerequisite). Separate electrical, mechanical and plumbing permits are required and are issued to licensed trades-persons.
@@ -99,7 +99,7 @@ Inspections are required at prescribed construction milestones, concluding with 
   const sFire = await source(fmId,
     'RI State Fire Marshal',
     'Rhode Island Fire Safety Code — Plan Review',
-    'https://firemarshal.ri.gov',
+    'https://fire-marshal.ri.gov/units/plan-review-unit',
     'Fire and life-safety plan review for new residential buildings under the RI Fire Safety Code (RIGL 23-28.1 et seq.).',
     `New multi-unit residential buildings in Rhode Island are subject to the RI Fire Safety Code. Plan review is performed by the State Fire Marshal's office or the local assistant deputy fire marshal (fire district) depending on building type and size. Three-family and larger residential buildings typically require fire plan review and fire protection systems review (e.g., sprinkler and alarm plans) before a building permit is issued, plus inspections and sign-off before occupancy.
 Confirm the correct reviewing authority (local fire marshal vs. State Fire Marshal) for the specific building type with the fire authority having jurisdiction.`,
@@ -109,7 +109,7 @@ Confirm the correct reviewing authority (local fire marshal vs. State Fire Marsh
   const sSewer = await source(dpwId,
     'Town of Cumberland Department of Public Works',
     'Cumberland Sewer Connection / Sewer Use',
-    'https://www.cumberlandri.org/205/Public-Works',
+    'https://www.cumberlandri.gov/236/Sewers',
     'Sewer connection permits and sewer capacity review for projects served by public sewer in Cumberland.',
     `Projects connecting to the Cumberland public sewer system require a sewer connection permit from the Department of Public Works, and may require capacity review for multi-unit projects. Cumberland's wastewater is treated through regional facilities; a sewer assessment/connection fee applies per the Town's fee schedule.
 If the project site is NOT served by public sewer, an Onsite Wastewater Treatment System (OWTS) permit from RIDEM is required instead.
@@ -120,7 +120,7 @@ Confirm sewer availability for the specific parcel with DPW.`,
   const sWater = await source(waterId,
     'Cumberland Water Department',
     'Cumberland Water Service — New Connections',
-    'https://www.cumberlandri.org/221/Water-Department',
+    'https://www.cumberlandri.gov/246/Water',
     'Water service availability and new connection approvals for projects in the Cumberland water service area.',
     `New developments require confirmation of water service availability and connection approval from the Cumberland Water Department (or the applicable supplier for the parcel). Multi-unit projects may require a water system capacity/fire-flow review. Connection fees apply per the Department's fee schedule. Confirm service area and requirements for the specific parcel.`,
     'Connection fees per the Water Department fee schedule; confirm before design.',
@@ -129,7 +129,7 @@ Confirm sewer availability for the specific parcel with DPW.`,
   const sRidemOwts = await source(ridemId,
     'RI Department of Environmental Management',
     'RIDEM Onsite Wastewater Treatment Systems (OWTS) Program',
-    'https://dem.ri.gov/environmental-protection-bureau/water-resources/permitting/onsite-wastewater-treatment',
+    'https://dem.ri.gov/environmental-protection-bureau/water-resources/permitting/septic-onsite-wastewater-treatment-owts',
     'OWTS (septic) permits — required only when a project is not served by public sewer.',
     `If a project is not connected to a public sewer system, RIDEM OWTS rules require a permit for any new or altered onsite wastewater treatment system. Applications are prepared by a licensed OWTS designer and submitted to RIDEM with the applicable fee. This approval is NOT applicable to projects that connect to public sewer.`,
     'OWTS application fees are published by RIDEM; confirm the current fee on the RIDEM website.',
@@ -138,7 +138,7 @@ Confirm sewer availability for the specific parcel with DPW.`,
   const sRidemStorm = await source(ridemId,
     'RI Department of Environmental Management',
     'RIDEM Stormwater Permitting (RIPDES Construction General Permit)',
-    'https://dem.ri.gov/environmental-protection-bureau/water-resources/permitting/stormwater',
+    'https://dem.ri.gov/environmental-protection-bureau/water-resources/permitting/stormwater-permitting/construction',
     'Construction stormwater permitting for land-disturbing activity of one acre or more.',
     `Construction activity disturbing one acre or more of land requires coverage under the RIPDES Construction General Permit, including a Stormwater Pollution Prevention Plan (SWPPP). Projects disturbing less than one acre generally do not require this permit unless part of a larger common plan of development. Applicability depends on actual disturbed area — confirm with RIDEM.`,
     null,
@@ -147,7 +147,7 @@ Confirm sewer availability for the specific parcel with DPW.`,
   const sSbc = await source(sbcId,
     'RI State Building Code Commission',
     'Rhode Island State Building Code (SBC-1)',
-    'https://sbcc.ri.gov',
+    'https://ribcc.ri.gov/e-permitting-regulations-and-forms-resources/laws-rules-and-regulations',
     'The statewide building code adopted under RIGL 23-27.3, administered locally by the municipal building official.',
     `The Rhode Island State Building Code applies statewide and is enforced in Cumberland by the local Building Official. It establishes permit, plan review, inspection, and certificate of occupancy requirements for residential construction.`,
     null,
@@ -156,7 +156,7 @@ Confirm sewer availability for the specific parcel with DPW.`,
   const sE911 = await source(e911Id,
     'Local Addressing Authority / RI E 9-1-1',
     'Address Assignment for New Units',
-    'https://www.ri911.ri.gov',
+    'https://ri911.ri.gov/mapping',
     'New dwelling units require official address assignment coordinated through the municipality.',
     `New residential units must receive official address assignments from the municipal addressing authority so emergency services and E 9-1-1 records are accurate. Coordinate with the Town during the permitting process.`,
     null,
